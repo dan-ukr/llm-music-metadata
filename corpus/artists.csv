@@ -1,0 +1,279 @@
+artist_id,name,scene,admitted,name_variants,n_independent_sources,source_keys,seed_method,identity,musicbrainz_id,wikidata_qid,deezer_artist_id,itunes_artist_id,has_reference_labels
+AMA-001,2Point1,Amapiano,True,2Point1,2,press:Music In Africa | press:Sowetan,independent,confirmed,2ab7e33c-8ab1-441f-98f1-689a6ab50002,,5894130,816399970,True
+AMA-002,2wobunnies,Amapiano,True,2wobunnies,2,Wikipedia | press:Music In Africa,independent,candidate,,,182384987,1643695912,True
+AMA-003,Aymos,Amapiano,True,Aymos,3,Wikipedia | press:Music In Africa | press:OkayAfrica,independent,confirmed,ea617793-c912-4609-95db-9e5f2f84f890,,50772182,1434696794,True
+AMA-004,Babalwa M,Amapiano,True,Babalwa M,3,Wikipedia | press:Music In Africa | press:OkayAfrica,independent,candidate,,,102631682,1525696011,True
+AMA-005,Bassie,Amapiano,True,Bassie,3,Wikipedia | event:Amapiano Festival Kempton Park | press:Music In Africa,independent,candidate,,,4827742,205724452,True
+AMA-006,Busta 929,Amapiano,True,Busta 929,2,Wikipedia | press:Gray Area,independent,candidate,,,81444642,1493384389,True
+AMA-007,Ceeka RSA,Amapiano,True,Ceeka RSA,2,Wikipedia | press:Music In Africa,independent,confirmed,1703b4ed-58b2-4ea8-a6ba-c259daad6f11,,209272567,1649988952,True
+AMA-008,Ch'cco,Amapiano,True,Ch'cco,3,Wikipedia | press:Gray Area | press:Music In Africa,independent,confirmed,5e193f0d-34db-41f1-ae0a-16c6a1b759a7,,76822952,1682251761,True
+AMA-009,Costa Titch,Amapiano,True,Costa Titch,3,Wikipedia | press:Briefly | press:The Star Kenya,independent,candidate,,,13323529,934023503,True
+AMA-010,Cyfred,Amapiano,True,Cyfred,2,press:The Beat 103.6 London | press:The Yanos Mag,independent,candidate,,,62760822,1485596194,True
+AMA-011,Daliwonga,Amapiano,True,Daliwonga,2,Wikipedia | press:Music In Africa,independent,confirmed,b5a51214-0cd8-43fb-94f1-13e6b1e245c1,,63716222,1464901981,True
+AMA-012,DBN Gogo,Amapiano,True,DBN Gogo,2,Wikipedia | press:Music In Africa,independent,confirmed,d03f4725-ee09-4958-a91f-66f9579772c1,,80240272,1490019844,True
+AMA-013,De Mthuda,Amapiano,True,De Mthuda,3,Wikipedia | press:Gray Area | press:Music In Africa,independent,confirmed,b20e1759-4a47-459f-9e4b-c35a95028e6c,,59526252,1453022127,True
+AMA-014,DJ Jaivane,Amapiano,True,DJ Jaivane,3,press:News24 Drum | press:OkayAfrica | press:TimesLive,independent,not_found,,,92452332,1510694830,True
+AMA-015,DJ Maphorisa,Amapiano,True,DJ Maphorisa,2,Wikipedia | press:Music In Africa,independent,confirmed,94dd8d27-5d42-4fa6-8851-84b470ed4b9f,Q25706797,8355648,956074379,True
+AMA-016,DJ Stokie,Amapiano,True,DJ Stokie,2,Wikipedia | press:Music In Africa,independent,confirmed,c320aaf2-5c49-48e4-b3c6-b6fa6b3122ec,,59526202,1453022098,True
+AMA-017,DJ Tshegu,Amapiano,True,DJ Tshegu,4,press:EDM.com | press:Music In Africa | press:Sowetan | press:The Yanos Mag,independent,not_found,,,126032592,1705901628,True
+AMA-018,Dlala Thukzin,Amapiano,True,Dlala Thukzin,2,Wikipedia | press:Music In Africa,independent,confirmed,d4d7afaf-527d-47f1-8a75-ec041be97118,Q123127923,13527457,1305671349,True
+AMA-019,Felo Le Tee,Amapiano,True,Felo Le Tee,3,Wikipedia | press:Gray Area | press:Music In Africa,independent,confirmed,ccf24276-f207-4dc4-a1c6-a18dad046967,,4786540,628515010,True
+AMA-020,Focalistic,Amapiano,True,Focalistic,3,Wikipedia | press:Gray Area | press:Music In Africa,independent,confirmed,d7eed624-354d-4fb1-8b34-473c96a0cfa9,,11871785,1201885264,True
+AMA-021,Gaba Cannal,Amapiano,True,Gaba Cannal,2,Wikipedia | press:Music In Africa,independent,candidate,,,,,True
+AMA-022,HarryCane,Amapiano,True,HarryCane,3,press:Mmegi | press:Music In Africa | press:The Yanos Mag,independent,confirmed,c57b0826-0910-40db-9339-d9879b19f340,,4437928,1525998462,True
+AMA-023,Juls,Amapiano,True,Juls,2,Wikipedia | press:Music In Africa,independent,confirmed,06059ff3-720e-4b33-8e34-b98933817fe8,Q89178637,5003132,382794080,True
+AMA-024,Kabza De Small,Amapiano,True,Kabza De Small,5,Wikipedia | event:Amapiano Music Festival Windhoek | press:Gray Area | press:Music In Africa | press:OkayAfrica,independent,confirmed,36f9accc-d9f6-4dd2-8c23-91da477ce35c,Q77297835,8671236,1021730955,True
+AMA-025,Kamo Mphela,Amapiano,True,Kamo Mphela,2,Wikipedia | press:Music In Africa,independent,candidate,,,68994592,1471723947,True
+AMA-026,Kelvin Momo,Amapiano,True,Kelvin Momo,3,Wikipedia | press:Music In Africa | press:OkayAfrica,independent,confirmed,c5726285-7b7c-43ce-b107-dae084cf5e6c,,48940031,1406309020,True
+AMA-027,Khalil Harrison,Amapiano,True,Khalil Harrison,2,Wikipedia | press:Music In Africa,independent,candidate,,,124220742,1554719458,True
+AMA-028,King Monada,Amapiano,True,King Monada,2,Wikipedia | press:Music In Africa,independent,candidate,,,10592265,1128815624,True
+AMA-029,KMAT,Amapiano,True,KMAT,3,press:OkayAfrica | press:Sowetan | press:The Yanos Mag,independent,candidate,,,,677778349,True
+AMA-030,Kwiish SA,Amapiano,True,Kwiish SA,3,press:Gray Area | press:Red Bull | press:Sowetan,independent,not_found,,,53068722,1439937145,True
+AMA-031,Lady Amar,Amapiano,True,Lady Amar,3,press:Gagasi FM | press:Music In Africa | press:The Yanos Mag,independent,confirmed,1b0d09f2-4594-4da8-ad96-40c21d19aac6,,191048817,1672209135,True
+AMA-032,Major League DJz,Amapiano,True,Major League DJz,2,Wikipedia | press:Music In Africa,independent,candidate,,,,1201885264,True
+AMA-033,Mas Musiq,Amapiano,True,Mas Musiq,4,Wikipedia | press:Gray Area | press:Music In Africa | press:OkayAfrica,independent,confirmed,4af58bba-4a85-45b7-93e1-949d66234a78,,75493502,1481979863,True
+AMA-034,MaWhoo,Amapiano,True,MaWhoo,3,press:Briefly | press:IOL | press:Music In Africa,independent,confirmed,00c59ff8-21c0-42b8-9f20-95e62a06b83b,,71076862,1474310340,True
+AMA-035,Megadrumz,Amapiano,True,Megadrumz,3,press:Music In Africa | press:Sowetan | press:The Yanos Mag,independent,confirmed,05b6f13c-c85f-491a-bdfb-bbdf15cd29af,,53491232,1440758235,True
+AMA-036,Mellow,Amapiano,True,Mellow,3,Wikipedia | press:Gray Area | press:Music In Africa,independent,candidate,,,97245202,1524707639,True
+AMA-037,MFR Souls,Amapiano,True,MFR Souls,4,Wikipedia | press:Gray Area | press:Music In Africa | press:OkayAfrica,independent,confirmed,21c9238e-15a1-4432-aef9-86af3ba019b4,,9302808,1054251210,True
+AMA-038,Mr JazziQ,Amapiano,True,Mr JazziQ,2,Wikipedia | press:Music In Africa,independent,candidate,,,86146412,1499341089,True
+AMA-039,Mr Pilato,Amapiano,True,Mr Pilato,2,press:Capital FM Kenya | press:The Yanos Mag,independent,confirmed,05e06e32-94cc-447b-9f7e-5abca3a31c9e,,141806842,1591239318,True
+AMA-040,Murumba Pitch,Amapiano,True,Murumba Pitch,2,Wikipedia | press:Music In Africa,independent,candidate,,,61487652,1456170865,True
+AMA-041,Myztro,Amapiano,True,Myztro,3,Wikipedia | press:Gray Area | press:Music In Africa,independent,candidate,,,84963422,1497290446,True
+AMA-042,Ntate Stunna,Amapiano,True,Ntate Stunna,2,press:Music In Africa | press:OkayAfrica,independent,candidate,,,102120832,1524857823,True
+AMA-043,Oscar Mbo,Amapiano,True,Oscar Mbo,2,Wikipedia | press:The Yanos Mag,independent,candidate,,,53156422,1477963718,True
+AMA-044,Oskido,Amapiano,True,Oskido,2,Wikipedia | press:Music In Africa,independent,candidate,,,324473,417006226,True
+AMA-045,Pabi Cooper,Amapiano,True,Pabi Cooper,2,press:Music In Africa | press:OkayAfrica,independent,confirmed,1f21b4a9-df91-4433-8dad-b2ab8f86978a,,141561372,1579855112,True
+AMA-046,Pcee,Amapiano,True,Pcee,3,press:Briefly | press:IOL | press:Music In Africa,independent,confirmed,91a1db85-b937-4439-b470-f2183cef46a0,,62154602,1561005947,True
+AMA-047,Royal Musiq,Amapiano,True,Royal Musiq,3,press:Afrocritik | press:Music In Africa | press:New Times Rwanda,independent,candidate,,,127064192,1565640997,True
+AMA-048,Sam Deep,Amapiano,True,Sam Deep,2,Wikipedia | press:Music In Africa,independent,candidate,,,66139762,1465098037,True
+AMA-049,Samthing Soweto,Amapiano,True,Samthing Soweto,2,Wikipedia | press:Gray Area,independent,confirmed,a9293c0b-73e7-44e7-9ab7-a27ecf50b914,Q24053533,5611511,841013658,True
+AMA-050,Scorpion Kings,Amapiano,True,Scorpion Kings,2,Wikipedia | press:Music In Africa,independent,not_found,,,,,True
+AMA-051,Scotts Maphuma,Amapiano,True,Scotts Maphuma,3,press:Briefly | press:IOL | press:Music In Africa,independent,candidate,,,107070182,1541193578,True
+AMA-052,Semi Tee,Amapiano,True,Semi Tee,3,Wikipedia | press:Gray Area | press:Music In Africa,independent,candidate,,,,,True
+AMA-053,Sfarzo Rtee,Amapiano,True,Sfarzo Rtee,3,press:Music In Africa | press:OkayAfrica | press:The Yanos Mag,independent,candidate,,,140121282,1577809320,True
+AMA-054,Sha Sha,Amapiano,True,Sha Sha,3,Wikipedia | press:Gray Area | press:Music In Africa,independent,candidate,,,1317980,1451225939,True
+AMA-055,Shakes,Amapiano,True,Shakes,3,Wikipedia | press:Music In Africa | press:OkayAfrica,independent,confirmed,5837ec21-b15b-4587-af01-a1fe7507621a,,209638607,1682251761,True
+AMA-056,Shaunmusiq,Amapiano,True,Shaunmusiq,2,press:Music In Africa | press:The Yanos Mag,independent,candidate,,,191194617,1711556640,True
+AMA-057,Sho Madjozi,Amapiano,True,Sho Madjozi,2,Wikipedia | press:Music In Africa,independent,candidate,,,11643511,1188607542,True
+AMA-058,Soweto's Finest,Amapiano,True,Soweto's Finest,3,press:Afroconex | press:Music In Africa | press:OkayAfrica,independent,not_found,,,8979246,1753395734,True
+AMA-059,Stixx,Amapiano,True,Stixx,2,press:OkayAfrica | press:The Yanos Mag,independent,candidate,,,5343719,1525696011,True
+AMA-060,TeepeeMassoxs,Amapiano,True,TeepeeMassoxs,2,press:Music In Africa | press:OkayAfrica,independent,candidate,,,230566535,1707506300,True
+AMA-061,TitoM,Amapiano,True,TitoM,2,Wikipedia | press:Music In Africa,independent,confirmed,b15f905c-fdb4-46b8-baa0-e042fd861572,Q3527974,351281,351973082,True
+AMA-062,TNK MusiQ,Amapiano,True,TNK MusiQ,3,Wikipedia | press:Mail & Guardian | press:The Yanos Mag,independent,candidate,,,152191812,1596832792,True
+AMA-063,Tyler ICU,Amapiano,True,Tyler ICU,3,Wikipedia | press:Music In Africa | press:OkayAfrica,independent,confirmed,fcab7369-69f7-4376-8c49-2a4cf162cdc2,,15285633,1408283553,True
+AMA-064,uLazi,Amapiano,True,uLazi,3,press:IOL | press:Music In Africa | press:The Yanos Mag,independent,not_found,,,149819762,1593271176,True
+AMA-065,Uncle Waffles,Amapiano,True,Uncle Waffles,2,Wikipedia | press:Music In Africa,independent,confirmed,aec7779a-aa40-4b6e-8764-bd64b0500caf,Q109406884,163177647,1612263083,True
+AMA-066,Vigro Deep,Amapiano,True,Vigro Deep,3,Wikipedia | press:OkayAfrica | press:Pan African Music,independent,confirmed,658ea08a-edee-49fa-9aef-e664605428c7,,68905302,1471510406,True
+AMA-067,Young Stunna,Amapiano,True,Young Stunna,2,Wikipedia | press:Gray Area,independent,confirmed,e701b534-eea5-4b6c-92b7-833a4108cc58,,4027440,213619033,True
+AMA-068,Zee Nxumalo,Amapiano,True,Zee Nxumalo,3,Wikipedia | press:Music In Africa | press:OkayAfrica,independent,confirmed,6564c5fb-80cd-42a6-834a-ee4588ebccdc,Q128694020,158207492,1606439969,True
+AMA-X01,Blacko SA,Amapiano,False,Blacko SA,0,,independent,not_found,,,209671407,,False
+AMA-X02,DJ Stoks,Amapiano,False,DJ Stoks,1,press:Music In Africa,independent,not_found,,,71160192,,True
+AMA-X03,Enny Man Da Guitar,Amapiano,False,Enny Man Da Guitar,0,,independent,not_found,,,149480352,,False
+AMA-X04,Khathapillar,Amapiano,False,Khathapillar,0,,independent,candidate,,,145881992,,False
+AMA-X05,Mariechan,Amapiano,False,Mariechan,0,,independent,confirmed,83dfa07a-2453-4761-9a36-efed6d5d2554,,5230898,,False
+AMA-X06,SLY.,Amapiano,False,SLY.,1,Wikipedia,independent,candidate,,,,,False
+AMA-X07,The Therapist,Amapiano,False,The Therapist,0,,independent,candidate,,,4854930,,False
+AMA-X08,Vetkuk,Amapiano,False,Vetkuk,0,,independent,candidate,,,5191120,,False
+ASI-001,4 Hero,Asian Underground,True,4 Hero,2,Wikipedia | label:Outcaste,independent,confirmed,3d05eb8b-1644-4143-9a61-b28e33c4d85f,Q924606,81102,412275,False
+ASI-002,A. R. Rahman,Asian Underground,True,A. R. Rahman,4,Anokha | Wikipedia | label:Nasha | label:Outcaste,independent,confirmed,e0bba708-bdd3-478d-84ea-c706413bedab,Q108560,253620,3249567,True
+ASI-003,Amar,Asian Underground,True,Amar,3,Anokha | Wikipedia | label:Outcaste,independent,confirmed,f622127b-8b55-46cc-bfa1-0077f85e5278,Q430500,,,True
+ASI-004,Ananda Shankar,Asian Underground,True,Ananda Shankar,3,Wikipedia | comp:Rough Guide to the Asian Underground | label:Outcaste,independent,confirmed,d7064740-c3f6-4bc8-be8c-3f6e0e888ca1,Q2845323,9939,18267731,True
+ASI-005,Apache Indian,Asian Underground,True,Apache Indian,2,Wikipedia | label:Outcaste,independent,confirmed,ec03ebc9-33c5-46a0-a071-228cd3dc4498,Q504599,3336,3483223,True
+ASI-006,Asian Dub Foundation,Asian Underground,True,Asian Dub Foundation,3,Wikipedia | comp:Rough Guide to the Asian Underground | label:Nation,independent,confirmed,db612997-f11e-424d-8b41-cf410a433656,Q727394,1422,6114527,True
+ASI-007,Badmarsh,Asian Underground,True,Badmarsh,3,Swaraj | Wikipedia | label:Outcaste,independent,confirmed,6faf0844-7fe3-4021-9ffe-e0ecccd517ec,Q4841028,2989,28074435,True
+ASI-008,Bandish Projekt,Asian Underground,True,Bandish Projekt,2,Wikipedia | label:Bheja Fry,independent,candidate,,,306158,,True
+ASI-009,Black Star Liner,Asian Underground,True,Black Star Liner,3,Wikipedia | comp:Rough Guide to the Asian Underground | label:Outcaste,independent,confirmed,dd0ecd9d-ef3c-4eff-bd6a-79cf8b2627cb,Q4921906,64874,57844245,True
+ASI-010,DJ Vix,Asian Underground,True,DJ Vix,2,Wikipedia | label:Outcaste,independent,confirmed,ad6dca0e-2ce0-46d1-a572-b97ab04596c1,Q5205499,73315,200674310,True
+ASI-011,Dum Dum Project,Asian Underground,True,Dum Dum Project,2,Swaraj | label:Outcaste,independent,confirmed,e69c93aa-1ed2-40c8-9446-e3297ebaebc7,,1224377,195896285,True
+ASI-012,Equal I,Asian Underground,True,Equal I,2,Anokha | label:Nasha,independent,confirmed,a4998dae-5126-4d0a-95f4-3d5d70444d1e,,,,False
+ASI-013,Fun-Da-Mental,Asian Underground,True,Fun-Da-Mental,4,Swaraj | Wikipedia | comp:Rough Guide to the Asian Underground | label:Nation,independent,confirmed,228d5d6a-a705-4fb7-b2a6-ca7c97b9f721,Q1473985,309153,44212106,True
+ASI-014,Future Soundz of India,Asian Underground,True,Future Soundz of India,2,Anokha | label:Omni,independent,confirmed,fd7b8c94-aab8-4e13-8641-1438e982f9f0,,,,False
+ASI-015,Jay Sean,Asian Underground,True,Jay Sean,2,Wikipedia | label:Outcaste,independent,confirmed,e03cf5b6-d2ec-4465-adee-226b518bcfcd,Q294907,15507,23172423,True
+ASI-016,Joi,Asian Underground,True,Joi,3,Wikipedia | comp:Rough Guide to the Asian Underground | label:Nation,independent,confirmed,221a2f1c-fa46-44e9-b414-4f83cb7a7a92,Q14158255,151958,1233255974,True
+ASI-017,Juttla,Asian Underground,True,Juttla | Wayward Soul (Juttla mix) | Banco de Gaia (Juttla mix),3,Swaraj | Wikipedia | label:Nation,independent,confirmed,331058ad-2c9a-40b3-993b-25d98579e972,,,413106074,True
+ASI-018,Kingsuk Biswas,Asian Underground,True,Kingsuk Biswas,2,Anokha | Wikipedia,independent,confirmed,bf6ff367-914d-4990-a0e3-0a7bd10b05d0,,,,True
+ASI-019,M.I.A.,Asian Underground,True,M.I.A.,2,Wikipedia | press:Hyphen Magazine,independent,confirmed,7cf0ea9d-86b9-4dad-ba9e-2355a64899ea,Q204019,3878,14677454,True
+ASI-020,Mo Magic,Asian Underground,True,Mo Magic,2,comp:Rough Guide to the Asian Underground | label:Outcaste,independent,confirmed,7d90b955-13c3-4476-bb08-a5e09b3afd74,,,,True
+ASI-021,Nitin Sawhney,Asian Underground,True,Nitin Sawhney,3,Swaraj | Wikipedia | label:Outcaste,independent,confirmed,bc3d74c5-9328-4a1b-8014-3ecdb3dababe,Q1396434,1162,1190709,True
+ASI-022,Osmani Soundz,Asian Underground,True,Osmani Soundz,4,Anokha | label:Hundred Colours | label:Nasha | label:Omni,independent,confirmed,0a9e6e8a-7005-4222-8af3-27025ac74455,,,,False
+ASI-023,Panjabi MC,Asian Underground,True,Panjabi MC,2,Wikipedia | label:Outcaste,independent,confirmed,fbab6da8-e1e4-4927-b669-502a6e37a8d6,Q1346896,1811,29296660,True
+ASI-024,Ravi Harris And The Prophets,Asian Underground,True,Ravi Harris And The Prophets,2,comp:Rough Guide to the Asian Underground | label:Outcaste,independent,confirmed,baabbfb9-43cd-4507-bbdb-5345606d0156,,,,True
+ASI-025,Rishi Rich,Asian Underground,True,Rishi Rich | Craig David (Rishi Rich remix),2,Wikipedia | label:Outcaste,independent,confirmed,db1307f7-e900-4a9c-b0b0-74f3b18a3315,,16603,18477086,True
+ASI-026,State of Bengal,Asian Underground,True,State of Bengal,5,Anokha | Swaraj | Wikipedia | comp:Rough Guide to the Asian Underground | label:Omni,independent,confirmed,3edce7a9-7d97-4a0b-96ef-e791101e67ed,Q4050069,188057,2945400,True
+ASI-027,Swami,Asian Underground,True,Swami,2,Wikipedia | label:Nation,mb_tag,confirmed,48f2decd-51aa-42ce-acff-f9171b9de1b4,Q7653142,,,True
+ASI-028,Talvin Singh,Asian Underground,True,Talvin Singh | Mahatma T,6,Anokha | Wikipedia | comp:Rough Guide to the Asian Underground | label:Nation | label:Omni | label:Outcaste,independent,confirmed,4fafdd2b-4cd0-4cc7-a338-cd94cfceeea4,,4991,377631,True
+ASI-029,TJ Rehmi,Asian Underground,True,TJ Rehmi | Trilok Gurtu (T.J. Rehmi remix) | T.J. Rehmi,4,Swaraj | comp:Rough Guide to the Asian Underground | label:Nation | label:Outcaste,independent,confirmed,c63e4525-bea4-48f5-bf31-85e16ba27e98,,75854,3034159,True
+ASI-030,Uzma,Asian Underground,True,Uzma,2,comp:Rough Guide to the Asian Underground | label:Nation,independent,confirmed,b4de4f0d-d2ed-41af-8ed6-ee6c3f411802,,,,True
+ASI-X01,Bhangra Knights,Asian Underground,False,Bhangra Knights vs Husan,1,label:Outcaste,independent,not_found,,,,,False
+ASI-X02,Cornershop,Asian Underground,False,Cornershop,1,Wikipedia,independent,confirmed,92046be7-0927-4835-a4ed-a90416747d53,Q1134101,541,,True
+ASI-X03,James Asher,Asian Underground,False,James Asher,1,comp:Rough Guide to the Asian Underground,independent,confirmed,8bee3098-9d1c-42b6-a13e-b9100c86c03c,Q6128893,1960,,True
+ASI-X04,Kwanzaa Posse,Asian Underground,False,Kwanzaa Posse,1,label:Outcaste,independent,confirmed,bcb73579-8012-45f6-8626-3a1d78a24ebf,,253908,,False
+ASI-X05,Lelonek,Asian Underground,False,Lelonek,1,Anokha,independent,confirmed,7cd7d023-7e9e-489e-91ba-e2ced8234f48,,,,False
+ASI-X06,Maad Ethics,Asian Underground,False,Maad Ethics,1,Swaraj,independent,confirmed,510f7b27-5fdb-4581-b28e-e30ed4fd5978,,,,False
+ASI-X07,Marco Polo Cecere,Asian Underground,False,Marco Polo Cecere,1,label:Outcaste,independent,confirmed,31ede1c8-825b-48fb-a472-70072fbc4776,,1060507,,False
+ASI-X08,Mykel Angel,Asian Underground,False,Mykel Angel,1,label:Outcaste,independent,confirmed,6e41e6ae-58ad-469d-8bee-fffacf10fe24,,,,False
+ASI-X09,Orchestral World Groove,Asian Underground,False,Orchestral World Groove,1,comp:Rough Guide to the Asian Underground,independent,confirmed,8662788a-90ca-4c16-ac8c-6ed98da1b37e,,,,True
+ASI-X10,Shazia Manzoor,Asian Underground,False,Shazia Manzoor,1,label:Outcaste,independent,confirmed,1599fa5d-9d30-46e3-8e9e-588d322cdf71,Q14159215,99019,,False
+ASI-X11,ShivaNova,Asian Underground,False,ShivaNova,1,comp:Rough Guide to the Asian Underground,independent,confirmed,e748c931-cfc5-483c-859d-e8a5bf440b71,,,,True
+ASI-X12,Sister India,Asian Underground,False,Sister India,1,comp:Rough Guide to the Asian Underground,independent,confirmed,f4a8dbaf-a32c-480a-8fba-b15bef2ab3f6,,,,True
+ASI-X13,The Milky Bar Kid,Asian Underground,False,The Milky Bar Kid,1,Anokha,independent,candidate,,,,,False
+ASI-X14,Trellis,Asian Underground,False,Trellis,1,label:Outcaste,independent,confirmed,ba4b97c5-1c44-4d04-9028-bb5095313c43,,,,False
+ASI-X15,Viragi,Asian Underground,False,Viragi,1,Swaraj,independent,confirmed,1f9491ee-ca99-466c-87fd-8aae76473741,,1230675,,True
+ASI-X16,Zeb,Asian Underground,False,Zeb,1,label:Outcaste,independent,confirmed,d28221cf-b010-42ef-b601-922958ba0a8d,,87920,,False
+KYI-001,Andriy Kostyukov,Kyiv underground techno,True,Andriy Kostyukov,3,"comp:From Ukraine, For Ukraine | label:Mystictrax | label:Standard Deviation",independent,confirmed,e0cca4ee-cab8-4a8d-9be6-e9aac29cdc08,,,1659460232,False
+KYI-002,Biøs,Kyiv underground techno,True,Biøs,3,comp:Together for Ukraine | label:Mystictrax | label:Standard Deviation,independent,confirmed,eeee55db-5b71-487f-821a-da7f97eadf81,,,,False
+KYI-003,Bodro,Kyiv underground techno,True,Bodro,4,Cxema | comp:Together for Ukraine | label:Mystictrax | label:Standard Deviation,independent,confirmed,501cb062-acb0-42c8-8f0f-3dd5a3f2844d,,7821150,985969958,False
+KYI-004,Borys,Kyiv underground techno,True,Borys,2,Cxema | Strichka festival,independent,candidate,,,,,False
+KYI-005,Chaosy,Kyiv underground techno,True,Chaosy,2,"comp:From Ukraine, For Ukraine | label:Standard Deviation",independent,confirmed,0292b88c-3c3b-4769-bdf2-2ecc40c5e6e5,,,1611856580,False
+KYI-006,D.Dan,Kyiv underground techno,True,D.Dan,3,comp:Together for Ukraine | label:Mystictrax | label:Standard Deviation,independent,confirmed,505adc4e-cd51-4ee2-b9f2-f6f052394ba8,,12041326,548613499,False
+KYI-007,Demian Feriy,Kyiv underground techno,True,Demian Feriy,2,Cxema | label:Mystictrax,independent,confirmed,e2e4a5bf-9b6d-473b-93ec-ec783be06bf6,,,1063055185,True
+KYI-008,Distortion (UA),Kyiv underground techno,True,Distortion (UA),3,comp:Together for Ukraine | label:Mystictrax | label:Standard Deviation,independent,confirmed,78fee07c-0a89-4baa-b7a1-11360c212521,,,1592126790,False
+KYI-009,DJ Tool,Kyiv underground techno,True,DJ Tool,3,comp:Together for Ukraine | label:Mystictrax | label:Standard Deviation,independent,confirmed,67f656b2-e555-4566-9987-4ddfab4fe06a,,189062,262916683,True
+KYI-010,Ezy,Kyiv underground techno,True,Ezy,3,comp:Together for Ukraine | label:Mystictrax | label:Standard Deviation,independent,confirmed,276ee4d8-90d1-4623-83ed-e307c67a693e,,,171726933,False
+KYI-011,Gael,Kyiv underground techno,True,Gael,3,Cxema | comp:BITE Shedding Skin | label:Standard Deviation,independent,confirmed,e5ddb0ff-6d5d-487e-8c57-a53cb2759a7f,,819798,1365793424,True
+KYI-012,Hanna Svirska,Kyiv underground techno,True,Hanna Svirska,4,"Cxema | comp:From Ukraine, For Ukraine | label:Mystictrax | label:Standard Deviation",independent,confirmed,6157a975-84a5-4470-a2c5-0502ac9ffa39,,,1567441792,True
+KYI-013,Incorrect Waves,Kyiv underground techno,True,Incorrect Waves,5,comp:Together for Ukraine | label:Mystictrax | label:NECHTO | label:Pure Tool | label:Standard Deviation,independent,confirmed,20d08688-14f3-4e93-b16a-77acdf50cedd,,,1474324553,True
+KYI-014,John Object,Kyiv underground techno,True,John Object,3,Cxema | Wikipedia | label:Standard Deviation,independent,confirmed,b93fe579-868b-47ba-a2f5-17275f2c8b8a,,106054452,1530478251,True
+KYI-015,Julia Govor,Kyiv underground techno,True,Julia Govor,3,comp:Together for Ukraine | label:Mystictrax | label:Standard Deviation,independent,confirmed,98c27a47-6d0a-4786-9996-27de7c3bc817,,,542196965,False
+KYI-016,Katarina Gryvul,Kyiv underground techno,True,Katarina Gryvul,2,"comp:From Ukraine, For Ukraine | label:Standard Deviation",independent,confirmed,203d3a87-3eb8-4a1d-8b3d-bb4009ae98a4,,82513092,1493340533,False
+KYI-017,Koloah,Kyiv underground techno,True,Koloah,2,"comp:From Ukraine, For Ukraine | press:Don't Take Fake",independent,candidate,,,,530024616,True
+KYI-018,Lectromagnetique,Kyiv underground techno,True,Lectromagnetique,3,label:Mystictrax | press:Calvert Journal | press:Igloo Magazine,independent,candidate,,,,838378064,True
+KYI-019,Lostlojic,Kyiv underground techno,True,Lostlojic,3,comp:Together for Ukraine | label:Mystictrax | label:Standard Deviation,independent,confirmed,4805f5d0-e11c-4f98-b655-00141a4fef01,,,405782133,False
+KYI-020,Louwave,Kyiv underground techno,True,Louwave,3,"comp:From Ukraine, For Ukraine | label:NECHTO | label:Standard Deviation",independent,confirmed,42ab9d10-2123-482c-9bc1-9b0fe2c067e9,,,1527621301,False
+KYI-021,Maryana Klochko,Kyiv underground techno,True,Maryana Klochko,3,"Cxema | comp:From Ukraine, For Ukraine | label:Standard Deviation",independent,confirmed,186c8ad9-caf1-4813-9761-22cc361db7d8,,115061672,1542599787,False
+KYI-022,Nastya Vogan,Kyiv underground techno,True,Nastya Vogan,4,Cxema | comp:BITE Shedding Skin | label:Standard Deviation | press:Calvert Journal,independent,confirmed,14622953-7c00-46ff-93eb-81c4a993790a,,115061652,1542599832,True
+KYI-023,Oleksii Podat,Kyiv underground techno,True,Oleksii Podat,2,Cxema | press:Don't Take Fake,independent,candidate,,,159549952,1608380097,True
+KYI-024,Omon Breaker,Kyiv underground techno,True,Omon Breaker,4,comp:BITE Shedding Skin | comp:Together for Ukraine | label:Mystictrax | label:Standard Deviation,independent,confirmed,369adf02-4dff-48f8-ab8f-ab73ef9910a8,,,1517584656,True
+KYI-025,Poly Chain,Kyiv underground techno,True,Poly Chain,4,Cxema | comp:Together for Ukraine | event:Boiler Room Kyiv 2019 | label:Mystictrax,independent,candidate,,,,1266762852,False
+KYI-026,Potreba,Kyiv underground techno,True,Potreba,3,Cxema | Strichka festival | press:Gray Area,independent,candidate,,,,1623219545,False
+KYI-027,Radiant Futur,Kyiv underground techno,True,Radiant Futur,2,Cxema | label:Mystictrax,independent,candidate,,,,1444730983,False
+KYI-028,Recid,Kyiv underground techno,True,Recid,3,Cxema | label:NECHTO | label:Standard Deviation,independent,confirmed,fa0e3317-8545-47c5-9a24-edfb329b4b4c,,4394593,598263106,True
+KYI-029,Spekulant,Kyiv underground techno,True,Spekulant,2,Cxema | event:Boiler Room Kyiv 2019,independent,confirmed,46eb9b51-a7eb-4561-b457-1c06816f4e56,,,,False
+KYI-030,Stanislav Tolkachev,Kyiv underground techno,True,Stanislav Tolkachev,2,Cxema | label:NECHTO,independent,confirmed,762d4689-a7d9-4219-897d-20760387a7bf,,369507,352041486,False
+KYI-031,Tofudj,Kyiv underground techno,True,Tofudj,3,Cxema | event:Boiler Room Kyiv 2019 | label:Standard Deviation,independent,candidate,,,,1527622930,True
+KYI-032,Ujif Notfound,Kyiv underground techno,True,Ujif Notfound,2,Cxema | Wikipedia,independent,confirmed,b15f83cf-ad2c-4274-8c59-0e534c9ba120,,334786191,1862910594,True
+KYI-033,Voin Oruwu,Kyiv underground techno,True,Voin Oruwu,3,Cxema | label:NECHTO | label:Standard Deviation,independent,confirmed,51806d9d-53ab-4b15-a6c5-4a2ff938a21c,,43950322,1364696695,True
+KYI-034,Wulffius,Kyiv underground techno,True,Wulffius,3,Cxema | press:Calvert Journal | press:Gray Area,independent,candidate,,,,,False
+KYI-X01,Alex Schultz,Kyiv underground techno,False,Alex Schultz,1,label:Pure Tool,independent,candidate,,,,,True
+KYI-X02,Bakunn,Kyiv underground techno,False,Bakunn,1,Cxema,independent,not_found,,,,,True
+KYI-X03,Danilenko,Kyiv underground techno,False,Danilenko,1,label:Pure Tool,independent,candidate,,,,,True
+KYI-X04,E03,Kyiv underground techno,False,E03,1,Cxema,independent,candidate,,,,,True
+KYI-X05,Genetica,Kyiv underground techno,False,Genetica,1,label:Standard Deviation,independent,candidate,,,13415879,,False
+KYI-X06,Gulaev,Kyiv underground techno,False,Gulaev,1,label:Pure Tool,independent,not_found,,,,,True
+KYI-X07,Hatroneli (Mitya Ostudinov),Kyiv underground techno,False,Hatroneli (Mitya Ostudinov),1,Cxema,independent,not_found,,,,,False
+KYI-X08,Ostap Oleksyn,Kyiv underground techno,False,Ostap Oleksyn,1,label:Pure Tool,independent,candidate,,,,,True
+KYI-X09,Pogulyay,Kyiv underground techno,False,Pogulyay,1,Cxema,independent,not_found,,,,,True
+KYI-X10,Raavel,Kyiv underground techno,False,Raavel,1,label:Mystictrax,independent,candidate,,,,,False
+KYI-X11,Sider,Kyiv underground techno,False,Sider,1,label:Mystictrax,independent,candidate,,,,,False
+KYI-X12,Vitalii Shevchenko,Kyiv underground techno,False,Vitalii Shevchenko,1,label:Pure Tool,independent,candidate,,,,,True
+KYI-X13,Алексей Быстрый,Kyiv underground techno,False,Алексей Быстрый,1,label:Pure Tool,independent,not_found,,,,,True
+MAH-001,3enba,Mahraganat,True,3enba,2,Wikipedia | press:CairoScene,independent,candidate,,,,,True
+MAH-002,Abyusif,Mahraganat,True,Abyusif,2,Wikipedia | dj:Ma3azef (NTS show),independent,not_found,,,13237499,1473505796,True
+MAH-003,Amr Haha,Mahraganat,True,Amr Haha | Team Amr Haha,2,Wikipedia | label:100Copies,independent,not_found,,,,1018762218,True
+MAH-004,DJ Figo,Mahraganat,True,Figo | DJ Figo,7,Wikipedia | dj:Ma3azef (NTS show) | film:Electro Chaabi | label:100Copies | press:Afropop Worldwide | press:Al Jazeera | press:The FADER,independent,candidate,,,,,True
+MAH-005,DJ Totti,Mahraganat,True,DJ Totti,2,Wikipedia | press:CairoScene,independent,candidate,,,49288742,1497562824,False
+MAH-006,El Dakhlaweya,Mahraganat,True,الدخلاوية | El Dakhlaweya,3,Wikipedia | dj:Mahraganat Podcast (wah6ah) | label:100Copies,independent,not_found,,,,1522774902,True
+MAH-007,El Madfaagya,Mahraganat,True,El Madfaagya | El Madfaageya | Madf3gya,4,Wikipedia | dj:Ma3azef (NTS show) | label:100Copies | press:Mada Masr,independent,not_found,,,,1488527460,True
+MAH-008,El Sawareekh,Mahraganat,True,El Sawareekh,3,press:CairoScene | press:Forbes Middle East | press:Music In Africa,independent,not_found,,,11677719,1193802307,True
+MAH-009,Filo,Mahraganat,True,Filo,2,Wikipedia | dj:Ma3azef (NTS show),independent,candidate,,,,,True
+MAH-010,Hamo Bika,Mahraganat,True,Hamo Bika,2,Wikipedia | press:Al Jazeera,independent,candidate,,,52675902,1489527012,True
+MAH-011,Hassan Shakosh,Mahraganat,True,Hassan Shakosh,4,Wikipedia | press:Arab News | press:Gulf News | press:PEN America,independent,confirmed,a2ea4c03-7132-4044-a67c-43e6e9d35985,,69192612,1472223274,True
+MAH-012,Mohamed Ramadan,Mahraganat,True,Mohamed Ramadan,2,Wikipedia | press:The National,independent,confirmed,53964800-5093-4e97-960b-16dcdd0a1710,Q12240515,7444722,1208302695,True
+MAH-013,Oka,Mahraganat,True,Oka,3,Wikipedia | dj:Ma3azef (NTS show) | film:Electro Chaabi,independent,candidate,,,,,True
+MAH-014,Oka W Ortega,Mahraganat,True,Oka W Ortega W Shehta | Oka W Ortega,3,Wikipedia | dj:Ma3azef (NTS show) | film:Electro Chaabi,independent,not_found,,,,,True
+MAH-015,Omar Kamal,Mahraganat,True,Omar Kamal,3,Wikipedia | press:CairoScene | press:The New Arab,independent,confirmed,76fdac06-c678-47ec-be6a-e1ed70eb3333,,11231698,1472223274,True
+MAH-016,Ortega,Mahraganat,True,Ortega,3,Wikipedia | dj:Ma3azef (NTS show) | film:Electro Chaabi,independent,candidate,,,,,True
+MAH-017,Rozzma,Mahraganat,True,Rozzma,3,dj:Ma3azef (NTS show) | press:CairoScene | press:Pan African Music,independent,candidate,,,,1296557896,True
+MAH-018,Sadat,Mahraganat,True,Sadat,8,Wikipedia | dj:Cairo Liberation Front | dj:Ma3azef (NTS show) | event:Cairo Jazz Club electro-shaabi night | film:Electro Chaabi | label:100Copies | press:Al Jazeera | press:The Quietus,independent,candidate,,,,,True
+MAH-019,Wegz,Mahraganat,True,Wegz,2,Wikipedia | press:Slate,independent,confirmed,459d9d06-5d9b-4bc1-a619-91e4e06160d1,,253117952,1451910317,True
+MAH-X01,Abosahar,Mahraganat,False,Abosahar,1,dj:Ma3azef (NTS show),independent,candidate,,,,,False
+MAH-X02,ABW ALshW8 - FRSKA - ASTRIW - KABW TWZI3 ABW ALshW8,Mahraganat,False,ABW ALshW8 - FRSKA - ASTRIW - KABW TWZI3 ABW ALshW8,1,dj:Ma3azef (NTS show),independent,not_found,,,,,False
+MAH-X03,Awad El Doukhy,Mahraganat,False,Awad El Doukhy,1,dj:Ma3azef (NTS show),independent,not_found,,,,,False
+MAH-X04,Benzima,Mahraganat,False,Benzima,1,dj:Ma3azef (NTS show),independent,not_found,,,,,True
+MAH-X05,Bonbony,Mahraganat,False,Bonbony,1,curator:Amina Kaabi (Apple Music),independent,not_found,,,,,False
+MAH-X06,El Mokh,Mahraganat,False,El Mokh,0,,independent,not_found,,,,,False
+MAH-X07,Fiftyano Beats,Mahraganat,False,Fiftyano Beats,0,,independent,not_found,,,,,False
+MAH-X08,Hantbaks,Mahraganat,False,Hantbaks,0,,independent,not_found,,,,,False
+MAH-X09,Hoda Nasser,Mahraganat,False,Hoda Nasser,1,dj:Mahraganat Podcast (wah6ah),independent,not_found,,,,,True
+MAH-X10,Khaled Maykal,Mahraganat,False,Khaled Maykal,1,dj:Ma3azef (NTS show),independent,not_found,,,,,True
+MAH-X11,Liqid,Mahraganat,False,Liqid,1,dj:Ma3azef (NTS show),independent,candidate,,,,,False
+MAH-X12,Mafia El Avatar02,Mahraganat,False,Mafia El Avatar02,1,dj:Mahraganat Podcast (wah6ah),independent,not_found,,,,,True
+MAH-X13,Monika X Umi,Mahraganat,False,Monika X Umi,0,,independent,not_found,,,,,False
+MAH-X14,Muqata'a,Mahraganat,False,Muqata'a,1,dj:Ma3azef (NTS show),independent,candidate,,,,,False
+MAH-X15,Ngom,Mahraganat,False,Ngom,1,dj:Cairo Liberation Front,independent,candidate,,,,,True
+MAH-X16,Org Osama El Soger,Mahraganat,False,Org Osama El Soger,1,dj:Ma3azef (NTS show),independent,not_found,,,,,False
+MAH-X17,Ramy Blazin,Mahraganat,False,Ramy Blazin,1,dj:Ma3azef (NTS show),independent,not_found,,,,,True
+MAH-X18,Team Matbaa,Mahraganat,False,Team Matbaa,1,label:100Copies,independent,not_found,,,,,True
+MAH-X19,The Synaptik,Mahraganat,False,The Synaptik,1,dj:Ma3azef (NTS show),independent,candidate,,,,,True
+MAH-X20,حسن البرنس,Mahraganat,False,حسن البرنس,1,dj:Mahraganat Podcast (wah6ah),independent,not_found,,,,,True
+NEO-001,Arca,Neoperreo,True,Arca,2,Wikipedia | press:Hypebot/Chartmetric,independent,confirmed,f7625f34-1799-42a4-a1c6-22b5377c767b,Q16149863,54453,948498542,True
+NEO-002,Bad Gyal,Neoperreo,True,Bad Gyal,3,Neoperreo collective | Wikipedia | press:Bandcamp Daily,independent,confirmed,9cb2e99f-d0ba-4aa5-a371-0006b0d34090,Q25432114,11359554,1174817313,True
+NEO-003,Bellakath,Neoperreo,True,Bellakath,3,dj:Serato 'neoperreo vol 1' | press:Hypebot/Chartmetric | press:MDZ Online,independent,confirmed,89d2befc-5884-4e91-ae96-74cc63db7c7a,Q122386384,84157872,1527614312,True
+NEO-004,Charly Gynn,Neoperreo,True,Charly Gynn,2,dj:Serato 'neoperreo vol 1' | press:Bandcamp Daily,independent,candidate,,,59502112,,True
+NEO-005,cherry chola,Neoperreo,True,cherry chola,3,Wikipedia | dj:Serato 'neoperreo vol 1' | press:VICE,independent,confirmed,031c142a-0568-4cd6-b6c0-303476c87a93,,182458527,1643716595,True
+NEO-006,Chico Sonido,Neoperreo,True,Chico Sonido,3,Wikipedia | dj:Serato 'neoperreo vol 1' | press:Bandcamp Daily,independent,confirmed,d94569e3-c035-4632-b43f-76edf41728d8,,496632,323526580,True
+NEO-007,Dinamarca,Neoperreo,True,Dinamarca,3,Wikipedia | press:Bandcamp Daily | press:Remezcla,independent,confirmed,ad35e71a-b119-4856-bc87-a022ac6ce376,,869356,943853620,True
+NEO-008,DJ Sustancia,Neoperreo,True,DJ Sustancia,2,Neoperreo collective | Wikipedia,independent,confirmed,c1b0862c-7126-4fe7-bc0f-8f8b80b78d07,,65714102,1406424984,True
+NEO-009,El Plvybxy,Neoperreo,True,El Plvybxy,2,Neoperreo collective | editorial:SoundCloud Stories,independent,candidate,,,14612617,1372797149,True
+NEO-010,Florentino,Neoperreo,True,Florentino,3,Wikipedia | press:Bandcamp Daily | press:Remezcla,independent,confirmed,8b433ee3-e34b-4ca3-9878-713540eae578,,4159490,1340444790,True
+NEO-011,Isabella Lovestory,Neoperreo,True,Isabella Lovestory,4,Wikipedia | dj:Serato 'neoperreo vol 1' | editorial:SoundCloud Stories | press:Hypebot/Chartmetric,independent,confirmed,663981c5-3908-4845-abf8-40a3f8edb0ac,Q115492161,15212935,1393154498,True
+NEO-012,Jace Kimura,Neoperreo,True,Jace Kimura,2,dj:Serato 'neoperreo vol 1' | press:Bandcamp Daily,independent,not_found,,,,,True
+NEO-013,Jamez Manuel,Neoperreo,True,Jamez Manuel,4,Neoperreo collective | press:Bandcamp Daily | press:Boiler Room | press:The FADER,independent,candidate,,,,,True
+NEO-014,Kelman Duran,Neoperreo,True,Kelman Duran,2,Neoperreo collective | Wikipedia,independent,confirmed,a8e89f8e-1ed7-4aaf-9f87-31b8baec1133,Q120871206,12944723,1155880477,True
+NEO-015,Khaled,Neoperreo,True,Khaled,2,Neoperreo collective | Wikipedia,independent,candidate,,,,,True
+NEO-016,King Doudou,Neoperreo,True,King Doudou,4,Neoperreo collective | Wikipedia | editorial:SoundCloud Stories | press:Bandcamp Daily,independent,candidate,,,8034089,1001525076,True
+NEO-017,La Favi,Neoperreo,True,La Favi,5,Wikipedia | dj:Serato 'neoperreo vol 1' | editorial:SoundCloud Stories | label:Terror Negro | press:Bandcamp Daily,independent,confirmed,caf0a008-3104-4682-ba7a-b6693c6af17c,,10951002,1149273403,True
+NEO-018,La Goony Chonga,Neoperreo,True,La Goony Chonga,2,Wikipedia | press:INTO,independent,confirmed,ccc7033a-15ad-4adb-b547-3a93dee4abc0,Q81856517,11806061,1872165669,True
+NEO-019,La Zowi,Neoperreo,True,La Zowi,2,Neoperreo collective | Wikipedia,independent,confirmed,5d704b62-ecb2-4129-93c5-6e40f9189fa8,,10951012,1272121428,True
+NEO-020,lila sky,Neoperreo,True,lila sky,2,Wikipedia | dj:Serato 'neoperreo vol 1',independent,confirmed,8b6a21fe-002d-469c-aa9c-3216e00aff09,,140042542,1577662728,True
+NEO-021,Lizz,Neoperreo,True,Lizz,3,Neoperreo collective | Wikipedia | dj:Serato 'neoperreo vol 1',independent,confirmed,24f46a08-ba99-4682-8c08-4968cb0cf1ff,,2017581,1313363247,True
+NEO-022,MC Buzz,Neoperreo,True,MC Buzz,2,Neoperreo collective | press:Bandcamp Daily,independent,candidate,,,,621431022,True
+NEO-023,Ms Nina,Neoperreo,True,Ms Nina,8,Neoperreo collective | Wikipedia | dj:Serato 'neoperreo vol 1' | label:Terror Negro | press:Bandcamp Daily | press:Billboard | press:Grammy.com | press:Hypebot/Chartmetric,independent,confirmed,259ae350-462f-4779-a45c-a6f3472878f5,,223925455,182061720,True
+NEO-024,Paul Marmota,Neoperreo,True,Paul Marmota,3,Wikipedia | editorial:SoundCloud Stories | press:Bandcamp Daily,independent,candidate,,,1416031,410761315,True
+NEO-025,Rosa Perreo,Neoperreo,True,Rosa Perreo,2,press:Remezcla | press:Time Out,mb_tag,candidate,,,,,True
+NEO-026,Rosa Pistola,Neoperreo,True,Rosa Pistola,2,Wikipedia | dj:Serato 'neoperreo vol 1',independent,confirmed,eaa604a3-13d5-4d1b-9ef7-34407964c01c,,14719913,1378467972,True
+NEO-027,Sasha Sathya,Neoperreo,True,Sasha Sathya,2,Wikipedia | press:Bandcamp Daily,independent,confirmed,f08dd48a-eca5-4379-afbf-237fb69f243e,,11834995,,True
+NEO-028,Sassyggirl,Neoperreo,True,Sassyggirl,3,Neoperreo collective | Wikipedia | editorial:SoundCloud Stories,independent,confirmed,af60e1f7-2e7b-4fb5-8842-9e7670e3edc1,,68268262,1525283968,True
+NEO-029,Six Sex,Neoperreo,True,Six Sex,2,Wikipedia | dj:Serato 'neoperreo vol 1',independent,confirmed,78871594-2fc1-4a4d-bd78-4c67cddcaf1c,Q133452011,69313502,1485483068,True
+NEO-030,Somadamantina,Neoperreo,True,Somadamantina,2,Neoperreo collective | Wikipedia,independent,candidate,,,12381638,,True
+NEO-031,Taichu,Neoperreo,True,Taichu,2,Wikipedia | dj:Serato 'neoperreo vol 1',independent,confirmed,4cbb96e9-0418-49e3-a37e-4d2f08fcf90c,,63835332,1488060428,True
+NEO-032,Talisto,Neoperreo,True,Talisto,2,press:Bandcamp Daily | press:The FADER,independent,confirmed,6277db55-f776-4268-9e42-f860e5ffee41,,9846742,1084782442,True
+NEO-033,TECH GRL,Neoperreo,True,TECH GRL,3,Neoperreo collective | Wikipedia | press:Boiler Room,independent,candidate,,,,,True
+NEO-034,Tomasa del Real,Neoperreo,True,Tomasa del Real,7,Neoperreo collective | Wikipedia | dj:Serato 'neoperreo vol 1' | editorial:SoundCloud Stories | label:Terror Negro | press:Bandcamp Daily | press:Remezcla,independent,confirmed,9804721b-c6b0-40b9-8b95-97dc16e36f39,Q52274816,9846740,1084782439,True
+NEO-035,Ynfynyt Scroll,Neoperreo,True,Ynfynyt Scroll,2,Neoperreo collective | press:Remezcla,independent,candidate,,,,,True
+NEO-036,Yung Beef,Neoperreo,True,Yung Beef,2,Neoperreo collective | Wikipedia,independent,candidate,,,,,True
+NEO-X01,Babydoll,Neoperreo,False,Babydoll,1,Neoperreo collective,independent,candidate,,,1225706,,False
+NEO-X02,Bruno LC,Neoperreo,False,Bruno LC,1,Neoperreo collective,independent,candidate,,,11144364,,False
+NEO-X03,Caleb Calloway,Neoperreo,False,Caleb Calloway,0,,mb_tag,confirmed,b120ffa9-31ea-4b03-8961-d94d12cd1610,,5416089,,False
+NEO-X04,Cloroformo,Neoperreo,False,Cloroformo,1,Neoperreo collective,independent,not_found,,,,,False
+NEO-X05,Coral Casino,Neoperreo,False,Coral Casino,1,press:Remezcla,independent,candidate,,,,,True
+NEO-X06,Damelove,Neoperreo,False,Damelove,0,,mb_tag,candidate,,,,,False
+NEO-X07,Deprerreo,Neoperreo,False,Deprerreo,0,,mb_tag,candidate,,,,,False
+NEO-X08,El Jordan 23,Neoperreo,False,El Jordan 23,1,dj:Serato 'neoperreo vol 1',independent,confirmed,2583835e-a6ac-4f13-9fff-97b02e50ecdf,,73154992,,True
+NEO-X09,Esa Mi Pau,Neoperreo,False,Esa Mi Pau,1,press:Bandcamp Daily,independent,not_found,,,,,True
+NEO-X10,Eurowitch,Neoperreo,False,Eurowitch,0,,mb_tag,candidate,,,,,False
+NEO-X11,Future Angel,Neoperreo,False,Future Angel,1,Neoperreo collective,independent,not_found,,,,,False
+NEO-X12,Jhon Tara,Neoperreo,False,Jhon Tara,1,Neoperreo collective,independent,not_found,,,,,False
+NEO-X13,Jossie A,Neoperreo,False,Jossie A,1,dj:Serato 'neoperreo vol 1',independent,candidate,,,214185585,,True
+NEO-X14,K.HOLE KARDASHIAN PACK,Neoperreo,False,K.HOLE KARDASHIAN PACK,1,Neoperreo collective,independent,not_found,,,,,False
+NEO-X15,Kelvin T,Neoperreo,False,Kelvin T,1,Neoperreo collective,independent,candidate,,,,,False
+NEO-X16,Kinder Malo,Neoperreo,False,Kinder Malo,1,Wikipedia,independent,candidate,,,11098924,,True
+NEO-X17,La Albany,Neoperreo,False,La Albany,1,Neoperreo collective,independent,not_found,,,,,False
+NEO-X18,La Cebolla,Neoperreo,False,La Cebolla,1,Neoperreo collective,independent,candidate,,,,,False
+NEO-X19,Las Sucias,Neoperreo,False,Las Sucias,1,press:Remezcla,independent,confirmed,e94a7917-99d4-45a8-a468-fec0ed37c400,,,,True
+NEO-X20,Machetero,Neoperreo,False,Machetero,0,,mb_tag,candidate,,,,,False
+NEO-X21,Maldy,Neoperreo,False,Maldy,1,dj:Serato 'neoperreo vol 1',independent,confirmed,9d2097eb-c989-4c16-9296-5c909ec6cca2,Q113657895,5096310,,True
+NEO-X22,NATTI NATASHA,Neoperreo,False,NATTI NATASHA,1,dj:Serato 'neoperreo vol 1',independent,confirmed,25be91ac-7d7c-441f-a7d2-98e35d642e4c,Q6980368,157337702,,True
+NEO-X23,Pieri,Neoperreo,False,Pieri,1,dj:Serato 'neoperreo vol 1',independent,candidate,,,5247353,,True
+NEO-X24,RASTRI,Neoperreo,False,RASTRI,1,Neoperreo collective,independent,not_found,,,,,False
+NEO-X25,Rattlesnakke,Neoperreo,False,Rattlesnakke,1,Neoperreo collective,independent,candidate,,,71610042,,False
+NEO-X26,Santa Muerte,Neoperreo,False,Santa Muerte,1,press:Remezcla,independent,candidate,,,,,True
+NEO-X27,Sara Hebe,Neoperreo,False,Sara Hebe,1,Wikipedia,mb_tag,confirmed,d7741af8-d0a4-410d-afeb-36c60889fab4,Q25400561,4779871,,True
+NEO-X28,Standly,Neoperreo,False,Standly,1,dj:Serato 'neoperreo vol 1',independent,confirmed,818d73de-7310-4f6a-a419-8b84d0bc46dd,Q118959404,75429362,,True
+NEO-X29,Stripclab,Neoperreo,False,Stripclab,1,Neoperreo collective,independent,candidate,,,,,False
+NEO-X30,Sylvia,Neoperreo,False,Sylvia,1,Neoperreo collective,independent,candidate,,,,,False
+NEO-X31,Sückie,Neoperreo,False,Sückie,1,Neoperreo collective,independent,not_found,,,,,False
+NEO-X32,Tengo Flow,Neoperreo,False,Tengo Flow,1,Neoperreo collective,independent,not_found,,,,,False
+NEO-X33,York Delhampa,Neoperreo,False,York Delhampa,1,press:Bandcamp Daily,independent,not_found,,,,,True
+NEO-X34,Young Miko,Neoperreo,False,Young Miko,1,dj:Serato 'neoperreo vol 1',independent,confirmed,c4442130-e7f2-40aa-bcab-b921cc45a365,Q117349631,139171932,,True

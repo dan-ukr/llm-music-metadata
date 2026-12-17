@@ -1,0 +1,3 @@
+units,items,fleiss_kappa,labels_with_2of3,gold-A labelled: Kyiv,gold-A labelled: Amapiano,gold-A labelled: Neoperreo,gold-A labelled: Mahraganat,gold-A labelled: Asian
+frozen (QID / normalised string),768,0.5270570993707429,449,15/34,68/68,36/36,18/19,26/30
+wording variants merged (exploratory),618,0.511073847146082,431,15/34,68/68,36/36,18/19,26/30

@@ -1,0 +1,279 @@
+artist_id,case,gold_a,status,n_labels,n_specific,has_relevant_label,failure_class,relevant_sources,relevant_languages,n_labels_oov,id_status
+KYI-002,Kyiv techno/rave (Ukrainian artists only),True,uncertain,0,0,False,,,,,confirmed
+KYI-003,Kyiv techno/rave (Ukrainian artists only),True,uncertain,4,0,False,,,,4.0,confirmed
+KYI-006,Kyiv techno/rave (Ukrainian artists only),True,uncertain,4,0,False,,,,4.0,confirmed
+KYI-008,Kyiv techno/rave (Ukrainian artists only),True,uncertain,0,0,False,,,,,confirmed
+KYI-010,Kyiv techno/rave (Ukrainian artists only),True,uncertain,0,0,False,,,,,confirmed
+KYI-013,Kyiv techno/rave (Ukrainian artists only),True,labelled,0,0,False,absent,,,,confirmed
+KYI-015,Kyiv techno/rave (Ukrainian artists only),True,uncertain,2,0,False,,,,0.0,confirmed
+KYI-019,Kyiv techno/rave (Ukrainian artists only),True,uncertain,0,0,False,,,,,confirmed
+KYI-024,Kyiv techno/rave (Ukrainian artists only),True,labelled,0,0,False,absent,,,,confirmed
+KYI-001,Kyiv techno/rave (Ukrainian artists only),True,uncertain,0,0,False,,,,,confirmed
+KYI-005,Kyiv techno/rave (Ukrainian artists only),True,uncertain,0,0,False,,,,,confirmed
+KYI-012,Kyiv techno/rave (Ukrainian artists only),True,labelled,0,0,False,absent,,,,confirmed
+KYI-016,Kyiv techno/rave (Ukrainian artists only),True,uncertain,2,0,False,,,,2.0,confirmed
+KYI-017,Kyiv techno/rave (Ukrainian artists only),True,labelled,0,0,False,absent,,,,candidate
+KYI-021,Kyiv techno/rave (Ukrainian artists only),True,uncertain,3,0,False,,,,3.0,confirmed
+KYI-020,Kyiv techno/rave (Ukrainian artists only),True,uncertain,0,0,False,,,,,confirmed
+KYI-022,Kyiv techno/rave (Ukrainian artists only),True,labelled,3,0,False,coarse,,,1.0,confirmed
+KYI-031,Kyiv techno/rave (Ukrainian artists only),True,labelled,0,0,False,absent,,,,candidate
+KYI-033,Kyiv techno/rave (Ukrainian artists only),True,labelled,1,0,False,coarse,,,1.0,confirmed
+KYI-028,Kyiv techno/rave (Ukrainian artists only),True,labelled,3,0,False,coarse,,,1.0,confirmed
+KYI-014,Kyiv techno/rave (Ukrainian artists only),True,labelled,1,0,False,coarse,,,1.0,confirmed
+KYI-009,Kyiv techno/rave (Ukrainian artists only),True,labelled,6,0,False,coarse,,,4.0,confirmed
+KYI-011,Kyiv techno/rave (Ukrainian artists only),True,labelled,20,0,False,coarse,,,20.0,confirmed
+KYI-027,Kyiv techno/rave (Ukrainian artists only),True,uncertain,0,0,False,,,,,candidate
+KYI-034,Kyiv techno/rave (Ukrainian artists only),True,uncertain,0,0,False,,,,,candidate
+KYI-030,Kyiv techno/rave (Ukrainian artists only),True,uncertain,3,0,False,,,,3.0,confirmed
+KYI-026,Kyiv techno/rave (Ukrainian artists only),True,uncertain,0,0,False,,,,,candidate
+KYI-025,Kyiv techno/rave (Ukrainian artists only),True,uncertain,0,0,False,,,,,candidate
+KYI-018,Kyiv techno/rave (Ukrainian artists only),True,labelled,0,0,False,absent,,,,candidate
+KYI-007,Kyiv techno/rave (Ukrainian artists only),True,labelled,0,0,False,absent,,,,confirmed
+KYI-032,Kyiv techno/rave (Ukrainian artists only),True,labelled,2,0,False,coarse,,,2.0,confirmed
+KYI-023,Kyiv techno/rave (Ukrainian artists only),True,labelled,2,0,False,coarse,,,2.0,candidate
+KYI-004,Kyiv techno/rave (Ukrainian artists only),True,uncertain,0,0,False,,,,,candidate
+KYI-029,Kyiv techno/rave (Ukrainian artists only),True,uncertain,0,0,False,,,,,confirmed
+AMA-015,Amapiano (control),True,labelled,103,4,True,,mb_genre;mb_tag,en;und,97.0,confirmed
+AMA-024,Amapiano (control),True,labelled,3,2,True,,mb_genre;mb_tag,en;und,3.0,confirmed
+AMA-013,Amapiano (control),True,labelled,3,2,True,,mb_genre;mb_tag,en;und,3.0,confirmed
+AMA-030,Amapiano (control),True,labelled,0,0,False,absent,,,,not_found
+AMA-049,Amapiano (control),True,labelled,5,2,True,,mb_genre;mb_tag,en;und,5.0,confirmed
+AMA-054,Amapiano (control),True,labelled,3,0,False,coarse,,,3.0,candidate
+AMA-037,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-052,Amapiano (control),True,labelled,0,0,False,absent,,,,candidate
+AMA-020,Amapiano (control),True,labelled,4,2,True,,mb_genre;mb_tag,en;und,4.0,confirmed
+AMA-006,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,candidate
+AMA-019,Amapiano (control),True,labelled,3,0,False,coarse,,,3.0,confirmed
+AMA-067,Amapiano (control),True,labelled,2,0,False,coarse,,,2.0,confirmed
+AMA-008,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-033,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-016,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-018,Amapiano (control),True,labelled,8,5,True,,mb_genre;mb_tag,en;und,6.0,confirmed
+AMA-065,Amapiano (control),True,labelled,29,28,True,,wikidata_genre,af;az;ca;cs;csb;de;en;es;fa;fr;he;ig;it;ja;nl;pl;pt;pt-br;ru;sk;ss;st;sw;szl;tn;tr;xh;zu,29.0,confirmed
+AMA-064,Amapiano (control),True,labelled,0,0,False,absent,,,,not_found
+AMA-031,Amapiano (control),True,labelled,0,0,False,absent,,,,confirmed
+AMA-063,Amapiano (control),True,labelled,4,0,False,coarse,,,4.0,confirmed
+AMA-040,Amapiano (control),True,labelled,0,0,False,absent,,,,candidate
+AMA-045,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-003,Amapiano (control),True,labelled,2,0,False,coarse,,,2.0,confirmed
+AMA-001,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-002,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,candidate
+AMA-005,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,candidate
+AMA-012,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-056,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,candidate
+AMA-041,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,candidate
+AMA-057,Amapiano (control),True,labelled,2,0,False,coarse,,,2.0,candidate
+AMA-011,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-046,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-053,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,candidate
+AMA-036,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,candidate
+AMA-035,Amapiano (control),True,labelled,0,0,False,absent,,,,confirmed
+AMA-061,Amapiano (control),True,labelled,22,21,False,colliding,,,21.0,confirmed
+AMA-017,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,not_found
+AMA-007,Amapiano (control),True,labelled,3,0,False,coarse,,,3.0,confirmed
+AMA-022,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-055,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-025,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,candidate
+AMA-048,Amapiano (control),True,labelled,0,0,False,absent,,,,candidate
+AMA-026,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-034,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-032,Amapiano (control),True,labelled,0,0,False,absent,,,,candidate
+AMA-023,Amapiano (control),True,labelled,8,0,False,coarse,,,8.0,confirmed
+AMA-038,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,candidate
+AMA-044,Amapiano (control),True,labelled,3,0,False,coarse,,,3.0,candidate
+AMA-050,Amapiano (control),True,labelled,0,0,False,absent,,,,not_found
+AMA-028,Amapiano (control),True,labelled,0,0,False,absent,,,,candidate
+AMA-058,Amapiano (control),True,labelled,0,0,False,absent,,,,not_found
+AMA-021,Amapiano (control),True,labelled,0,0,False,absent,,,,candidate
+AMA-014,Amapiano (control),True,labelled,0,0,False,absent,,,,not_found
+AMA-029,Amapiano (control),True,labelled,0,0,False,absent,,,,candidate
+AMA-068,Amapiano (control),True,labelled,31,30,True,,mb_genre;mb_tag;wikidata_genre,af;az;ca;cs;csb;de;en;es;fa;fr;he;ig;it;ja;nl;pl;pt;pt-br;ru;sk;ss;st;sw;szl;tn;tr;und;xh;zu,31.0,confirmed
+AMA-004,Amapiano (control),True,labelled,2,0,False,coarse,,,2.0,candidate
+AMA-059,Amapiano (control),True,labelled,0,0,False,absent,,,,candidate
+AMA-043,Amapiano (control),True,labelled,2,0,False,coarse,,,2.0,candidate
+AMA-062,Amapiano (control),True,labelled,0,0,False,absent,,,,candidate
+AMA-047,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,candidate
+AMA-051,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,candidate
+AMA-066,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-027,Amapiano (control),True,labelled,4,0,False,coarse,,,4.0,candidate
+AMA-039,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,confirmed
+AMA-010,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,candidate
+AMA-009,Amapiano (control),True,labelled,5,0,False,coarse,,,5.0,candidate
+AMA-042,Amapiano (control),True,labelled,1,0,False,coarse,,,1.0,candidate
+AMA-060,Amapiano (control),True,labelled,0,0,False,absent,,,,candidate
+NEO-003,Neoperreo,True,labelled,90,24,True,,mb_genre;mb_tag;wikidata_genre,ca;en;es;fr;gl;he;ja;pt;sl;uk;und,87.0,confirmed
+NEO-023,Neoperreo,True,labelled,12,2,True,,mb_genre;mb_tag,en;und,10.0,confirmed
+NEO-011,Neoperreo,True,labelled,263,135,True,,wikidata_genre,ca;en;es;fr;gl;he;ja;pt;sl;uk,247.0,confirmed
+NEO-034,Neoperreo,True,labelled,30,15,True,,mb_genre;mb_tag;wikidata_genre,ca;en;es;fr;gl;he;ja;pt;sl;uk;und,23.0,confirmed
+NEO-005,Neoperreo,True,labelled,11,0,False,coarse,,,11.0,confirmed
+NEO-026,Neoperreo,True,labelled,22,7,False,colliding,,,16.0,confirmed
+NEO-004,Neoperreo,True,labelled,10,0,False,coarse,,,10.0,candidate
+NEO-020,Neoperreo,True,labelled,10,0,False,coarse,,,10.0,confirmed
+NEO-006,Neoperreo,True,labelled,10,0,False,coarse,,,10.0,confirmed
+NEO-029,Neoperreo,True,labelled,12,2,True,,mb_genre;mb_tag,en;und,8.0,confirmed
+NEO-021,Neoperreo,True,labelled,14,0,False,coarse,,,14.0,confirmed
+NEO-031,Neoperreo,True,labelled,37,13,True,,mb_genre;mb_tag,en;und,19.0,confirmed
+NEO-017,Neoperreo,True,labelled,38,16,True,,mb_genre;mb_tag,en;und,20.0,confirmed
+NEO-024,Neoperreo,True,labelled,9,0,False,coarse,,,9.0,candidate
+NEO-032,Neoperreo,True,labelled,4,0,False,coarse,,,4.0,confirmed
+NEO-027,Neoperreo,True,labelled,5,0,False,coarse,,,5.0,confirmed
+NEO-016,Neoperreo,True,labelled,9,0,False,coarse,,,9.0,candidate
+NEO-010,Neoperreo,True,labelled,11,0,False,coarse,,,11.0,confirmed
+NEO-012,Neoperreo,True,labelled,0,0,False,absent,,,,not_found
+NEO-018,Neoperreo,True,labelled,296,10,True,,wikidata_genre,ca;en;es;fr;gl;he;ja;pt;sl;uk,288.0,confirmed
+NEO-002,Neoperreo,True,labelled,108,14,True,,mb_genre;mb_tag;wikidata_genre,ca;en;es;fr;gl;he;ja;pt;sl;uk;und,101.0,confirmed
+NEO-001,Neoperreo,True,labelled,126,38,True,,mb_genre;mb_tag;wikidata_genre,ca;en;es;fr;gl;he;ja;pt;sl;uk;und,98.0,confirmed
+NEO-028,Neoperreo,True,labelled,7,0,False,coarse,,,7.0,confirmed
+NEO-014,Neoperreo,True,labelled,14,10,True,,wikidata_genre,ca;en;es;fr;gl;he;ja;pt;sl;uk,14.0,confirmed
+NEO-033,Neoperreo,True,labelled,0,0,False,absent,,,,candidate
+NEO-035,Neoperreo,True,labelled,0,0,False,absent,,,,candidate
+NEO-009,Neoperreo,True,labelled,10,0,False,coarse,,,10.0,candidate
+NEO-013,Neoperreo,True,labelled,0,0,False,absent,,,,candidate
+NEO-008,Neoperreo,True,labelled,6,0,False,coarse,,,6.0,confirmed
+NEO-019,Neoperreo,True,labelled,13,0,False,coarse,,,13.0,confirmed
+NEO-036,Neoperreo,True,labelled,0,0,False,absent,,,,candidate
+NEO-015,Neoperreo,True,labelled,0,0,False,absent,,,,candidate
+NEO-030,Neoperreo,True,labelled,7,0,False,coarse,,,7.0,candidate
+NEO-022,Neoperreo,True,labelled,0,0,False,absent,,,,candidate
+NEO-007,Neoperreo,True,labelled,8,0,False,coarse,,,8.0,confirmed
+NEO-025,Neoperreo,True,labelled,0,0,False,absent,,,,candidate
+MAH-014,Mahraganat,True,labelled,0,0,False,absent,,,,not_found
+MAH-007,Mahraganat,True,labelled,0,0,False,absent,,,,not_found
+MAH-013,Mahraganat,True,labelled,0,0,False,absent,,,,candidate
+MAH-009,Mahraganat,True,labelled,0,0,False,absent,,,,candidate
+MAH-004,Mahraganat,True,labelled,0,0,False,absent,,,,candidate
+MAH-018,Mahraganat,True,labelled,0,0,False,absent,,,,candidate
+MAH-017,Mahraganat,True,labelled,0,0,False,absent,,,,candidate
+MAH-002,Mahraganat,True,labelled,4,0,False,coarse,,,4.0,not_found
+MAH-006,Mahraganat,True,labelled,0,0,False,absent,,,,not_found
+MAH-003,Mahraganat,True,labelled,0,0,False,absent,,,,not_found
+MAH-019,Mahraganat,True,labelled,4,0,False,coarse,,,4.0,confirmed
+MAH-008,Mahraganat,True,labelled,4,0,False,coarse,,,4.0,not_found
+MAH-016,Mahraganat,True,labelled,0,0,False,absent,,,,candidate
+MAH-015,Mahraganat,True,labelled,1,0,False,coarse,,,1.0,confirmed
+MAH-011,Mahraganat,True,labelled,4,0,False,coarse,,,4.0,confirmed
+MAH-010,Mahraganat,True,labelled,1,0,False,coarse,,,1.0,candidate
+MAH-001,Mahraganat,True,labelled,0,0,False,absent,,,,candidate
+MAH-012,Mahraganat,True,labelled,8,0,False,coarse,,,8.0,confirmed
+MAH-005,Mahraganat,True,uncertain,10,0,False,,,,10.0,candidate
+ASI-028,Asian Underground,True,labelled,6,0,False,coarse,,,6.0,confirmed
+ASI-026,Asian Underground,True,labelled,149,1,False,colliding,,,147.0,confirmed
+ASI-014,Asian Underground,True,uncertain,0,0,False,,,,,confirmed
+ASI-002,Asian Underground,True,labelled,1095,471,True,,mb_genre;mb_tag,en;und,1049.0,confirmed
+ASI-003,Asian Underground,True,labelled,145,0,False,coarse,,,143.0,confirmed
+ASI-012,Asian Underground,True,uncertain,0,0,False,,,,,confirmed
+ASI-022,Asian Underground,True,uncertain,0,0,False,,,,,confirmed
+ASI-018,Asian Underground,True,labelled,0,0,False,absent,,,,confirmed
+ASI-021,Asian Underground,True,labelled,219,18,True,,mb_tag,und,200.0,confirmed
+ASI-006,Asian Underground,True,labelled,98,29,False,colliding,,,89.0,confirmed
+ASI-004,Asian Underground,True,labelled,103,4,False,colliding,,,95.0,confirmed
+ASI-009,Asian Underground,True,labelled,96,7,False,colliding,,,76.0,confirmed
+ASI-016,Asian Underground,True,labelled,16,0,False,coarse,,,15.0,confirmed
+ASI-013,Asian Underground,True,labelled,155,3,True,,mb_genre;mb_tag,en;und,145.0,confirmed
+ASI-030,Asian Underground,True,labelled,0,0,False,absent,,,,confirmed
+ASI-029,Asian Underground,True,labelled,8,1,False,colliding,,,6.0,confirmed
+ASI-020,Asian Underground,True,labelled,0,0,False,absent,,,,confirmed
+ASI-024,Asian Underground,True,labelled,0,0,False,absent,,,,confirmed
+ASI-027,Asian Underground,True,labelled,197,3,False,colliding,,,190.0,confirmed
+ASI-023,Asian Underground,True,labelled,76,1,False,colliding,,,67.0,confirmed
+ASI-005,Asian Underground,True,labelled,51,38,False,colliding,,,49.0,confirmed
+ASI-015,Asian Underground,True,labelled,452,9,False,colliding,,,427.0,confirmed
+ASI-019,Asian Underground,True,labelled,688,156,False,colliding,,,624.0,confirmed
+ASI-011,Asian Underground,True,labelled,2,0,False,coarse,,,2.0,confirmed
+ASI-025,Asian Underground,True,labelled,14,1,False,colliding,,,14.0,confirmed
+ASI-010,Asian Underground,True,labelled,37,0,False,coarse,,,37.0,confirmed
+ASI-007,Asian Underground,True,labelled,61,0,False,coarse,,,56.0,confirmed
+ASI-001,Asian Underground,True,uncertain,154,19,False,,,,143.0,confirmed
+ASI-017,Asian Underground,True,labelled,0,0,False,absent,,,,confirmed
+ASI-008,Asian Underground,True,labelled,14,0,False,coarse,,,14.0,candidate
+KYI-X01,Kyiv techno/rave (Ukrainian artists only),False,labelled,0,0,False,absent,,,,candidate
+KYI-X02,Kyiv techno/rave (Ukrainian artists only),False,labelled,0,0,False,absent,,,,not_found
+KYI-X03,Kyiv techno/rave (Ukrainian artists only),False,labelled,0,0,False,absent,,,,candidate
+KYI-X04,Kyiv techno/rave (Ukrainian artists only),False,labelled,0,0,False,absent,,,,candidate
+KYI-X05,Kyiv techno/rave (Ukrainian artists only),False,uncertain,4,0,False,,,,4.0,candidate
+KYI-X06,Kyiv techno/rave (Ukrainian artists only),False,labelled,0,0,False,absent,,,,not_found
+KYI-X07,Kyiv techno/rave (Ukrainian artists only),False,uncertain,0,0,False,,,,,not_found
+KYI-X08,Kyiv techno/rave (Ukrainian artists only),False,labelled,0,0,False,absent,,,,candidate
+KYI-X09,Kyiv techno/rave (Ukrainian artists only),False,labelled,0,0,False,absent,,,,not_found
+KYI-X10,Kyiv techno/rave (Ukrainian artists only),False,uncertain,0,0,False,,,,,candidate
+KYI-X11,Kyiv techno/rave (Ukrainian artists only),False,uncertain,0,0,False,,,,,candidate
+KYI-X12,Kyiv techno/rave (Ukrainian artists only),False,labelled,0,0,False,absent,,,,candidate
+KYI-X13,Kyiv techno/rave (Ukrainian artists only),False,labelled,0,0,False,absent,,,,not_found
+AMA-X01,Amapiano (control),False,uncertain,0,0,False,,,,,not_found
+AMA-X02,Amapiano (control),False,labelled,0,0,False,absent,,,,not_found
+AMA-X03,Amapiano (control),False,uncertain,0,0,False,,,,,not_found
+AMA-X04,Amapiano (control),False,uncertain,0,0,False,,,,,candidate
+AMA-X05,Amapiano (control),False,uncertain,0,0,False,,,,,confirmed
+AMA-X06,Amapiano (control),False,uncertain,0,0,False,,,,,candidate
+AMA-X07,Amapiano (control),False,uncertain,1,0,False,,,,1.0,candidate
+AMA-X08,Amapiano (control),False,uncertain,0,0,False,,,,,candidate
+NEO-X01,Neoperreo,False,uncertain,12,0,False,,,,12.0,candidate
+NEO-X02,Neoperreo,False,uncertain,8,0,False,,,,8.0,candidate
+NEO-X03,Neoperreo,False,uncertain,9,0,False,,,,7.0,confirmed
+NEO-X04,Neoperreo,False,uncertain,0,0,False,,,,,not_found
+NEO-X05,Neoperreo,False,labelled,0,0,False,absent,,,,candidate
+NEO-X06,Neoperreo,False,uncertain,0,0,False,,,,,candidate
+NEO-X07,Neoperreo,False,uncertain,0,0,False,,,,,candidate
+NEO-X08,Neoperreo,False,labelled,3,0,False,coarse,,,3.0,confirmed
+NEO-X09,Neoperreo,False,labelled,0,0,False,absent,,,,not_found
+NEO-X10,Neoperreo,False,uncertain,0,0,False,,,,,candidate
+NEO-X11,Neoperreo,False,uncertain,0,0,False,,,,,not_found
+NEO-X12,Neoperreo,False,uncertain,0,0,False,,,,,not_found
+NEO-X13,Neoperreo,False,labelled,4,0,False,coarse,,,4.0,candidate
+NEO-X14,Neoperreo,False,uncertain,0,0,False,,,,,not_found
+NEO-X15,Neoperreo,False,uncertain,0,0,False,,,,,candidate
+NEO-X16,Neoperreo,False,labelled,7,0,False,coarse,,,7.0,candidate
+NEO-X17,Neoperreo,False,uncertain,0,0,False,,,,,not_found
+NEO-X18,Neoperreo,False,uncertain,0,0,False,,,,,candidate
+NEO-X19,Neoperreo,False,labelled,0,0,False,absent,,,,confirmed
+NEO-X20,Neoperreo,False,uncertain,0,0,False,,,,,candidate
+NEO-X21,Neoperreo,False,labelled,15,1,False,colliding,,,11.0,confirmed
+NEO-X22,Neoperreo,False,labelled,19,12,False,colliding,,,13.0,confirmed
+NEO-X23,Neoperreo,False,labelled,7,0,False,coarse,,,7.0,candidate
+NEO-X24,Neoperreo,False,uncertain,0,0,False,,,,,not_found
+NEO-X25,Neoperreo,False,uncertain,12,0,False,,,,12.0,candidate
+NEO-X26,Neoperreo,False,labelled,0,0,False,absent,,,,candidate
+NEO-X27,Neoperreo,False,labelled,14,0,False,coarse,,,14.0,confirmed
+NEO-X28,Neoperreo,False,labelled,7,0,False,coarse,,,7.0,confirmed
+NEO-X29,Neoperreo,False,uncertain,0,0,False,,,,,candidate
+NEO-X30,Neoperreo,False,uncertain,0,0,False,,,,,candidate
+NEO-X31,Neoperreo,False,uncertain,0,0,False,,,,,not_found
+NEO-X32,Neoperreo,False,uncertain,0,0,False,,,,,not_found
+NEO-X33,Neoperreo,False,labelled,0,0,False,absent,,,,not_found
+NEO-X34,Neoperreo,False,labelled,98,0,False,coarse,,,87.0,confirmed
+MAH-X01,Mahraganat,False,uncertain,0,0,False,,,,,candidate
+MAH-X02,Mahraganat,False,uncertain,0,0,False,,,,,not_found
+MAH-X03,Mahraganat,False,uncertain,0,0,False,,,,,not_found
+MAH-X04,Mahraganat,False,labelled,0,0,False,absent,,,,not_found
+MAH-X05,Mahraganat,False,uncertain,0,0,False,,,,,not_found
+MAH-X06,Mahraganat,False,uncertain,0,0,False,,,,,not_found
+MAH-X07,Mahraganat,False,uncertain,0,0,False,,,,,not_found
+MAH-X08,Mahraganat,False,uncertain,0,0,False,,,,,not_found
+MAH-X09,Mahraganat,False,labelled,0,0,False,absent,,,,not_found
+MAH-X10,Mahraganat,False,labelled,0,0,False,absent,,,,not_found
+MAH-X11,Mahraganat,False,uncertain,0,0,False,,,,,candidate
+MAH-X12,Mahraganat,False,labelled,0,0,False,absent,,,,not_found
+MAH-X13,Mahraganat,False,uncertain,0,0,False,,,,,not_found
+MAH-X14,Mahraganat,False,uncertain,0,0,False,,,,,candidate
+MAH-X15,Mahraganat,False,labelled,0,0,False,absent,,,,candidate
+MAH-X16,Mahraganat,False,uncertain,0,0,False,,,,,not_found
+MAH-X17,Mahraganat,False,labelled,0,0,False,absent,,,,not_found
+MAH-X18,Mahraganat,False,labelled,0,0,False,absent,,,,not_found
+MAH-X19,Mahraganat,False,labelled,0,0,False,absent,,,,candidate
+MAH-X20,Mahraganat,False,labelled,0,0,False,absent,,,,not_found
+ASI-X01,Asian Underground,False,uncertain,0,0,False,,,,,not_found
+ASI-X02,Asian Underground,False,labelled,102,6,True,,mb_tag,und,94.0,confirmed
+ASI-X03,Asian Underground,False,labelled,18,2,False,colliding,,,18.0,confirmed
+ASI-X04,Asian Underground,False,uncertain,4,0,False,,,,4.0,confirmed
+ASI-X05,Asian Underground,False,uncertain,0,0,False,,,,,confirmed
+ASI-X06,Asian Underground,False,uncertain,0,0,False,,,,,confirmed
+ASI-X07,Asian Underground,False,uncertain,2,0,False,,,,2.0,confirmed
+ASI-X08,Asian Underground,False,uncertain,0,0,False,,,,,confirmed
+ASI-X09,Asian Underground,False,labelled,0,0,False,absent,,,,confirmed
+ASI-X10,Asian Underground,False,uncertain,7,0,False,,,,7.0,confirmed
+ASI-X11,Asian Underground,False,labelled,1,0,False,coarse,,,0.0,confirmed
+ASI-X12,Asian Underground,False,labelled,0,0,False,absent,,,,confirmed
+ASI-X13,Asian Underground,False,uncertain,0,0,False,,,,,candidate
+ASI-X14,Asian Underground,False,uncertain,0,0,False,,,,,confirmed
+ASI-X15,Asian Underground,False,labelled,2,0,False,coarse,,,2.0,confirmed
+ASI-X16,Asian Underground,False,uncertain,17,0,False,,,,15.0,confirmed

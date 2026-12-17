@@ -1,0 +1,61 @@
+population,case,failure_class,k,n_failures,share_of_failures,share_of_labelled,run_date,input_hash
+goldA,Amapiano (control),colliding,1,60,0.016666666666666666,0.014705882352941176,2026-12-17,e412b7e29e91
+goldA,Amapiano (control),untranslated,0,60,0.0,0.0,2026-12-17,e412b7e29e91
+goldA,Amapiano (control),coarse,42,60,0.7,0.6176470588235294,2026-12-17,e412b7e29e91
+goldA,Amapiano (control),absent,17,60,0.2833333333333333,0.25,2026-12-17,e412b7e29e91
+goldA,Neoperreo,colliding,1,25,0.04,0.027777777777777776,2026-12-17,e412b7e29e91
+goldA,Neoperreo,untranslated,0,25,0.0,0.0,2026-12-17,e412b7e29e91
+goldA,Neoperreo,coarse,16,25,0.64,0.4444444444444444,2026-12-17,e412b7e29e91
+goldA,Neoperreo,absent,8,25,0.32,0.2222222222222222,2026-12-17,e412b7e29e91
+goldA,Kyiv techno/rave (Ukrainian artists only),colliding,0,15,0.0,0.0,2026-12-17,e412b7e29e91
+goldA,Kyiv techno/rave (Ukrainian artists only),untranslated,0,15,0.0,0.0,2026-12-17,e412b7e29e91
+goldA,Kyiv techno/rave (Ukrainian artists only),coarse,8,15,0.5333333333333333,0.5333333333333333,2026-12-17,e412b7e29e91
+goldA,Kyiv techno/rave (Ukrainian artists only),absent,7,15,0.4666666666666667,0.4666666666666667,2026-12-17,e412b7e29e91
+goldA,Asian Underground,colliding,11,23,0.4782608695652174,0.4230769230769231,2026-12-17,e412b7e29e91
+goldA,Asian Underground,untranslated,0,23,0.0,0.0,2026-12-17,e412b7e29e91
+goldA,Asian Underground,coarse,7,23,0.30434782608695654,0.2692307692307692,2026-12-17,e412b7e29e91
+goldA,Asian Underground,absent,5,23,0.21739130434782608,0.19230769230769232,2026-12-17,e412b7e29e91
+goldA,Mahraganat,colliding,0,18,0.0,0.0,2026-12-17,e412b7e29e91
+goldA,Mahraganat,untranslated,0,18,0.0,0.0,2026-12-17,e412b7e29e91
+goldA,Mahraganat,coarse,7,18,0.3888888888888889,0.3888888888888889,2026-12-17,e412b7e29e91
+goldA,Mahraganat,absent,11,18,0.6111111111111112,0.6111111111111112,2026-12-17,e412b7e29e91
+excluded,Amapiano (control),colliding,0,1,0.0,0.0,2026-12-17,e412b7e29e91
+excluded,Amapiano (control),untranslated,0,1,0.0,0.0,2026-12-17,e412b7e29e91
+excluded,Amapiano (control),coarse,0,1,0.0,0.0,2026-12-17,e412b7e29e91
+excluded,Amapiano (control),absent,1,1,1.0,1.0,2026-12-17,e412b7e29e91
+excluded,Neoperreo,colliding,2,14,0.14285714285714285,0.14285714285714285,2026-12-17,e412b7e29e91
+excluded,Neoperreo,untranslated,0,14,0.0,0.0,2026-12-17,e412b7e29e91
+excluded,Neoperreo,coarse,7,14,0.5,0.5,2026-12-17,e412b7e29e91
+excluded,Neoperreo,absent,5,14,0.35714285714285715,0.35714285714285715,2026-12-17,e412b7e29e91
+excluded,Kyiv techno/rave (Ukrainian artists only),colliding,0,9,0.0,0.0,2026-12-17,e412b7e29e91
+excluded,Kyiv techno/rave (Ukrainian artists only),untranslated,0,9,0.0,0.0,2026-12-17,e412b7e29e91
+excluded,Kyiv techno/rave (Ukrainian artists only),coarse,0,9,0.0,0.0,2026-12-17,e412b7e29e91
+excluded,Kyiv techno/rave (Ukrainian artists only),absent,9,9,1.0,1.0,2026-12-17,e412b7e29e91
+excluded,Asian Underground,colliding,1,5,0.2,0.16666666666666666,2026-12-17,e412b7e29e91
+excluded,Asian Underground,untranslated,0,5,0.0,0.0,2026-12-17,e412b7e29e91
+excluded,Asian Underground,coarse,2,5,0.4,0.3333333333333333,2026-12-17,e412b7e29e91
+excluded,Asian Underground,absent,2,5,0.4,0.3333333333333333,2026-12-17,e412b7e29e91
+excluded,Mahraganat,colliding,0,9,0.0,0.0,2026-12-17,e412b7e29e91
+excluded,Mahraganat,untranslated,0,9,0.0,0.0,2026-12-17,e412b7e29e91
+excluded,Mahraganat,coarse,0,9,0.0,0.0,2026-12-17,e412b7e29e91
+excluded,Mahraganat,absent,9,9,1.0,1.0,2026-12-17,e412b7e29e91
+confirmed,Amapiano (control),colliding,1,24,0.041666666666666664,0.03125,2026-12-17,e412b7e29e91
+confirmed,Amapiano (control),untranslated,0,24,0.0,0.0,2026-12-17,e412b7e29e91
+confirmed,Amapiano (control),coarse,21,24,0.875,0.65625,2026-12-17,e412b7e29e91
+confirmed,Amapiano (control),absent,2,24,0.08333333333333333,0.0625,2026-12-17,e412b7e29e91
+confirmed,Neoperreo,colliding,1,12,0.08333333333333333,0.043478260869565216,2026-12-17,e412b7e29e91
+confirmed,Neoperreo,untranslated,0,12,0.0,0.0,2026-12-17,e412b7e29e91
+confirmed,Neoperreo,coarse,11,12,0.9166666666666666,0.4782608695652174,2026-12-17,e412b7e29e91
+confirmed,Neoperreo,absent,0,12,0.0,0.0,2026-12-17,e412b7e29e91
+confirmed,Kyiv techno/rave (Ukrainian artists only),colliding,0,11,0.0,0.0,2026-12-17,e412b7e29e91
+confirmed,Kyiv techno/rave (Ukrainian artists only),untranslated,0,11,0.0,0.0,2026-12-17,e412b7e29e91
+confirmed,Kyiv techno/rave (Ukrainian artists only),coarse,7,11,0.6363636363636364,0.6363636363636364,2026-12-17,e412b7e29e91
+confirmed,Kyiv techno/rave (Ukrainian artists only),absent,4,11,0.36363636363636365,0.36363636363636365,2026-12-17,e412b7e29e91
+confirmed,Asian Underground,colliding,11,22,0.5,0.44,2026-12-17,e412b7e29e91
+confirmed,Asian Underground,untranslated,0,22,0.0,0.0,2026-12-17,e412b7e29e91
+confirmed,Asian Underground,coarse,6,22,0.2727272727272727,0.24,2026-12-17,e412b7e29e91
+confirmed,Asian Underground,absent,5,22,0.22727272727272727,0.2,2026-12-17,e412b7e29e91
+confirmed,Mahraganat,colliding,0,4,0.0,0.0,2026-12-17,e412b7e29e91
+confirmed,Mahraganat,untranslated,0,4,0.0,0.0,2026-12-17,e412b7e29e91
+confirmed,Mahraganat,coarse,4,4,1.0,1.0,2026-12-17,e412b7e29e91
+confirmed,Mahraganat,absent,0,4,0.0,0.0,2026-12-17,e412b7e29e91

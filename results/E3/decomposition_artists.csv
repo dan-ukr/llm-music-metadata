@@ -1,0 +1,979 @@
+artist_id,case,gold,k,outcome,n_source_in_vocab,n_gold_in_vocab
+KYI-013,Kyiv techno/rave (Ukrainian artists only),any,1,A no labels,0,6
+KYI-013,Kyiv techno/rave (Ukrainian artists only),any,5,A no labels,0,6
+KYI-013,Kyiv techno/rave (Ukrainian artists only),any,10,A no labels,0,6
+KYI-013,Kyiv techno/rave (Ukrainian artists only),relevant,1,A no labels,0,0
+KYI-013,Kyiv techno/rave (Ukrainian artists only),relevant,5,A no labels,0,0
+KYI-013,Kyiv techno/rave (Ukrainian artists only),relevant,10,A no labels,0,0
+KYI-024,Kyiv techno/rave (Ukrainian artists only),any,1,A no labels,0,12
+KYI-024,Kyiv techno/rave (Ukrainian artists only),any,5,A no labels,0,12
+KYI-024,Kyiv techno/rave (Ukrainian artists only),any,10,A no labels,0,12
+KYI-024,Kyiv techno/rave (Ukrainian artists only),relevant,1,A no labels,0,6
+KYI-024,Kyiv techno/rave (Ukrainian artists only),relevant,5,A no labels,0,6
+KYI-024,Kyiv techno/rave (Ukrainian artists only),relevant,10,A no labels,0,6
+KYI-012,Kyiv techno/rave (Ukrainian artists only),any,1,A no labels,0,5
+KYI-012,Kyiv techno/rave (Ukrainian artists only),any,5,A no labels,0,5
+KYI-012,Kyiv techno/rave (Ukrainian artists only),any,10,A no labels,0,5
+KYI-012,Kyiv techno/rave (Ukrainian artists only),relevant,1,A no labels,0,0
+KYI-012,Kyiv techno/rave (Ukrainian artists only),relevant,5,A no labels,0,0
+KYI-012,Kyiv techno/rave (Ukrainian artists only),relevant,10,A no labels,0,0
+KYI-017,Kyiv techno/rave (Ukrainian artists only),any,1,A no labels,0,6
+KYI-017,Kyiv techno/rave (Ukrainian artists only),any,5,A no labels,0,6
+KYI-017,Kyiv techno/rave (Ukrainian artists only),any,10,A no labels,0,6
+KYI-017,Kyiv techno/rave (Ukrainian artists only),relevant,1,A no labels,0,1
+KYI-017,Kyiv techno/rave (Ukrainian artists only),relevant,5,A no labels,0,1
+KYI-017,Kyiv techno/rave (Ukrainian artists only),relevant,10,A no labels,0,1
+KYI-022,Kyiv techno/rave (Ukrainian artists only),any,1,E hit,1,11
+KYI-022,Kyiv techno/rave (Ukrainian artists only),any,5,E hit,1,11
+KYI-022,Kyiv techno/rave (Ukrainian artists only),any,10,E hit,1,11
+KYI-022,Kyiv techno/rave (Ukrainian artists only),relevant,1,D mapping miss,1,5
+KYI-022,Kyiv techno/rave (Ukrainian artists only),relevant,5,D mapping miss,1,5
+KYI-022,Kyiv techno/rave (Ukrainian artists only),relevant,10,E hit,1,5
+KYI-031,Kyiv techno/rave (Ukrainian artists only),any,1,A no labels,0,15
+KYI-031,Kyiv techno/rave (Ukrainian artists only),any,5,A no labels,0,15
+KYI-031,Kyiv techno/rave (Ukrainian artists only),any,10,A no labels,0,15
+KYI-031,Kyiv techno/rave (Ukrainian artists only),relevant,1,A no labels,0,0
+KYI-031,Kyiv techno/rave (Ukrainian artists only),relevant,5,A no labels,0,0
+KYI-031,Kyiv techno/rave (Ukrainian artists only),relevant,10,A no labels,0,0
+KYI-033,Kyiv techno/rave (Ukrainian artists only),any,1,B source OOV,0,12
+KYI-033,Kyiv techno/rave (Ukrainian artists only),any,5,B source OOV,0,12
+KYI-033,Kyiv techno/rave (Ukrainian artists only),any,10,B source OOV,0,12
+KYI-033,Kyiv techno/rave (Ukrainian artists only),relevant,1,B source OOV,0,0
+KYI-033,Kyiv techno/rave (Ukrainian artists only),relevant,5,B source OOV,0,0
+KYI-033,Kyiv techno/rave (Ukrainian artists only),relevant,10,B source OOV,0,0
+KYI-028,Kyiv techno/rave (Ukrainian artists only),any,1,E hit,1,6
+KYI-028,Kyiv techno/rave (Ukrainian artists only),any,5,E hit,1,6
+KYI-028,Kyiv techno/rave (Ukrainian artists only),any,10,E hit,1,6
+KYI-028,Kyiv techno/rave (Ukrainian artists only),relevant,1,C gold not in target vocabulary,1,0
+KYI-028,Kyiv techno/rave (Ukrainian artists only),relevant,5,C gold not in target vocabulary,1,0
+KYI-028,Kyiv techno/rave (Ukrainian artists only),relevant,10,C gold not in target vocabulary,1,0
+KYI-014,Kyiv techno/rave (Ukrainian artists only),any,1,B source OOV,0,5
+KYI-014,Kyiv techno/rave (Ukrainian artists only),any,5,B source OOV,0,5
+KYI-014,Kyiv techno/rave (Ukrainian artists only),any,10,B source OOV,0,5
+KYI-014,Kyiv techno/rave (Ukrainian artists only),relevant,1,B source OOV,0,0
+KYI-014,Kyiv techno/rave (Ukrainian artists only),relevant,5,B source OOV,0,0
+KYI-014,Kyiv techno/rave (Ukrainian artists only),relevant,10,B source OOV,0,0
+KYI-009,Kyiv techno/rave (Ukrainian artists only),any,1,E hit,1,24
+KYI-009,Kyiv techno/rave (Ukrainian artists only),any,5,E hit,1,24
+KYI-009,Kyiv techno/rave (Ukrainian artists only),any,10,E hit,1,24
+KYI-009,Kyiv techno/rave (Ukrainian artists only),relevant,1,D mapping miss,1,9
+KYI-009,Kyiv techno/rave (Ukrainian artists only),relevant,5,E hit,1,9
+KYI-009,Kyiv techno/rave (Ukrainian artists only),relevant,10,E hit,1,9
+KYI-011,Kyiv techno/rave (Ukrainian artists only),any,1,B source OOV,0,11
+KYI-011,Kyiv techno/rave (Ukrainian artists only),any,5,B source OOV,0,11
+KYI-011,Kyiv techno/rave (Ukrainian artists only),any,10,B source OOV,0,11
+KYI-011,Kyiv techno/rave (Ukrainian artists only),relevant,1,B source OOV,0,5
+KYI-011,Kyiv techno/rave (Ukrainian artists only),relevant,5,B source OOV,0,5
+KYI-011,Kyiv techno/rave (Ukrainian artists only),relevant,10,B source OOV,0,5
+KYI-018,Kyiv techno/rave (Ukrainian artists only),any,1,A no labels,0,15
+KYI-018,Kyiv techno/rave (Ukrainian artists only),any,5,A no labels,0,15
+KYI-018,Kyiv techno/rave (Ukrainian artists only),any,10,A no labels,0,15
+KYI-018,Kyiv techno/rave (Ukrainian artists only),relevant,1,A no labels,0,4
+KYI-018,Kyiv techno/rave (Ukrainian artists only),relevant,5,A no labels,0,4
+KYI-018,Kyiv techno/rave (Ukrainian artists only),relevant,10,A no labels,0,4
+KYI-007,Kyiv techno/rave (Ukrainian artists only),any,1,A no labels,0,10
+KYI-007,Kyiv techno/rave (Ukrainian artists only),any,5,A no labels,0,10
+KYI-007,Kyiv techno/rave (Ukrainian artists only),any,10,A no labels,0,10
+KYI-007,Kyiv techno/rave (Ukrainian artists only),relevant,1,A no labels,0,0
+KYI-007,Kyiv techno/rave (Ukrainian artists only),relevant,5,A no labels,0,0
+KYI-007,Kyiv techno/rave (Ukrainian artists only),relevant,10,A no labels,0,0
+KYI-032,Kyiv techno/rave (Ukrainian artists only),any,1,B source OOV,0,11
+KYI-032,Kyiv techno/rave (Ukrainian artists only),any,5,B source OOV,0,11
+KYI-032,Kyiv techno/rave (Ukrainian artists only),any,10,B source OOV,0,11
+KYI-032,Kyiv techno/rave (Ukrainian artists only),relevant,1,B source OOV,0,1
+KYI-032,Kyiv techno/rave (Ukrainian artists only),relevant,5,B source OOV,0,1
+KYI-032,Kyiv techno/rave (Ukrainian artists only),relevant,10,B source OOV,0,1
+KYI-023,Kyiv techno/rave (Ukrainian artists only),any,1,B source OOV,0,10
+KYI-023,Kyiv techno/rave (Ukrainian artists only),any,5,B source OOV,0,10
+KYI-023,Kyiv techno/rave (Ukrainian artists only),any,10,B source OOV,0,10
+KYI-023,Kyiv techno/rave (Ukrainian artists only),relevant,1,B source OOV,0,5
+KYI-023,Kyiv techno/rave (Ukrainian artists only),relevant,5,B source OOV,0,5
+KYI-023,Kyiv techno/rave (Ukrainian artists only),relevant,10,B source OOV,0,5
+AMA-015,Amapiano (control),any,1,E hit,4,4
+AMA-015,Amapiano (control),any,5,E hit,4,4
+AMA-015,Amapiano (control),any,10,E hit,4,4
+AMA-015,Amapiano (control),relevant,1,C gold not in target vocabulary,4,0
+AMA-015,Amapiano (control),relevant,5,C gold not in target vocabulary,4,0
+AMA-015,Amapiano (control),relevant,10,C gold not in target vocabulary,4,0
+AMA-024,Amapiano (control),any,1,B source OOV,0,6
+AMA-024,Amapiano (control),any,5,B source OOV,0,6
+AMA-024,Amapiano (control),any,10,B source OOV,0,6
+AMA-024,Amapiano (control),relevant,1,B source OOV,0,2
+AMA-024,Amapiano (control),relevant,5,B source OOV,0,2
+AMA-024,Amapiano (control),relevant,10,B source OOV,0,2
+AMA-013,Amapiano (control),any,1,B source OOV,0,0
+AMA-013,Amapiano (control),any,5,B source OOV,0,0
+AMA-013,Amapiano (control),any,10,B source OOV,0,0
+AMA-013,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-013,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-013,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-030,Amapiano (control),any,1,A no labels,0,0
+AMA-030,Amapiano (control),any,5,A no labels,0,0
+AMA-030,Amapiano (control),any,10,A no labels,0,0
+AMA-030,Amapiano (control),relevant,1,A no labels,0,0
+AMA-030,Amapiano (control),relevant,5,A no labels,0,0
+AMA-030,Amapiano (control),relevant,10,A no labels,0,0
+AMA-049,Amapiano (control),any,1,B source OOV,0,0
+AMA-049,Amapiano (control),any,5,B source OOV,0,0
+AMA-049,Amapiano (control),any,10,B source OOV,0,0
+AMA-049,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-049,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-049,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-054,Amapiano (control),any,1,B source OOV,0,0
+AMA-054,Amapiano (control),any,5,B source OOV,0,0
+AMA-054,Amapiano (control),any,10,B source OOV,0,0
+AMA-054,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-054,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-054,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-037,Amapiano (control),any,1,B source OOV,0,4
+AMA-037,Amapiano (control),any,5,B source OOV,0,4
+AMA-037,Amapiano (control),any,10,B source OOV,0,4
+AMA-037,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-037,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-037,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-052,Amapiano (control),any,1,A no labels,0,0
+AMA-052,Amapiano (control),any,5,A no labels,0,0
+AMA-052,Amapiano (control),any,10,A no labels,0,0
+AMA-052,Amapiano (control),relevant,1,A no labels,0,0
+AMA-052,Amapiano (control),relevant,5,A no labels,0,0
+AMA-052,Amapiano (control),relevant,10,A no labels,0,0
+AMA-020,Amapiano (control),any,1,B source OOV,0,3
+AMA-020,Amapiano (control),any,5,B source OOV,0,3
+AMA-020,Amapiano (control),any,10,B source OOV,0,3
+AMA-020,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-020,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-020,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-006,Amapiano (control),any,1,B source OOV,0,0
+AMA-006,Amapiano (control),any,5,B source OOV,0,0
+AMA-006,Amapiano (control),any,10,B source OOV,0,0
+AMA-006,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-006,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-006,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-019,Amapiano (control),any,1,B source OOV,0,0
+AMA-019,Amapiano (control),any,5,B source OOV,0,0
+AMA-019,Amapiano (control),any,10,B source OOV,0,0
+AMA-019,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-019,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-019,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-067,Amapiano (control),any,1,B source OOV,0,2
+AMA-067,Amapiano (control),any,5,B source OOV,0,2
+AMA-067,Amapiano (control),any,10,B source OOV,0,2
+AMA-067,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-067,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-067,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-008,Amapiano (control),any,1,B source OOV,0,0
+AMA-008,Amapiano (control),any,5,B source OOV,0,0
+AMA-008,Amapiano (control),any,10,B source OOV,0,0
+AMA-008,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-008,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-008,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-033,Amapiano (control),any,1,B source OOV,0,0
+AMA-033,Amapiano (control),any,5,B source OOV,0,0
+AMA-033,Amapiano (control),any,10,B source OOV,0,0
+AMA-033,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-033,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-033,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-016,Amapiano (control),any,1,B source OOV,0,0
+AMA-016,Amapiano (control),any,5,B source OOV,0,0
+AMA-016,Amapiano (control),any,10,B source OOV,0,0
+AMA-016,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-016,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-016,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-018,Amapiano (control),any,1,C gold not in target vocabulary,1,0
+AMA-018,Amapiano (control),any,5,C gold not in target vocabulary,1,0
+AMA-018,Amapiano (control),any,10,C gold not in target vocabulary,1,0
+AMA-018,Amapiano (control),relevant,1,C gold not in target vocabulary,1,0
+AMA-018,Amapiano (control),relevant,5,C gold not in target vocabulary,1,0
+AMA-018,Amapiano (control),relevant,10,C gold not in target vocabulary,1,0
+AMA-065,Amapiano (control),any,1,B source OOV,0,0
+AMA-065,Amapiano (control),any,5,B source OOV,0,0
+AMA-065,Amapiano (control),any,10,B source OOV,0,0
+AMA-065,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-065,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-065,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-064,Amapiano (control),any,1,A no labels,0,0
+AMA-064,Amapiano (control),any,5,A no labels,0,0
+AMA-064,Amapiano (control),any,10,A no labels,0,0
+AMA-064,Amapiano (control),relevant,1,A no labels,0,0
+AMA-064,Amapiano (control),relevant,5,A no labels,0,0
+AMA-064,Amapiano (control),relevant,10,A no labels,0,0
+AMA-031,Amapiano (control),any,1,A no labels,0,4
+AMA-031,Amapiano (control),any,5,A no labels,0,4
+AMA-031,Amapiano (control),any,10,A no labels,0,4
+AMA-031,Amapiano (control),relevant,1,A no labels,0,0
+AMA-031,Amapiano (control),relevant,5,A no labels,0,0
+AMA-031,Amapiano (control),relevant,10,A no labels,0,0
+AMA-063,Amapiano (control),any,1,B source OOV,0,0
+AMA-063,Amapiano (control),any,5,B source OOV,0,0
+AMA-063,Amapiano (control),any,10,B source OOV,0,0
+AMA-063,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-063,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-063,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-040,Amapiano (control),any,1,A no labels,0,0
+AMA-040,Amapiano (control),any,5,A no labels,0,0
+AMA-040,Amapiano (control),any,10,A no labels,0,0
+AMA-040,Amapiano (control),relevant,1,A no labels,0,0
+AMA-040,Amapiano (control),relevant,5,A no labels,0,0
+AMA-040,Amapiano (control),relevant,10,A no labels,0,0
+AMA-045,Amapiano (control),any,1,B source OOV,0,0
+AMA-045,Amapiano (control),any,5,B source OOV,0,0
+AMA-045,Amapiano (control),any,10,B source OOV,0,0
+AMA-045,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-045,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-045,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-003,Amapiano (control),any,1,B source OOV,0,0
+AMA-003,Amapiano (control),any,5,B source OOV,0,0
+AMA-003,Amapiano (control),any,10,B source OOV,0,0
+AMA-003,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-003,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-003,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-001,Amapiano (control),any,1,B source OOV,0,0
+AMA-001,Amapiano (control),any,5,B source OOV,0,0
+AMA-001,Amapiano (control),any,10,B source OOV,0,0
+AMA-001,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-001,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-001,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-002,Amapiano (control),any,1,B source OOV,0,0
+AMA-002,Amapiano (control),any,5,B source OOV,0,0
+AMA-002,Amapiano (control),any,10,B source OOV,0,0
+AMA-002,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-002,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-002,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-005,Amapiano (control),any,1,B source OOV,0,0
+AMA-005,Amapiano (control),any,5,B source OOV,0,0
+AMA-005,Amapiano (control),any,10,B source OOV,0,0
+AMA-005,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-005,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-005,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-012,Amapiano (control),any,1,B source OOV,0,0
+AMA-012,Amapiano (control),any,5,B source OOV,0,0
+AMA-012,Amapiano (control),any,10,B source OOV,0,0
+AMA-012,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-012,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-012,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-056,Amapiano (control),any,1,B source OOV,0,0
+AMA-056,Amapiano (control),any,5,B source OOV,0,0
+AMA-056,Amapiano (control),any,10,B source OOV,0,0
+AMA-056,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-056,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-056,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-041,Amapiano (control),any,1,B source OOV,0,0
+AMA-041,Amapiano (control),any,5,B source OOV,0,0
+AMA-041,Amapiano (control),any,10,B source OOV,0,0
+AMA-041,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-041,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-041,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-057,Amapiano (control),any,1,B source OOV,0,3
+AMA-057,Amapiano (control),any,5,B source OOV,0,3
+AMA-057,Amapiano (control),any,10,B source OOV,0,3
+AMA-057,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-057,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-057,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-011,Amapiano (control),any,1,B source OOV,0,0
+AMA-011,Amapiano (control),any,5,B source OOV,0,0
+AMA-011,Amapiano (control),any,10,B source OOV,0,0
+AMA-011,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-011,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-011,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-046,Amapiano (control),any,1,B source OOV,0,3
+AMA-046,Amapiano (control),any,5,B source OOV,0,3
+AMA-046,Amapiano (control),any,10,B source OOV,0,3
+AMA-046,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-046,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-046,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-053,Amapiano (control),any,1,B source OOV,0,0
+AMA-053,Amapiano (control),any,5,B source OOV,0,0
+AMA-053,Amapiano (control),any,10,B source OOV,0,0
+AMA-053,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-053,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-053,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-036,Amapiano (control),any,1,B source OOV,0,0
+AMA-036,Amapiano (control),any,5,B source OOV,0,0
+AMA-036,Amapiano (control),any,10,B source OOV,0,0
+AMA-036,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-036,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-036,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-035,Amapiano (control),any,1,A no labels,0,0
+AMA-035,Amapiano (control),any,5,A no labels,0,0
+AMA-035,Amapiano (control),any,10,A no labels,0,0
+AMA-035,Amapiano (control),relevant,1,A no labels,0,0
+AMA-035,Amapiano (control),relevant,5,A no labels,0,0
+AMA-035,Amapiano (control),relevant,10,A no labels,0,0
+AMA-061,Amapiano (control),any,1,C gold not in target vocabulary,1,0
+AMA-061,Amapiano (control),any,5,C gold not in target vocabulary,1,0
+AMA-061,Amapiano (control),any,10,C gold not in target vocabulary,1,0
+AMA-061,Amapiano (control),relevant,1,C gold not in target vocabulary,1,0
+AMA-061,Amapiano (control),relevant,5,C gold not in target vocabulary,1,0
+AMA-061,Amapiano (control),relevant,10,C gold not in target vocabulary,1,0
+AMA-017,Amapiano (control),any,1,B source OOV,0,0
+AMA-017,Amapiano (control),any,5,B source OOV,0,0
+AMA-017,Amapiano (control),any,10,B source OOV,0,0
+AMA-017,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-017,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-017,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-007,Amapiano (control),any,1,B source OOV,0,0
+AMA-007,Amapiano (control),any,5,B source OOV,0,0
+AMA-007,Amapiano (control),any,10,B source OOV,0,0
+AMA-007,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-007,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-007,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-022,Amapiano (control),any,1,B source OOV,0,0
+AMA-022,Amapiano (control),any,5,B source OOV,0,0
+AMA-022,Amapiano (control),any,10,B source OOV,0,0
+AMA-022,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-022,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-022,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-055,Amapiano (control),any,1,B source OOV,0,0
+AMA-055,Amapiano (control),any,5,B source OOV,0,0
+AMA-055,Amapiano (control),any,10,B source OOV,0,0
+AMA-055,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-055,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-055,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-025,Amapiano (control),any,1,B source OOV,0,0
+AMA-025,Amapiano (control),any,5,B source OOV,0,0
+AMA-025,Amapiano (control),any,10,B source OOV,0,0
+AMA-025,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-025,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-025,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-048,Amapiano (control),any,1,A no labels,0,0
+AMA-048,Amapiano (control),any,5,A no labels,0,0
+AMA-048,Amapiano (control),any,10,A no labels,0,0
+AMA-048,Amapiano (control),relevant,1,A no labels,0,0
+AMA-048,Amapiano (control),relevant,5,A no labels,0,0
+AMA-048,Amapiano (control),relevant,10,A no labels,0,0
+AMA-026,Amapiano (control),any,1,B source OOV,0,0
+AMA-026,Amapiano (control),any,5,B source OOV,0,0
+AMA-026,Amapiano (control),any,10,B source OOV,0,0
+AMA-026,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-026,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-026,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-034,Amapiano (control),any,1,B source OOV,0,0
+AMA-034,Amapiano (control),any,5,B source OOV,0,0
+AMA-034,Amapiano (control),any,10,B source OOV,0,0
+AMA-034,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-034,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-034,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-032,Amapiano (control),any,1,A no labels,0,0
+AMA-032,Amapiano (control),any,5,A no labels,0,0
+AMA-032,Amapiano (control),any,10,A no labels,0,0
+AMA-032,Amapiano (control),relevant,1,A no labels,0,0
+AMA-032,Amapiano (control),relevant,5,A no labels,0,0
+AMA-032,Amapiano (control),relevant,10,A no labels,0,0
+AMA-023,Amapiano (control),any,1,B source OOV,0,0
+AMA-023,Amapiano (control),any,5,B source OOV,0,0
+AMA-023,Amapiano (control),any,10,B source OOV,0,0
+AMA-023,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-023,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-023,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-038,Amapiano (control),any,1,B source OOV,0,0
+AMA-038,Amapiano (control),any,5,B source OOV,0,0
+AMA-038,Amapiano (control),any,10,B source OOV,0,0
+AMA-038,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-038,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-038,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-044,Amapiano (control),any,1,B source OOV,0,4
+AMA-044,Amapiano (control),any,5,B source OOV,0,4
+AMA-044,Amapiano (control),any,10,B source OOV,0,4
+AMA-044,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-044,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-044,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-050,Amapiano (control),any,1,A no labels,0,4
+AMA-050,Amapiano (control),any,5,A no labels,0,4
+AMA-050,Amapiano (control),any,10,A no labels,0,4
+AMA-050,Amapiano (control),relevant,1,A no labels,0,0
+AMA-050,Amapiano (control),relevant,5,A no labels,0,0
+AMA-050,Amapiano (control),relevant,10,A no labels,0,0
+AMA-028,Amapiano (control),any,1,A no labels,0,0
+AMA-028,Amapiano (control),any,5,A no labels,0,0
+AMA-028,Amapiano (control),any,10,A no labels,0,0
+AMA-028,Amapiano (control),relevant,1,A no labels,0,0
+AMA-028,Amapiano (control),relevant,5,A no labels,0,0
+AMA-028,Amapiano (control),relevant,10,A no labels,0,0
+AMA-058,Amapiano (control),any,1,A no labels,0,0
+AMA-058,Amapiano (control),any,5,A no labels,0,0
+AMA-058,Amapiano (control),any,10,A no labels,0,0
+AMA-058,Amapiano (control),relevant,1,A no labels,0,0
+AMA-058,Amapiano (control),relevant,5,A no labels,0,0
+AMA-058,Amapiano (control),relevant,10,A no labels,0,0
+AMA-021,Amapiano (control),any,1,A no labels,0,7
+AMA-021,Amapiano (control),any,5,A no labels,0,7
+AMA-021,Amapiano (control),any,10,A no labels,0,7
+AMA-021,Amapiano (control),relevant,1,A no labels,0,0
+AMA-021,Amapiano (control),relevant,5,A no labels,0,0
+AMA-021,Amapiano (control),relevant,10,A no labels,0,0
+AMA-014,Amapiano (control),any,1,A no labels,0,0
+AMA-014,Amapiano (control),any,5,A no labels,0,0
+AMA-014,Amapiano (control),any,10,A no labels,0,0
+AMA-014,Amapiano (control),relevant,1,A no labels,0,0
+AMA-014,Amapiano (control),relevant,5,A no labels,0,0
+AMA-014,Amapiano (control),relevant,10,A no labels,0,0
+AMA-029,Amapiano (control),any,1,A no labels,0,0
+AMA-029,Amapiano (control),any,5,A no labels,0,0
+AMA-029,Amapiano (control),any,10,A no labels,0,0
+AMA-029,Amapiano (control),relevant,1,A no labels,0,0
+AMA-029,Amapiano (control),relevant,5,A no labels,0,0
+AMA-029,Amapiano (control),relevant,10,A no labels,0,0
+AMA-068,Amapiano (control),any,1,B source OOV,0,0
+AMA-068,Amapiano (control),any,5,B source OOV,0,0
+AMA-068,Amapiano (control),any,10,B source OOV,0,0
+AMA-068,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-068,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-068,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-004,Amapiano (control),any,1,B source OOV,0,0
+AMA-004,Amapiano (control),any,5,B source OOV,0,0
+AMA-004,Amapiano (control),any,10,B source OOV,0,0
+AMA-004,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-004,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-004,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-059,Amapiano (control),any,1,A no labels,0,0
+AMA-059,Amapiano (control),any,5,A no labels,0,0
+AMA-059,Amapiano (control),any,10,A no labels,0,0
+AMA-059,Amapiano (control),relevant,1,A no labels,0,0
+AMA-059,Amapiano (control),relevant,5,A no labels,0,0
+AMA-059,Amapiano (control),relevant,10,A no labels,0,0
+AMA-043,Amapiano (control),any,1,B source OOV,0,13
+AMA-043,Amapiano (control),any,5,B source OOV,0,13
+AMA-043,Amapiano (control),any,10,B source OOV,0,13
+AMA-043,Amapiano (control),relevant,1,B source OOV,0,5
+AMA-043,Amapiano (control),relevant,5,B source OOV,0,5
+AMA-043,Amapiano (control),relevant,10,B source OOV,0,5
+AMA-062,Amapiano (control),any,1,A no labels,0,0
+AMA-062,Amapiano (control),any,5,A no labels,0,0
+AMA-062,Amapiano (control),any,10,A no labels,0,0
+AMA-062,Amapiano (control),relevant,1,A no labels,0,0
+AMA-062,Amapiano (control),relevant,5,A no labels,0,0
+AMA-062,Amapiano (control),relevant,10,A no labels,0,0
+AMA-047,Amapiano (control),any,1,B source OOV,0,0
+AMA-047,Amapiano (control),any,5,B source OOV,0,0
+AMA-047,Amapiano (control),any,10,B source OOV,0,0
+AMA-047,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-047,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-047,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-051,Amapiano (control),any,1,B source OOV,0,0
+AMA-051,Amapiano (control),any,5,B source OOV,0,0
+AMA-051,Amapiano (control),any,10,B source OOV,0,0
+AMA-051,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-051,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-051,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-066,Amapiano (control),any,1,B source OOV,0,10
+AMA-066,Amapiano (control),any,5,B source OOV,0,10
+AMA-066,Amapiano (control),any,10,B source OOV,0,10
+AMA-066,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-066,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-066,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-027,Amapiano (control),any,1,B source OOV,0,0
+AMA-027,Amapiano (control),any,5,B source OOV,0,0
+AMA-027,Amapiano (control),any,10,B source OOV,0,0
+AMA-027,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-027,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-027,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-039,Amapiano (control),any,1,B source OOV,0,3
+AMA-039,Amapiano (control),any,5,B source OOV,0,3
+AMA-039,Amapiano (control),any,10,B source OOV,0,3
+AMA-039,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-039,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-039,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-010,Amapiano (control),any,1,B source OOV,0,0
+AMA-010,Amapiano (control),any,5,B source OOV,0,0
+AMA-010,Amapiano (control),any,10,B source OOV,0,0
+AMA-010,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-010,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-010,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-009,Amapiano (control),any,1,B source OOV,0,3
+AMA-009,Amapiano (control),any,5,B source OOV,0,3
+AMA-009,Amapiano (control),any,10,B source OOV,0,3
+AMA-009,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-009,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-009,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-042,Amapiano (control),any,1,B source OOV,0,0
+AMA-042,Amapiano (control),any,5,B source OOV,0,0
+AMA-042,Amapiano (control),any,10,B source OOV,0,0
+AMA-042,Amapiano (control),relevant,1,B source OOV,0,0
+AMA-042,Amapiano (control),relevant,5,B source OOV,0,0
+AMA-042,Amapiano (control),relevant,10,B source OOV,0,0
+AMA-060,Amapiano (control),any,1,A no labels,0,0
+AMA-060,Amapiano (control),any,5,A no labels,0,0
+AMA-060,Amapiano (control),any,10,A no labels,0,0
+AMA-060,Amapiano (control),relevant,1,A no labels,0,0
+AMA-060,Amapiano (control),relevant,5,A no labels,0,0
+AMA-060,Amapiano (control),relevant,10,A no labels,0,0
+NEO-003,Neoperreo,any,1,E hit,3,3
+NEO-003,Neoperreo,any,5,E hit,3,3
+NEO-003,Neoperreo,any,10,E hit,3,3
+NEO-003,Neoperreo,relevant,1,C gold not in target vocabulary,3,0
+NEO-003,Neoperreo,relevant,5,C gold not in target vocabulary,3,0
+NEO-003,Neoperreo,relevant,10,C gold not in target vocabulary,3,0
+NEO-023,Neoperreo,any,1,E hit,1,8
+NEO-023,Neoperreo,any,5,E hit,1,8
+NEO-023,Neoperreo,any,10,E hit,1,8
+NEO-023,Neoperreo,relevant,1,D mapping miss,1,2
+NEO-023,Neoperreo,relevant,5,D mapping miss,1,2
+NEO-023,Neoperreo,relevant,10,E hit,1,2
+NEO-011,Neoperreo,any,1,E hit,16,9
+NEO-011,Neoperreo,any,5,E hit,16,9
+NEO-011,Neoperreo,any,10,E hit,16,9
+NEO-011,Neoperreo,relevant,1,C gold not in target vocabulary,16,0
+NEO-011,Neoperreo,relevant,5,C gold not in target vocabulary,16,0
+NEO-011,Neoperreo,relevant,10,C gold not in target vocabulary,16,0
+NEO-034,Neoperreo,any,1,E hit,4,3
+NEO-034,Neoperreo,any,5,E hit,4,3
+NEO-034,Neoperreo,any,10,E hit,4,3
+NEO-034,Neoperreo,relevant,1,C gold not in target vocabulary,4,0
+NEO-034,Neoperreo,relevant,5,C gold not in target vocabulary,4,0
+NEO-034,Neoperreo,relevant,10,C gold not in target vocabulary,4,0
+NEO-005,Neoperreo,any,1,B source OOV,0,3
+NEO-005,Neoperreo,any,5,B source OOV,0,3
+NEO-005,Neoperreo,any,10,B source OOV,0,3
+NEO-005,Neoperreo,relevant,1,B source OOV,0,0
+NEO-005,Neoperreo,relevant,5,B source OOV,0,0
+NEO-005,Neoperreo,relevant,10,B source OOV,0,0
+NEO-026,Neoperreo,any,1,C gold not in target vocabulary,3,0
+NEO-026,Neoperreo,any,5,C gold not in target vocabulary,3,0
+NEO-026,Neoperreo,any,10,C gold not in target vocabulary,3,0
+NEO-026,Neoperreo,relevant,1,C gold not in target vocabulary,3,0
+NEO-026,Neoperreo,relevant,5,C gold not in target vocabulary,3,0
+NEO-026,Neoperreo,relevant,10,C gold not in target vocabulary,3,0
+NEO-004,Neoperreo,any,1,B source OOV,0,3
+NEO-004,Neoperreo,any,5,B source OOV,0,3
+NEO-004,Neoperreo,any,10,B source OOV,0,3
+NEO-004,Neoperreo,relevant,1,B source OOV,0,0
+NEO-004,Neoperreo,relevant,5,B source OOV,0,0
+NEO-004,Neoperreo,relevant,10,B source OOV,0,0
+NEO-020,Neoperreo,any,1,B source OOV,0,0
+NEO-020,Neoperreo,any,5,B source OOV,0,0
+NEO-020,Neoperreo,any,10,B source OOV,0,0
+NEO-020,Neoperreo,relevant,1,B source OOV,0,0
+NEO-020,Neoperreo,relevant,5,B source OOV,0,0
+NEO-020,Neoperreo,relevant,10,B source OOV,0,0
+NEO-006,Neoperreo,any,1,B source OOV,0,0
+NEO-006,Neoperreo,any,5,B source OOV,0,0
+NEO-006,Neoperreo,any,10,B source OOV,0,0
+NEO-006,Neoperreo,relevant,1,B source OOV,0,0
+NEO-006,Neoperreo,relevant,5,B source OOV,0,0
+NEO-006,Neoperreo,relevant,10,B source OOV,0,0
+NEO-029,Neoperreo,any,1,D mapping miss,2,16
+NEO-029,Neoperreo,any,5,D mapping miss,2,16
+NEO-029,Neoperreo,any,10,E hit,2,16
+NEO-029,Neoperreo,relevant,1,D mapping miss,2,4
+NEO-029,Neoperreo,relevant,5,D mapping miss,2,4
+NEO-029,Neoperreo,relevant,10,D mapping miss,2,4
+NEO-021,Neoperreo,any,1,B source OOV,0,0
+NEO-021,Neoperreo,any,5,B source OOV,0,0
+NEO-021,Neoperreo,any,10,B source OOV,0,0
+NEO-021,Neoperreo,relevant,1,B source OOV,0,0
+NEO-021,Neoperreo,relevant,5,B source OOV,0,0
+NEO-021,Neoperreo,relevant,10,B source OOV,0,0
+NEO-031,Neoperreo,any,1,E hit,9,6
+NEO-031,Neoperreo,any,5,E hit,9,6
+NEO-031,Neoperreo,any,10,E hit,9,6
+NEO-031,Neoperreo,relevant,1,C gold not in target vocabulary,9,0
+NEO-031,Neoperreo,relevant,5,C gold not in target vocabulary,9,0
+NEO-031,Neoperreo,relevant,10,C gold not in target vocabulary,9,0
+NEO-017,Neoperreo,any,1,E hit,9,3
+NEO-017,Neoperreo,any,5,E hit,9,3
+NEO-017,Neoperreo,any,10,E hit,9,3
+NEO-017,Neoperreo,relevant,1,C gold not in target vocabulary,9,0
+NEO-017,Neoperreo,relevant,5,C gold not in target vocabulary,9,0
+NEO-017,Neoperreo,relevant,10,C gold not in target vocabulary,9,0
+NEO-024,Neoperreo,any,1,B source OOV,0,5
+NEO-024,Neoperreo,any,5,B source OOV,0,5
+NEO-024,Neoperreo,any,10,B source OOV,0,5
+NEO-024,Neoperreo,relevant,1,B source OOV,0,0
+NEO-024,Neoperreo,relevant,5,B source OOV,0,0
+NEO-024,Neoperreo,relevant,10,B source OOV,0,0
+NEO-032,Neoperreo,any,1,B source OOV,0,8
+NEO-032,Neoperreo,any,5,B source OOV,0,8
+NEO-032,Neoperreo,any,10,B source OOV,0,8
+NEO-032,Neoperreo,relevant,1,B source OOV,0,5
+NEO-032,Neoperreo,relevant,5,B source OOV,0,5
+NEO-032,Neoperreo,relevant,10,B source OOV,0,5
+NEO-027,Neoperreo,any,1,B source OOV,0,11
+NEO-027,Neoperreo,any,5,B source OOV,0,11
+NEO-027,Neoperreo,any,10,B source OOV,0,11
+NEO-027,Neoperreo,relevant,1,B source OOV,0,5
+NEO-027,Neoperreo,relevant,5,B source OOV,0,5
+NEO-027,Neoperreo,relevant,10,B source OOV,0,5
+NEO-016,Neoperreo,any,1,B source OOV,0,3
+NEO-016,Neoperreo,any,5,B source OOV,0,3
+NEO-016,Neoperreo,any,10,B source OOV,0,3
+NEO-016,Neoperreo,relevant,1,B source OOV,0,0
+NEO-016,Neoperreo,relevant,5,B source OOV,0,0
+NEO-016,Neoperreo,relevant,10,B source OOV,0,0
+NEO-010,Neoperreo,any,1,B source OOV,0,12
+NEO-010,Neoperreo,any,5,B source OOV,0,12
+NEO-010,Neoperreo,any,10,B source OOV,0,12
+NEO-010,Neoperreo,relevant,1,B source OOV,0,3
+NEO-010,Neoperreo,relevant,5,B source OOV,0,3
+NEO-010,Neoperreo,relevant,10,B source OOV,0,3
+NEO-012,Neoperreo,any,1,A no labels,0,3
+NEO-012,Neoperreo,any,5,A no labels,0,3
+NEO-012,Neoperreo,any,10,A no labels,0,3
+NEO-012,Neoperreo,relevant,1,A no labels,0,0
+NEO-012,Neoperreo,relevant,5,A no labels,0,0
+NEO-012,Neoperreo,relevant,10,A no labels,0,0
+NEO-018,Neoperreo,any,1,E hit,8,6
+NEO-018,Neoperreo,any,5,E hit,8,6
+NEO-018,Neoperreo,any,10,E hit,8,6
+NEO-018,Neoperreo,relevant,1,C gold not in target vocabulary,8,0
+NEO-018,Neoperreo,relevant,5,C gold not in target vocabulary,8,0
+NEO-018,Neoperreo,relevant,10,C gold not in target vocabulary,8,0
+NEO-002,Neoperreo,any,1,C gold not in target vocabulary,4,0
+NEO-002,Neoperreo,any,5,C gold not in target vocabulary,4,0
+NEO-002,Neoperreo,any,10,C gold not in target vocabulary,4,0
+NEO-002,Neoperreo,relevant,1,C gold not in target vocabulary,4,0
+NEO-002,Neoperreo,relevant,5,C gold not in target vocabulary,4,0
+NEO-002,Neoperreo,relevant,10,C gold not in target vocabulary,4,0
+NEO-001,Neoperreo,any,1,E hit,16,18
+NEO-001,Neoperreo,any,5,E hit,16,18
+NEO-001,Neoperreo,any,10,E hit,16,18
+NEO-001,Neoperreo,relevant,1,E hit,16,8
+NEO-001,Neoperreo,relevant,5,E hit,16,8
+NEO-001,Neoperreo,relevant,10,E hit,16,8
+NEO-028,Neoperreo,any,1,B source OOV,0,5
+NEO-028,Neoperreo,any,5,B source OOV,0,5
+NEO-028,Neoperreo,any,10,B source OOV,0,5
+NEO-028,Neoperreo,relevant,1,B source OOV,0,0
+NEO-028,Neoperreo,relevant,5,B source OOV,0,0
+NEO-028,Neoperreo,relevant,10,B source OOV,0,0
+NEO-014,Neoperreo,any,1,B source OOV,0,0
+NEO-014,Neoperreo,any,5,B source OOV,0,0
+NEO-014,Neoperreo,any,10,B source OOV,0,0
+NEO-014,Neoperreo,relevant,1,B source OOV,0,0
+NEO-014,Neoperreo,relevant,5,B source OOV,0,0
+NEO-014,Neoperreo,relevant,10,B source OOV,0,0
+NEO-033,Neoperreo,any,1,A no labels,0,0
+NEO-033,Neoperreo,any,5,A no labels,0,0
+NEO-033,Neoperreo,any,10,A no labels,0,0
+NEO-033,Neoperreo,relevant,1,A no labels,0,0
+NEO-033,Neoperreo,relevant,5,A no labels,0,0
+NEO-033,Neoperreo,relevant,10,A no labels,0,0
+NEO-035,Neoperreo,any,1,A no labels,0,9
+NEO-035,Neoperreo,any,5,A no labels,0,9
+NEO-035,Neoperreo,any,10,A no labels,0,9
+NEO-035,Neoperreo,relevant,1,A no labels,0,0
+NEO-035,Neoperreo,relevant,5,A no labels,0,0
+NEO-035,Neoperreo,relevant,10,A no labels,0,0
+NEO-009,Neoperreo,any,1,B source OOV,0,0
+NEO-009,Neoperreo,any,5,B source OOV,0,0
+NEO-009,Neoperreo,any,10,B source OOV,0,0
+NEO-009,Neoperreo,relevant,1,B source OOV,0,0
+NEO-009,Neoperreo,relevant,5,B source OOV,0,0
+NEO-009,Neoperreo,relevant,10,B source OOV,0,0
+NEO-013,Neoperreo,any,1,A no labels,0,0
+NEO-013,Neoperreo,any,5,A no labels,0,0
+NEO-013,Neoperreo,any,10,A no labels,0,0
+NEO-013,Neoperreo,relevant,1,A no labels,0,0
+NEO-013,Neoperreo,relevant,5,A no labels,0,0
+NEO-013,Neoperreo,relevant,10,A no labels,0,0
+NEO-008,Neoperreo,any,1,B source OOV,0,0
+NEO-008,Neoperreo,any,5,B source OOV,0,0
+NEO-008,Neoperreo,any,10,B source OOV,0,0
+NEO-008,Neoperreo,relevant,1,B source OOV,0,0
+NEO-008,Neoperreo,relevant,5,B source OOV,0,0
+NEO-008,Neoperreo,relevant,10,B source OOV,0,0
+NEO-019,Neoperreo,any,1,B source OOV,0,6
+NEO-019,Neoperreo,any,5,B source OOV,0,6
+NEO-019,Neoperreo,any,10,B source OOV,0,6
+NEO-019,Neoperreo,relevant,1,B source OOV,0,0
+NEO-019,Neoperreo,relevant,5,B source OOV,0,0
+NEO-019,Neoperreo,relevant,10,B source OOV,0,0
+NEO-036,Neoperreo,any,1,A no labels,0,9
+NEO-036,Neoperreo,any,5,A no labels,0,9
+NEO-036,Neoperreo,any,10,A no labels,0,9
+NEO-036,Neoperreo,relevant,1,A no labels,0,0
+NEO-036,Neoperreo,relevant,5,A no labels,0,0
+NEO-036,Neoperreo,relevant,10,A no labels,0,0
+NEO-015,Neoperreo,any,1,A no labels,0,9
+NEO-015,Neoperreo,any,5,A no labels,0,9
+NEO-015,Neoperreo,any,10,A no labels,0,9
+NEO-015,Neoperreo,relevant,1,A no labels,0,0
+NEO-015,Neoperreo,relevant,5,A no labels,0,0
+NEO-015,Neoperreo,relevant,10,A no labels,0,0
+NEO-030,Neoperreo,any,1,B source OOV,0,3
+NEO-030,Neoperreo,any,5,B source OOV,0,3
+NEO-030,Neoperreo,any,10,B source OOV,0,3
+NEO-030,Neoperreo,relevant,1,B source OOV,0,0
+NEO-030,Neoperreo,relevant,5,B source OOV,0,0
+NEO-030,Neoperreo,relevant,10,B source OOV,0,0
+NEO-022,Neoperreo,any,1,A no labels,0,6
+NEO-022,Neoperreo,any,5,A no labels,0,6
+NEO-022,Neoperreo,any,10,A no labels,0,6
+NEO-022,Neoperreo,relevant,1,A no labels,0,0
+NEO-022,Neoperreo,relevant,5,A no labels,0,0
+NEO-022,Neoperreo,relevant,10,A no labels,0,0
+NEO-007,Neoperreo,any,1,B source OOV,0,6
+NEO-007,Neoperreo,any,5,B source OOV,0,6
+NEO-007,Neoperreo,any,10,B source OOV,0,6
+NEO-007,Neoperreo,relevant,1,B source OOV,0,3
+NEO-007,Neoperreo,relevant,5,B source OOV,0,3
+NEO-007,Neoperreo,relevant,10,B source OOV,0,3
+NEO-025,Neoperreo,any,1,A no labels,0,12
+NEO-025,Neoperreo,any,5,A no labels,0,12
+NEO-025,Neoperreo,any,10,A no labels,0,12
+NEO-025,Neoperreo,relevant,1,A no labels,0,0
+NEO-025,Neoperreo,relevant,5,A no labels,0,0
+NEO-025,Neoperreo,relevant,10,A no labels,0,0
+MAH-014,Mahraganat,any,1,A no labels,0,0
+MAH-014,Mahraganat,any,5,A no labels,0,0
+MAH-014,Mahraganat,any,10,A no labels,0,0
+MAH-014,Mahraganat,relevant,1,A no labels,0,0
+MAH-014,Mahraganat,relevant,5,A no labels,0,0
+MAH-014,Mahraganat,relevant,10,A no labels,0,0
+MAH-007,Mahraganat,any,1,A no labels,0,0
+MAH-007,Mahraganat,any,5,A no labels,0,0
+MAH-007,Mahraganat,any,10,A no labels,0,0
+MAH-007,Mahraganat,relevant,1,A no labels,0,0
+MAH-007,Mahraganat,relevant,5,A no labels,0,0
+MAH-007,Mahraganat,relevant,10,A no labels,0,0
+MAH-013,Mahraganat,any,1,A no labels,0,0
+MAH-013,Mahraganat,any,5,A no labels,0,0
+MAH-013,Mahraganat,any,10,A no labels,0,0
+MAH-013,Mahraganat,relevant,1,A no labels,0,0
+MAH-013,Mahraganat,relevant,5,A no labels,0,0
+MAH-013,Mahraganat,relevant,10,A no labels,0,0
+MAH-009,Mahraganat,any,1,A no labels,0,0
+MAH-009,Mahraganat,any,5,A no labels,0,0
+MAH-009,Mahraganat,any,10,A no labels,0,0
+MAH-009,Mahraganat,relevant,1,A no labels,0,0
+MAH-009,Mahraganat,relevant,5,A no labels,0,0
+MAH-009,Mahraganat,relevant,10,A no labels,0,0
+MAH-004,Mahraganat,any,1,A no labels,0,0
+MAH-004,Mahraganat,any,5,A no labels,0,0
+MAH-004,Mahraganat,any,10,A no labels,0,0
+MAH-004,Mahraganat,relevant,1,A no labels,0,0
+MAH-004,Mahraganat,relevant,5,A no labels,0,0
+MAH-004,Mahraganat,relevant,10,A no labels,0,0
+MAH-018,Mahraganat,any,1,A no labels,0,0
+MAH-018,Mahraganat,any,5,A no labels,0,0
+MAH-018,Mahraganat,any,10,A no labels,0,0
+MAH-018,Mahraganat,relevant,1,A no labels,0,0
+MAH-018,Mahraganat,relevant,5,A no labels,0,0
+MAH-018,Mahraganat,relevant,10,A no labels,0,0
+MAH-017,Mahraganat,any,1,A no labels,0,5
+MAH-017,Mahraganat,any,5,A no labels,0,5
+MAH-017,Mahraganat,any,10,A no labels,0,5
+MAH-017,Mahraganat,relevant,1,A no labels,0,5
+MAH-017,Mahraganat,relevant,5,A no labels,0,5
+MAH-017,Mahraganat,relevant,10,A no labels,0,5
+MAH-002,Mahraganat,any,1,B source OOV,0,6
+MAH-002,Mahraganat,any,5,B source OOV,0,6
+MAH-002,Mahraganat,any,10,B source OOV,0,6
+MAH-002,Mahraganat,relevant,1,B source OOV,0,0
+MAH-002,Mahraganat,relevant,5,B source OOV,0,0
+MAH-002,Mahraganat,relevant,10,B source OOV,0,0
+MAH-006,Mahraganat,any,1,A no labels,0,0
+MAH-006,Mahraganat,any,5,A no labels,0,0
+MAH-006,Mahraganat,any,10,A no labels,0,0
+MAH-006,Mahraganat,relevant,1,A no labels,0,0
+MAH-006,Mahraganat,relevant,5,A no labels,0,0
+MAH-006,Mahraganat,relevant,10,A no labels,0,0
+MAH-003,Mahraganat,any,1,A no labels,0,0
+MAH-003,Mahraganat,any,5,A no labels,0,0
+MAH-003,Mahraganat,any,10,A no labels,0,0
+MAH-003,Mahraganat,relevant,1,A no labels,0,0
+MAH-003,Mahraganat,relevant,5,A no labels,0,0
+MAH-003,Mahraganat,relevant,10,A no labels,0,0
+MAH-019,Mahraganat,any,1,B source OOV,0,3
+MAH-019,Mahraganat,any,5,B source OOV,0,3
+MAH-019,Mahraganat,any,10,B source OOV,0,3
+MAH-019,Mahraganat,relevant,1,B source OOV,0,0
+MAH-019,Mahraganat,relevant,5,B source OOV,0,0
+MAH-019,Mahraganat,relevant,10,B source OOV,0,0
+MAH-008,Mahraganat,any,1,B source OOV,0,0
+MAH-008,Mahraganat,any,5,B source OOV,0,0
+MAH-008,Mahraganat,any,10,B source OOV,0,0
+MAH-008,Mahraganat,relevant,1,B source OOV,0,0
+MAH-008,Mahraganat,relevant,5,B source OOV,0,0
+MAH-008,Mahraganat,relevant,10,B source OOV,0,0
+MAH-016,Mahraganat,any,1,A no labels,0,0
+MAH-016,Mahraganat,any,5,A no labels,0,0
+MAH-016,Mahraganat,any,10,A no labels,0,0
+MAH-016,Mahraganat,relevant,1,A no labels,0,0
+MAH-016,Mahraganat,relevant,5,A no labels,0,0
+MAH-016,Mahraganat,relevant,10,A no labels,0,0
+MAH-015,Mahraganat,any,1,B source OOV,0,0
+MAH-015,Mahraganat,any,5,B source OOV,0,0
+MAH-015,Mahraganat,any,10,B source OOV,0,0
+MAH-015,Mahraganat,relevant,1,B source OOV,0,0
+MAH-015,Mahraganat,relevant,5,B source OOV,0,0
+MAH-015,Mahraganat,relevant,10,B source OOV,0,0
+MAH-011,Mahraganat,any,1,B source OOV,0,0
+MAH-011,Mahraganat,any,5,B source OOV,0,0
+MAH-011,Mahraganat,any,10,B source OOV,0,0
+MAH-011,Mahraganat,relevant,1,B source OOV,0,0
+MAH-011,Mahraganat,relevant,5,B source OOV,0,0
+MAH-011,Mahraganat,relevant,10,B source OOV,0,0
+MAH-010,Mahraganat,any,1,B source OOV,0,0
+MAH-010,Mahraganat,any,5,B source OOV,0,0
+MAH-010,Mahraganat,any,10,B source OOV,0,0
+MAH-010,Mahraganat,relevant,1,B source OOV,0,0
+MAH-010,Mahraganat,relevant,5,B source OOV,0,0
+MAH-010,Mahraganat,relevant,10,B source OOV,0,0
+MAH-001,Mahraganat,any,1,A no labels,0,2
+MAH-001,Mahraganat,any,5,A no labels,0,2
+MAH-001,Mahraganat,any,10,A no labels,0,2
+MAH-001,Mahraganat,relevant,1,A no labels,0,0
+MAH-001,Mahraganat,relevant,5,A no labels,0,0
+MAH-001,Mahraganat,relevant,10,A no labels,0,0
+MAH-012,Mahraganat,any,1,B source OOV,0,3
+MAH-012,Mahraganat,any,5,B source OOV,0,3
+MAH-012,Mahraganat,any,10,B source OOV,0,3
+MAH-012,Mahraganat,relevant,1,B source OOV,0,0
+MAH-012,Mahraganat,relevant,5,B source OOV,0,0
+MAH-012,Mahraganat,relevant,10,B source OOV,0,0
+ASI-028,Asian Underground,any,1,B source OOV,0,15
+ASI-028,Asian Underground,any,5,B source OOV,0,15
+ASI-028,Asian Underground,any,10,B source OOV,0,15
+ASI-028,Asian Underground,relevant,1,B source OOV,0,0
+ASI-028,Asian Underground,relevant,5,B source OOV,0,0
+ASI-028,Asian Underground,relevant,10,B source OOV,0,0
+ASI-026,Asian Underground,any,1,D mapping miss,2,10
+ASI-026,Asian Underground,any,5,D mapping miss,2,10
+ASI-026,Asian Underground,any,10,D mapping miss,2,10
+ASI-026,Asian Underground,relevant,1,C gold not in target vocabulary,2,0
+ASI-026,Asian Underground,relevant,5,C gold not in target vocabulary,2,0
+ASI-026,Asian Underground,relevant,10,C gold not in target vocabulary,2,0
+ASI-002,Asian Underground,any,1,E hit,43,14
+ASI-002,Asian Underground,any,5,E hit,43,14
+ASI-002,Asian Underground,any,10,E hit,43,14
+ASI-002,Asian Underground,relevant,1,E hit,43,5
+ASI-002,Asian Underground,relevant,5,E hit,43,5
+ASI-002,Asian Underground,relevant,10,E hit,43,5
+ASI-003,Asian Underground,any,1,D mapping miss,2,8
+ASI-003,Asian Underground,any,5,D mapping miss,2,8
+ASI-003,Asian Underground,any,10,D mapping miss,2,8
+ASI-003,Asian Underground,relevant,1,D mapping miss,2,3
+ASI-003,Asian Underground,relevant,5,D mapping miss,2,3
+ASI-003,Asian Underground,relevant,10,D mapping miss,2,3
+ASI-018,Asian Underground,any,1,A no labels,0,14
+ASI-018,Asian Underground,any,5,A no labels,0,14
+ASI-018,Asian Underground,any,10,A no labels,0,14
+ASI-018,Asian Underground,relevant,1,A no labels,0,0
+ASI-018,Asian Underground,relevant,5,A no labels,0,0
+ASI-018,Asian Underground,relevant,10,A no labels,0,0
+ASI-021,Asian Underground,any,1,E hit,13,21
+ASI-021,Asian Underground,any,5,E hit,13,21
+ASI-021,Asian Underground,any,10,E hit,13,21
+ASI-021,Asian Underground,relevant,1,D mapping miss,13,3
+ASI-021,Asian Underground,relevant,5,D mapping miss,13,3
+ASI-021,Asian Underground,relevant,10,D mapping miss,13,3
+ASI-006,Asian Underground,any,1,E hit,7,10
+ASI-006,Asian Underground,any,5,E hit,7,10
+ASI-006,Asian Underground,any,10,E hit,7,10
+ASI-006,Asian Underground,relevant,1,C gold not in target vocabulary,7,0
+ASI-006,Asian Underground,relevant,5,C gold not in target vocabulary,7,0
+ASI-006,Asian Underground,relevant,10,C gold not in target vocabulary,7,0
+ASI-004,Asian Underground,any,1,C gold not in target vocabulary,6,0
+ASI-004,Asian Underground,any,5,C gold not in target vocabulary,6,0
+ASI-004,Asian Underground,any,10,C gold not in target vocabulary,6,0
+ASI-004,Asian Underground,relevant,1,C gold not in target vocabulary,6,0
+ASI-004,Asian Underground,relevant,5,C gold not in target vocabulary,6,0
+ASI-004,Asian Underground,relevant,10,C gold not in target vocabulary,6,0
+ASI-009,Asian Underground,any,1,E hit,12,9
+ASI-009,Asian Underground,any,5,E hit,12,9
+ASI-009,Asian Underground,any,10,E hit,12,9
+ASI-009,Asian Underground,relevant,1,C gold not in target vocabulary,12,0
+ASI-009,Asian Underground,relevant,5,C gold not in target vocabulary,12,0
+ASI-009,Asian Underground,relevant,10,C gold not in target vocabulary,12,0
+ASI-016,Asian Underground,any,1,D mapping miss,1,15
+ASI-016,Asian Underground,any,5,D mapping miss,1,15
+ASI-016,Asian Underground,any,10,E hit,1,15
+ASI-016,Asian Underground,relevant,1,C gold not in target vocabulary,1,0
+ASI-016,Asian Underground,relevant,5,C gold not in target vocabulary,1,0
+ASI-016,Asian Underground,relevant,10,C gold not in target vocabulary,1,0
+ASI-013,Asian Underground,any,1,E hit,6,8
+ASI-013,Asian Underground,any,5,E hit,6,8
+ASI-013,Asian Underground,any,10,E hit,6,8
+ASI-013,Asian Underground,relevant,1,D mapping miss,6,1
+ASI-013,Asian Underground,relevant,5,D mapping miss,6,1
+ASI-013,Asian Underground,relevant,10,D mapping miss,6,1
+ASI-030,Asian Underground,any,1,A no labels,0,0
+ASI-030,Asian Underground,any,5,A no labels,0,0
+ASI-030,Asian Underground,any,10,A no labels,0,0
+ASI-030,Asian Underground,relevant,1,A no labels,0,0
+ASI-030,Asian Underground,relevant,5,A no labels,0,0
+ASI-030,Asian Underground,relevant,10,A no labels,0,0
+ASI-029,Asian Underground,any,1,C gold not in target vocabulary,1,0
+ASI-029,Asian Underground,any,5,C gold not in target vocabulary,1,0
+ASI-029,Asian Underground,any,10,C gold not in target vocabulary,1,0
+ASI-029,Asian Underground,relevant,1,C gold not in target vocabulary,1,0
+ASI-029,Asian Underground,relevant,5,C gold not in target vocabulary,1,0
+ASI-029,Asian Underground,relevant,10,C gold not in target vocabulary,1,0
+ASI-020,Asian Underground,any,1,A no labels,0,0
+ASI-020,Asian Underground,any,5,A no labels,0,0
+ASI-020,Asian Underground,any,10,A no labels,0,0
+ASI-020,Asian Underground,relevant,1,A no labels,0,0
+ASI-020,Asian Underground,relevant,5,A no labels,0,0
+ASI-020,Asian Underground,relevant,10,A no labels,0,0
+ASI-024,Asian Underground,any,1,A no labels,0,0
+ASI-024,Asian Underground,any,5,A no labels,0,0
+ASI-024,Asian Underground,any,10,A no labels,0,0
+ASI-024,Asian Underground,relevant,1,A no labels,0,0
+ASI-024,Asian Underground,relevant,5,A no labels,0,0
+ASI-024,Asian Underground,relevant,10,A no labels,0,0
+ASI-027,Asian Underground,any,1,D mapping miss,6,9
+ASI-027,Asian Underground,any,5,D mapping miss,6,9
+ASI-027,Asian Underground,any,10,D mapping miss,6,9
+ASI-027,Asian Underground,relevant,1,C gold not in target vocabulary,6,0
+ASI-027,Asian Underground,relevant,5,C gold not in target vocabulary,6,0
+ASI-027,Asian Underground,relevant,10,C gold not in target vocabulary,6,0
+ASI-023,Asian Underground,any,1,C gold not in target vocabulary,7,0
+ASI-023,Asian Underground,any,5,C gold not in target vocabulary,7,0
+ASI-023,Asian Underground,any,10,C gold not in target vocabulary,7,0
+ASI-023,Asian Underground,relevant,1,C gold not in target vocabulary,7,0
+ASI-023,Asian Underground,relevant,5,C gold not in target vocabulary,7,0
+ASI-023,Asian Underground,relevant,10,C gold not in target vocabulary,7,0
+ASI-005,Asian Underground,any,1,C gold not in target vocabulary,2,0
+ASI-005,Asian Underground,any,5,C gold not in target vocabulary,2,0
+ASI-005,Asian Underground,any,10,C gold not in target vocabulary,2,0
+ASI-005,Asian Underground,relevant,1,C gold not in target vocabulary,2,0
+ASI-005,Asian Underground,relevant,5,C gold not in target vocabulary,2,0
+ASI-005,Asian Underground,relevant,10,C gold not in target vocabulary,2,0
+ASI-015,Asian Underground,any,1,E hit,17,7
+ASI-015,Asian Underground,any,5,E hit,17,7
+ASI-015,Asian Underground,any,10,E hit,17,7
+ASI-015,Asian Underground,relevant,1,C gold not in target vocabulary,17,0
+ASI-015,Asian Underground,relevant,5,C gold not in target vocabulary,17,0
+ASI-015,Asian Underground,relevant,10,C gold not in target vocabulary,17,0
+ASI-019,Asian Underground,any,1,C gold not in target vocabulary,43,0
+ASI-019,Asian Underground,any,5,C gold not in target vocabulary,43,0
+ASI-019,Asian Underground,any,10,C gold not in target vocabulary,43,0
+ASI-019,Asian Underground,relevant,1,C gold not in target vocabulary,43,0
+ASI-019,Asian Underground,relevant,5,C gold not in target vocabulary,43,0
+ASI-019,Asian Underground,relevant,10,C gold not in target vocabulary,43,0
+ASI-011,Asian Underground,any,1,B source OOV,0,0
+ASI-011,Asian Underground,any,5,B source OOV,0,0
+ASI-011,Asian Underground,any,10,B source OOV,0,0
+ASI-011,Asian Underground,relevant,1,B source OOV,0,0
+ASI-011,Asian Underground,relevant,5,B source OOV,0,0
+ASI-011,Asian Underground,relevant,10,B source OOV,0,0
+ASI-025,Asian Underground,any,1,B source OOV,0,0
+ASI-025,Asian Underground,any,5,B source OOV,0,0
+ASI-025,Asian Underground,any,10,B source OOV,0,0
+ASI-025,Asian Underground,relevant,1,B source OOV,0,0
+ASI-025,Asian Underground,relevant,5,B source OOV,0,0
+ASI-025,Asian Underground,relevant,10,B source OOV,0,0
+ASI-010,Asian Underground,any,1,B source OOV,0,0
+ASI-010,Asian Underground,any,5,B source OOV,0,0
+ASI-010,Asian Underground,any,10,B source OOV,0,0
+ASI-010,Asian Underground,relevant,1,B source OOV,0,0
+ASI-010,Asian Underground,relevant,5,B source OOV,0,0
+ASI-010,Asian Underground,relevant,10,B source OOV,0,0
+ASI-007,Asian Underground,any,1,D mapping miss,5,10
+ASI-007,Asian Underground,any,5,E hit,5,10
+ASI-007,Asian Underground,any,10,E hit,5,10
+ASI-007,Asian Underground,relevant,1,C gold not in target vocabulary,5,0
+ASI-007,Asian Underground,relevant,5,C gold not in target vocabulary,5,0
+ASI-007,Asian Underground,relevant,10,C gold not in target vocabulary,5,0
+ASI-017,Asian Underground,any,1,A no labels,0,21
+ASI-017,Asian Underground,any,5,A no labels,0,21
+ASI-017,Asian Underground,any,10,A no labels,0,21
+ASI-017,Asian Underground,relevant,1,A no labels,0,6
+ASI-017,Asian Underground,relevant,5,A no labels,0,6
+ASI-017,Asian Underground,relevant,10,A no labels,0,6
+ASI-008,Asian Underground,any,1,B source OOV,0,12
+ASI-008,Asian Underground,any,5,B source OOV,0,12
+ASI-008,Asian Underground,any,10,B source OOV,0,12
+ASI-008,Asian Underground,relevant,1,B source OOV,0,2
+ASI-008,Asian Underground,relevant,5,B source OOV,0,2
+ASI-008,Asian Underground,relevant,10,B source OOV,0,2

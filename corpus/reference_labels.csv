@@ -1,0 +1,450 @@
+artist_id,name,scene,label,wikidata_qid,level,n_models,panel,evidence_urls
+KYI-013,Incorrect Waves,Kyiv underground techno,techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://puretool.bandcamp.com/album/srez
+KYI-024,Omon Breaker,Kyiv underground techno,Techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://standard-deviation.bandcamp.com/album/vertex https://www.deejay.de/nastya+vogan
+KYI-024,Omon Breaker,Kyiv underground techno,EBM,Q372103,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://standard-deviation.bandcamp.com/album/vertex
+KYI-024,Omon Breaker,Kyiv underground techno,Industrial,Q487965,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.deejay.de/nastya+vogan
+KYI-012,Hanna Svirska,Kyiv underground techno,ambient,Q193207,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://ra.co/news/78155
+KYI-017,Koloah,Kyiv underground techno,post-dubstep,Q106130091,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://donttakefake.com/en/koloah-you-have-to-be-a-romantic-to-create-something-cool
+KYI-017,Koloah,Kyiv underground techno,jungle,Q1102161,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://donttakefake.com/en/koloah-you-have-to-be-a-romantic-to-create-something-cool
+KYI-017,Koloah,Kyiv underground techno,trip-hop,Q205560,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://donttakefake.com/en/koloah-you-have-to-be-a-romantic-to-create-something-cool
+KYI-017,Koloah,Kyiv underground techno,electro,,genre,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://donttakefake.com/en/koloah-you-have-to-be-a-romantic-to-create-something-cool
+KYI-017,Koloah,Kyiv underground techno,Ukrainian electronic scene,,scene,2,qwen/qwen4-max|x-ai/grok-4.7,https://donttakefake.com/en/koloah-you-have-to-be-a-romantic-to-create-something-cool https://ra.co/news/78155
+KYI-022,Nastya Vogan,Kyiv underground techno,Techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://standard-deviation.bandcamp.com/album/vertex https://www.deejay.de/nastya+vogan
+KYI-022,Nastya Vogan,Kyiv underground techno,Industrial,Q487965,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://www.deejay.de/nastya+vogan
+KYI-031,Tofudj,Kyiv underground techno,Experimental,Q1640319,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/mobile/shows/cxema/episodes/cxema-23rd-february-2026
+KYI-031,Tofudj,Kyiv underground techno,Ambient,Q193207,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/mobile/shows/cxema/episodes/cxema-23rd-february-2026
+KYI-031,Tofudj,Kyiv underground techno,Electronica,Q817138,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/mobile/shows/cxema/episodes/cxema-23rd-february-2026
+KYI-033,Voin Oruwu,Kyiv underground techno,Trance,Q170435,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://thepartae.com/kyiv-based-producer-cxema-resident-voin-oruwu-lands-nechto
+KYI-033,Voin Oruwu,Kyiv underground techno,Techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://thepartae.com/kyiv-based-producer-cxema-resident-voin-oruwu-lands-nechto https://www.nts.live/shows/guests/episodes/cxema-13th-december-2019
+KYI-033,Voin Oruwu,Kyiv underground techno,Cxema,,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://mixmag.net/read/standard-deviation-v-a-compilation-intermission-news https://thepartae.com/kyiv-based-producer-cxema-resident-voin-oruwu-lands-nechto https://www.nts.live/shows/guests/episodes/cxema-13th-december-2019
+KYI-028,Recid,Kyiv underground techno,Techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://standard-deviation.bandcamp.com/album/vertex
+KYI-014,John Object,Kyiv underground techno,Electronic,Q9778,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://mixmag.net/read/standard-deviation-v-a-compilation-intermission-news https://uk.wikipedia.org/wiki/Хатнєграння
+KYI-009,DJ Tool,Kyiv underground techno,Trance,Q170435,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://standard-deviation.bandcamp.com/album/vertex
+KYI-009,DJ Tool,Kyiv underground techno,Techno,Q170611,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://standard-deviation.bandcamp.com/album/vertex
+KYI-009,DJ Tool,Kyiv underground techno,Electro,Q217597,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://standard-deviation.bandcamp.com/album/vertex
+KYI-009,DJ Tool,Kyiv underground techno,Acid,Q341364,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://standard-deviation.bandcamp.com/album/vertex
+KYI-009,DJ Tool,Kyiv underground techno,EBM,Q372103,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://standard-deviation.bandcamp.com/album/vertex
+KYI-009,DJ Tool,Kyiv underground techno,Tech House,Q598593,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://standard-deviation.bandcamp.com/album/vertex
+KYI-011,Gael,Kyiv underground techno,techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://standard-deviation.bandcamp.com/album/vertex https://www.deejay.de/nastya+vogan
+KYI-011,Gael,Kyiv underground techno,Industrial techno,Q29480448,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://www.deejay.de/nastya+vogan
+KYI-011,Gael,Kyiv underground techno,Industrial,Q487965,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://www.deejay.de/nastya+vogan
+KYI-011,Gael,Kyiv underground techno,Kyiv queer scene,,scene,2,qwen/qwen4-max|x-ai/grok-4.7,https://standard-deviation.bandcamp.com/album/vertex
+KYI-018,Lectromagnetique,Kyiv underground techno,techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://igloomag.com/tag/lectromagnetique
+KYI-018,Lectromagnetique,Kyiv underground techno,acid,Q341364,genre,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://www.new-east-archive.org/features/show/10606/whatsapp:/send
+KYI-018,Lectromagnetique,Kyiv underground techno,dark electro,Q4155078,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://igloomag.com/tag/lectromagnetique
+KYI-018,Lectromagnetique,Kyiv underground techno,electronic,Q9778,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://igloomag.com/tag/lectromagnetique https://www.new-east-archive.org/features/show/10606/whatsapp:/send
+KYI-018,Lectromagnetique,Kyiv underground techno,electro,,genre,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://igloomag.com/tag/lectromagnetique
+KYI-007,Demian Feriy,Kyiv underground techno,Experimental,Q1640319,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/mobile/shows/cxema/episodes/cxema-15th-june-2026
+KYI-007,Demian Feriy,Kyiv underground techno,Electronica,Q817138,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/mobile/shows/cxema/episodes/cxema-15th-june-2026
+KYI-032,Ujif Notfound,Kyiv underground techno,Electroacoustic,Q1326777,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://uk.wikipedia.org/wiki/Потопальский_Георгій_Олександрович
+KYI-032,Ujif Notfound,Kyiv underground techno,Experimental,Q1640319,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://uk.wikipedia.org/wiki/Потопальский_Георгій_Олександрович https://www.nts.live/mobile/shows/cxema/episodes/cxema-6th-october-2025
+KYI-032,Ujif Notfound,Kyiv underground techno,Electronic,Q9778,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://uk.wikipedia.org/wiki/Потопальский_Георгій_Олександрович
+KYI-032,Ujif Notfound,Kyiv underground techno,Leftfield Techno,,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/mobile/shows/cxema/episodes/cxema-6th-october-2025
+KYI-023,Oleksii Podat,Kyiv underground techno,ambient,Q193207,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://donttakefake.com/en/check-out-oleksii-podat-s-live-performance-in-druzhkivka https://www.nts.live/mobile/shows/cxema/episodes/cxema-10th-august-2026
+KYI-023,Oleksii Podat,Kyiv underground techno,power electronics,Q2687544,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://donttakefake.com/en/check-out-oleksii-podat-s-live-performance-in-druzhkivka
+KYI-023,Oleksii Podat,Kyiv underground techno,drone,Q650316,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://donttakefake.com/en/check-out-oleksii-podat-s-live-performance-in-druzhkivka https://www.nts.live/mobile/shows/cxema/episodes/cxema-10th-august-2026
+KYI-023,Oleksii Podat,Kyiv underground techno,noise,Q726239,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://donttakefake.com/en/check-out-oleksii-podat-s-live-performance-in-druzhkivka
+AMA-015,DJ Maphorisa,Amapiano,house,Q20502,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/DJ_Maphorisa
+AMA-015,DJ Maphorisa,Amapiano,gqom,Q29973057,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/DJ_Maphorisa
+AMA-015,DJ Maphorisa,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/DJ_Maphorisa https://musicinafrica.net/node/111988 https://www.musicinafrica.net/node/312242
+AMA-015,DJ Maphorisa,Amapiano,kwaito,Q956717,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://en.wikipedia.org/wiki/DJ_Maphorisa https://musicinafrica.net/node/111988 https://www.musicinafrica.net/node/312242
+AMA-015,DJ Maphorisa,Amapiano,afropop,Q972634,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/DJ_Maphorisa
+AMA-024,Kabza De Small,Amapiano,House,Q20502,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Kabza_de_Small https://fr.wikipedia.org/wiki/Kabza_De_Small https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-024,Kabza De Small,Amapiano,EDM,Q851213,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://fr.wikipedia.org/wiki/Kabza_De_Small
+AMA-024,Kabza De Small,Amapiano,amapiano,Q85741139,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Kabza_de_Small https://fr.wikipedia.org/wiki/Kabza_De_Small https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks https://musicinafrica.net/node/111988 https://www.musicinafrica.net/node/259204 https://www.musicinafrica.net/node/312242 https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-013,De Mthuda,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/De_Mthuda https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks https://www.musicinafrica.net/node/259204
+AMA-030,Kwiish SA,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks https://www.sowetanlive.co.za/s-mag/2019-07-17-amapiano-why-this-township-sound-is-here-to-stay/
+AMA-049,Samthing Soweto,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-054,Sha Sha,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Sha_Sha_(singer) https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks https://musicinafrica.net/node/111988
+AMA-037,MFR Souls,Amapiano,House,Q20502,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://musicinafrica.net/node/111988 https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-037,MFR Souls,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/MFR_Souls https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks https://musicinafrica.net/node/111988 https://www.musicinafrica.net/node/259204 https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-052,Semi Tee,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks https://musicinafrica.net/node/111988
+AMA-020,Focalistic,Amapiano,hip hop,Q11401,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Focalistic https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-020,Focalistic,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Focalistic https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks https://musicinafrica.net/node/111988 https://www.musicinafrica.net/node/259204
+AMA-006,Busta 929,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Mr_JazziQ https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-019,Felo Le Tee,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Young_Stunna https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks https://www.musicinafrica.net/node/312242
+AMA-067,Young Stunna,Amapiano,hip-hop,Q11401,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Young_Stunna https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-067,Young Stunna,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Young_Stunna https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-008,Ch'cco,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Kesivan_Naidoo
+AMA-033,Mas Musiq,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Aymos https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks https://www.musicinafrica.net/node/259204 https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-016,DJ Stokie,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/DJ_Stokie https://www.musicinafrica.net/node/259204 https://www.musicinafrica.net/node/312242
+AMA-018,Dlala Thukzin,Amapiano,afro tech,Q123413364,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Dlala_Thukzin
+AMA-018,Dlala Thukzin,Amapiano,gqom,Q29973057,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Dlala_Thukzin
+AMA-018,Dlala Thukzin,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Dlala_Thukzin https://www.musicinafrica.net/node/259204 https://www.musicinafrica.net/node/358112
+AMA-065,Uncle Waffles,Amapiano,amapiano,Q85741139,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Uncle_Waffles https://es.wikipedia.org/wiki/Uncle_Waffles https://fr.wikipedia.org/wiki/Uncle_Waffles https://www.musicinafrica.net/node/259204 https://www.musicinafrica.net/node/312242
+AMA-065,Uncle Waffles,Amapiano,Afropop,Q972634,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Uncle_Waffles https://es.wikipedia.org/wiki/Uncle_Waffles https://fr.wikipedia.org/wiki/Uncle_Waffles
+AMA-064,uLazi,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://theyanos.co.za/2023/08/ulazi-opens-up-about-hit-song-ulazi-by-jazziq-which-was-named-after-him https://www.musicinafrica.net/node/259204
+AMA-031,Lady Amar,Amapiano,House,Q20502,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://theyanos.co.za/2023/04/5-things-you-should-know-about-lady-amar
+AMA-031,Lady Amar,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://gagasiworld.co.za/lady-amar-releases-her-new-single-emuva-after-hamba-juba-success/ https://theyanos.co.za/2023/04/5-things-you-should-know-about-lady-amar https://www.musicinafrica.net/node/259204
+AMA-063,Tyler ICU,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Mnike https://www.musicinafrica.net/node/259204 https://www.musicinafrica.net/node/312242 https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-040,Murumba Pitch,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Mr_JazziQ https://www.musicinafrica.net/node/259204
+AMA-045,Pabi Cooper,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.musicinafrica.net/node/259204 https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-003,Aymos,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Aymos https://www.musicinafrica.net/node/259204 https://www.musicinafrica.net/node/312242 https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-001,2Point1,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.musicinafrica.net/node/259204 https://www.musicinafrica.net/node/358112 https://www.sowetanlive.co.za/s-mag/culture/2023-11-22-2point1-amapiano-duo-say-winning-two-samas-is-surreal/
+AMA-002,2wobunnies,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Ultra_South_Africa https://www.musicinafrica.net/node/259204
+AMA-005,Bassie,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Izenzo_(song) https://www.musicinafrica.net/node/259204 https://www.musicinafrica.net/node/312242
+AMA-012,DBN Gogo,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.musicinafrica.net/node/259204 https://www.musicinafrica.net/node/312242
+AMA-012,DBN Gogo,Amapiano,Kwaito,Q956717,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://www.musicinafrica.net/node/259204
+AMA-056,Shaunmusiq,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://theyanos.co.za/2025/02/shaunmusiq-myztro-unveil-tracklist-for-upcoming-ep-yini-ngathi https://www.musicinafrica.net/node/259204
+AMA-041,Myztro,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks https://www.musicinafrica.net/node/259204
+AMA-057,Sho Madjozi,Amapiano,Hip hop,Q11401,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Sho_Madjozi https://www.musicinafrica.net/node/259204
+AMA-057,Sho Madjozi,Amapiano,Gqom,Q29973057,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Sho_Madjozi
+AMA-057,Sho Madjozi,Amapiano,Amapiano,Q85741139,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Sho_Madjozi https://www.musicinafrica.net/node/259204
+AMA-057,Sho Madjozi,Amapiano,Kwaito,Q956717,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://en.wikipedia.org/wiki/Sho_Madjozi
+AMA-011,Daliwonga,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/I_Am_the_King_of_Amapiano:_Sweet_&_Dust https://www.musicinafrica.net/node/259204 https://www.musicinafrica.net/node/312242
+AMA-046,Pcee,Amapiano,Hip hop,Q11401,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.musicinafrica.net/node/259204
+AMA-046,Pcee,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://briefly.co.za/entertainment/celebrities/213950-uncle-waffles-spotlight-pcee-breaks-silence-amapiano-exploitation https://themercury.co.za/entertainment/celebrity-news/2025-04-15-pcee-sounds-the-alarm-amapianos-exploitation-exposed-is-he-ready-to-walk-away/ https://www.musicinafrica.net/node/259204
+AMA-046,Pcee,Amapiano,Kwaito,Q956717,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.musicinafrica.net/node/259204
+AMA-053,Sfarzo Rtee,Amapiano,amapiano,Q85741139,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://theyanos.co.za/2023/08/5-things-you-probably-didnt-know-about-amapiano-star-sfarzo-rtee https://www.musicinafrica.net/node/259204 https://www.okayafrica.com/the-top-amapiano-songs-to-stream-right-now-october-2025-edition/1415813
+AMA-036,Mellow,Amapiano,Bacardi house,Q135369460,scene,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Amapiano https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-036,Mellow,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Amapiano https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks https://www.musicinafrica.net/node/259204
+AMA-036,Mellow,Amapiano,New Age Bacardi,,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Amapiano
+AMA-035,Megadrumz,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://theyanos.co.za/2023/09/megadrumz-lady-dus-single-tjina-dominates-tik-tok-dance-challenges https://www.musicinafrica.net/node/259204 https://www.sowetan.co.za/s-mag/culture/2023-12-07-megadrumz-happy-to-see-fans-dancing-to-their-beat/
+AMA-061,TitoM,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Tshwala_Bam https://www.musicinafrica.net/node/312242
+AMA-017,DJ Tshegu,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://theyanos.co.za/2024/11/dj-tshegu-to-headline-afro-nations-amapiano-stage-in-europe https://www.musicinafrica.net/node/312242 https://www.sowetan.co.za/s-mag/culture/2026-02-05-dj-tshegu-to-rock-south-koreans-next-week/
+AMA-007,Ceeka RSA,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Mnike https://www.musicinafrica.net/node/312242
+AMA-022,HarryCane,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://mmegi.bw/lifestyle/harrycane-latimmy-drop-amapiano-ep/news https://theyanos.co.za/2023/08/latimmy-and-harrycane-drop-much-anticipated-amapiano-ep https://www.musicinafrica.net/node/312242
+AMA-055,Shakes,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.musicinafrica.net/node/312242 https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-025,Kamo Mphela,Amapiano,Gqom,Q29973057,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://en.wikipedia.org/wiki/Kamo_Mphela
+AMA-025,Kamo Mphela,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Kamo_Mphela https://www.musicinafrica.net/node/312242
+AMA-025,Kamo Mphela,Amapiano,Kwaito,Q956717,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://en.wikipedia.org/wiki/Kamo_Mphela
+AMA-025,Kamo Mphela,Amapiano,Pantsula,,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://en.wikipedia.org/wiki/Kamo_Mphela
+AMA-048,Sam Deep,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.musicinafrica.net/node/312242
+AMA-026,Kelvin Momo,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/I_Am_the_King_of_Amapiano:_Sweet_&_Dust https://musicinafrica.net/node/111988 https://www.musicinafrica.net/node/259204 https://www.musicinafrica.net/node/312242 https://www.musicinafrica.net/node/358112 https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-026,Kelvin Momo,Amapiano,private school piano,,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-034,MaWhoo,Amapiano,Maskandi,Q6783396,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://briefly.co.za/entertainment/celebrities/217720-amapiano-vocalist-mawhoo-drop-song-bengicela-friday-sa-reacts-t-wait-chomi
+AMA-034,MaWhoo,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://briefly.co.za/entertainment/celebrities/217720-amapiano-vocalist-mawhoo-drop-song-bengicela-friday-sa-reacts-t-wait-chomi https://sundaytribune.co.za/news/2026-01-02-amapiano-star-mawhoo-targeted-in-alleged-racial-attack-misses-major-sun-city-new-years-eve-gig/ https://www.musicinafrica.net/node/312242
+AMA-032,Major League DJz,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://musicinafrica.net/node/111988
+AMA-023,Juls,Amapiano,Afrobeats,Q25099840,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Juls
+AMA-023,Juls,Amapiano,Amapiano,Q85741139,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Juls https://musicinafrica.net/node/111988
+AMA-038,Mr JazziQ,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Mr_JazziQ https://musicinafrica.net/node/111988
+AMA-044,Oskido,Amapiano,House,Q20502,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Oskido
+AMA-044,Oskido,Amapiano,Afro-house,Q388100,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Oskido
+AMA-044,Oskido,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Oskido https://musicinafrica.net/node/111988
+AMA-044,Oskido,Amapiano,Kwaito,Q956717,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Oskido
+AMA-050,Scorpion Kings,Amapiano,house,Q20502,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://en.wikipedia.org/wiki/Kabza_de_Small
+AMA-050,Scorpion Kings,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Kabza_de_Small https://musicinafrica.net/node/111988
+AMA-028,King Monada,Amapiano,amapiano,Q85741139,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://musicinafrica.net/node/111988
+AMA-058,Soweto's Finest,Amapiano,Amapiano,Q85741139,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://www.afroconex.online/post/tom-london-of-soweto-s-finest-talks-isbhujwa-and-it-s-influence-on-amapiano
+AMA-058,Soweto's Finest,Amapiano,Isbhujwa,,scene,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://www.afroconex.online/post/tom-london-of-soweto-s-finest-talks-isbhujwa-and-it-s-influence-on-amapiano
+AMA-021,Gaba Cannal,Amapiano,Hip hop,Q11401,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Gaba_Cannal
+AMA-021,Gaba Cannal,Amapiano,House,Q20502,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Gaba_Cannal https://musicinafrica.net/node/111988
+AMA-021,Gaba Cannal,Amapiano,Soulful house,Q60729751,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Gaba_Cannal
+AMA-021,Gaba Cannal,Amapiano,Amapiano,Q85741139,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Gaba_Cannal https://musicinafrica.net/node/111988
+AMA-014,DJ Jaivane,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.news24.com/drum/celebs/amapiano-djs-stokie-and-jaivane-on-how-they-pioneered-the-sound-20191101 https://www.okayafrica.com/amapiano-songs-2024-so-far/ https://www.timeslive.co.za/tshisa-live/tshisa-live/2025-07-31-dj-jaivane-vows-to-pay-royalties-owed-to-artists-ngisayo-bhadala-amajitaa/
+AMA-014,DJ Jaivane,Amapiano,Private school piano,,scene,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-029,KMAT,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://theyanos.co.za/2023/02/5-things-you-should-know-about-kmat-dj https://www.okayafrica.com/amapiano-songs-2024-so-far/ https://www.sowetan.co.za/s-mag/culture/2023-02-03-future-looks-luminous-for-rising-kmat/
+AMA-068,Zee Nxumalo,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.musicinafrica.net/node/312242 https://www.musicinafrica.net/node/358112 https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-004,Babalwa M,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/A*Pop https://www.musicinafrica.net/node/312242 https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-004,Babalwa M,Amapiano,popiano,,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/A*Pop
+AMA-004,Babalwa M,Amapiano,private school piano,,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-059,Stixx,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://theyanos.co.za/2024/03/stixx-sets-the-stage-2024-promises-monumental-success-for-the-rising-amapiano-sensation https://www.okayafrica.com/the-top-amapiano-songs-to-stream-right-now-october-2025-edition/1415813
+AMA-043,Oscar Mbo,Amapiano,deep tech,Q112829330,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Oscar_Mbo
+AMA-043,Oscar Mbo,Amapiano,nu jazz,Q1136331,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Oscar_Mbo
+AMA-043,Oscar Mbo,Amapiano,lounge music,Q1141081,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Oscar_Mbo
+AMA-043,Oscar Mbo,Amapiano,house,Q20502,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Oscar_Mbo https://theyanos.co.za/2021/05/oscar-mbo-responds-to-sizwe-dhlomos-top-3-amapiano-producers
+AMA-043,Oscar Mbo,Amapiano,broken beat,Q2406633,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Oscar_Mbo
+AMA-043,Oscar Mbo,Amapiano,deep house,Q874038,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Oscar_Mbo
+AMA-062,TNK MusiQ,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://theyanos.co.za/2024/10/tnk-musiq-unveils-tracklist-for-upcoming-album-ask-receive-2
+AMA-047,Royal Musiq,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://afrocritik.com/uncle-waffles-royal-musiq-4-da-streets-review/ https://www.musicinafrica.net/node/312242 https://www.newtimes.co.rw/article/36369/entertainment/music/amapiano-takes-kigali-five-south-african-acts-to-watch-this-summer/amp
+AMA-051,Scotts Maphuma,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://briefly.co.za/entertainment/celebrities/219110-scotts-maphuma-drops-catchy-afrikaans-freestyle-amapiano-beat/ https://pretorianews.co.za/entertainment/music/local/2024-12-20-scotts-maphuma-the-next-big-thing-in-amapiano-music/ https://www.musicinafrica.net/node/312242
+AMA-051,Scotts Maphuma,Amapiano,Kwaito,Q956717,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://pretorianews.co.za/entertainment/music/local/2024-12-20-scotts-maphuma-the-next-big-thing-in-amapiano-music/ https://www.musicinafrica.net/node/312242
+AMA-066,Vigro Deep,Amapiano,Techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://pan-african-music.com/en/vigro-deep-amapianos-big-picture/ https://www.okayafrica.com/vigro-deeps-experimental-strain-of-amapiano-is-boundless/187628
+AMA-066,Vigro Deep,Amapiano,House,Q20502,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://pan-african-music.com/en/vigro-deep-amapianos-big-picture/
+AMA-066,Vigro Deep,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Vigro_Deep https://pan-african-music.com/en/vigro-deep-amapianos-big-picture/ https://www.okayafrica.com/vigro-deeps-experimental-strain-of-amapiano-is-boundless/187628
+AMA-027,Khalil Harrison,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Kamo_Mphela https://www.musicinafrica.net/node/312242
+AMA-039,Mr Pilato,Amapiano,Hip hop,Q11401,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://capitalfm.africa/biri-marung-hitmaker-mr-pilato-unveils-new-sizzling-single-telephone/
+AMA-039,Mr Pilato,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://capitalfm.africa/biri-marung-hitmaker-mr-pilato-unveils-new-sizzling-single-telephone/ https://theyanos.co.za/2024/11/mr-pilato-release-highly-anticipated-single-biri-marung-ft-ego-slimflow-tebogo-g-mashego-sje-konka-focalistic-dj-maphorisa-scotts-maphuma
+AMA-010,Cyfred,Amapiano,Bacardi,Q135369460,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://theyanos.co.za/2023/08/5-things-you-probably-didnt-know-about-cyfred
+AMA-010,Cyfred,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://thebeat1036.com/inside-amapiano-with-cyfred-taking-south-africas-sound-global https://theyanos.co.za/2023/08/5-things-you-probably-didnt-know-about-cyfred
+AMA-009,Costa Titch,Amapiano,Hip hop,Q11401,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://briefly.co.za/people/213068-dancing-costa-titch-streets-los-angeles-sa-dancer-pops-amapiano-la https://en.wikipedia.org/wiki/Costa_Titch https://www.the-star.co.ke/news/2023-03-13-fans-mourn-amapiano-star-costa-titch
+AMA-009,Costa Titch,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://briefly.co.za/people/213068-dancing-costa-titch-streets-los-angeles-sa-dancer-pops-amapiano-la https://en.wikipedia.org/wiki/Costa_Titch https://www.the-star.co.ke/news/2023-03-13-fans-mourn-amapiano-star-costa-titch
+AMA-042,Ntate Stunna,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.musicinafrica.net/node/358112
+AMA-060,TeepeeMassoxs,Amapiano,Amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.musicinafrica.net/node/358112
+NEO-003,Bellakath,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.hypebot.com/neoperreo-deconstruction-the-future-of-latin-urban-music-beyond-reggaeton/
+NEO-003,Bellakath,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://serato.com/playlists/id:12267595/neoperreo-vol-1 https://www.hypebot.com/neoperreo-deconstruction-the-future-of-latin-urban-music-beyond-reggaeton/
+NEO-023,Ms Nina,Neoperreo,dembow,Q16491869,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.billboard.com/?p=8494059 https://www.grammy.com/news/ms-ninas-debut-mixtape-album-you-can-cry-dance/
+NEO-023,Ms Nina,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://en.wikipedia.org/wiki/Neoperreo https://es.wikipedia.org/wiki/Neoperreo https://www.billboard.com/?p=8494059 https://www.grammy.com/news/ms-ninas-debut-mixtape-album-you-can-cry-dance/
+NEO-023,Ms Nina,Neoperreo,trap,Q2913982,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-023,Ms Nina,Neoperreo,cumbia,Q723418,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.billboard.com/?p=8494059
+NEO-023,Ms Nina,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://en.wikipedia.org/wiki/Neoperreo https://es.wikipedia.org/wiki/Neoperreo https://serato.com/playlists/id:12267595/neoperreo-vol-1 https://www.billboard.com/?p=8494059 https://www.grammy.com/news/ms-ninas-debut-mixtape-album-you-can-cry-dance/
+NEO-011,Isabella Lovestory,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Isabella_Lovestory https://hmc.chartmetric.com/neoperreo-underground-reggaeton-movement/
+NEO-011,Isabella Lovestory,Neoperreo,pop,Q37073,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Isabella_Lovestory
+NEO-011,Isabella Lovestory,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://hmc.chartmetric.com/neoperreo-underground-reggaeton-movement/ https://serato.com/playlists/id:12267595/neoperreo-vol-1 https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-011,Isabella Lovestory,Neoperreo,perreo-pop,,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Isabella_Lovestory
+NEO-034,Tomasa del Real,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://en.wikipedia.org/wiki/Tomasa_del_Real https://es.wikipedia.org/wiki/Tomasa_del_Real https://remezcla.com/lists/music/15-neo-perreo-artists/ https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-034,Tomasa del Real,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://en.wikipedia.org/wiki/Tomasa_del_Real https://es.wikipedia.org/wiki/Tomasa_del_Real https://remezcla.com/lists/music/15-neo-perreo-artists/ https://serato.com/playlists/id:12267595/neoperreo-vol-1 https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-005,cherry chola,Neoperreo,Reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.vice.com/en/article/vice-spotlight-cherry-cholas-fantasy-world/
+NEO-005,cherry chola,Neoperreo,Neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://serato.com/playlists/id:12267595/neoperreo-vol-1 https://www.vice.com/en/article/vice-spotlight-cherry-cholas-fantasy-world/
+NEO-026,Rosa Pistola,Neoperreo,Neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-004,Charly Gynn,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-004,Charly Gynn,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-004,Charly Gynn,Neoperreo,Chilango reggaeton,,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-004,Charly Gynn,Neoperreo,perreo,,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-020,lila sky,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Neoperreo https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-006,Chico Sonido,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://es.wikipedia.org/wiki/Ms_Nina https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-029,Six Sex,Neoperreo,trance,Q170435,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Six_Sex
+NEO-029,Six Sex,Neoperreo,techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Six_Sex
+NEO-029,Six Sex,Neoperreo,alternative reggaeton,Q4736555,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Six_Sex
+NEO-029,Six Sex,Neoperreo,europop,Q517415,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Six_Sex
+NEO-029,Six Sex,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Six_Sex https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-021,Lizz,Neoperreo,Neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Neoperreo https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-031,Taichu,Neoperreo,pop,Q37073,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://en.wikipedia.org/wiki/Isabella_Lovestory
+NEO-031,Taichu,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-017,La Favi,Neoperreo,progressive R&B,Q105334717,genre,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://en.wikipedia.org/wiki/La_Favi
+NEO-017,La Favi,Neoperreo,dembow,Q16491869,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/La_Favi
+NEO-017,La Favi,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://en.wikipedia.org/wiki/La_Favi
+NEO-017,La Favi,Neoperreo,Latin trap,Q54329757,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/La_Favi
+NEO-017,La Favi,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://en.wikipedia.org/wiki/La_Favi https://serato.com/playlists/id:12267595/neoperreo-vol-1 https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-024,Paul Marmota,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://en.wikipedia.org/wiki/Neoperreo
+NEO-024,Paul Marmota,Neoperreo,club music,Q851213,genre,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-024,Paul Marmota,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://en.wikipedia.org/wiki/Neoperreo https://es.wikipedia.org/wiki/Neoperreo https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-032,Talisto,Neoperreo,synthpop,Q1298934,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-032,Talisto,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://www.thefader.com/2016/08/16/tomasa-del-real-interview-tamos-redy-video
+NEO-032,Talisto,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-027,Sasha Sathya,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-027,Sasha Sathya,Neoperreo,trap,Q2913982,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-027,Sasha Sathya,Neoperreo,dancehall,Q474027,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-027,Sasha Sathya,Neoperreo,cumbia,Q723418,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-027,Sasha Sathya,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-016,King Doudou,Neoperreo,digital cumbia,Q1143744,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-016,King Doudou,Neoperreo,cumbia villera,Q1143752,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-016,King Doudou,Neoperreo,dembow,Q16491869,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-016,King Doudou,Neoperreo,baile funk,Q1931130,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-016,King Doudou,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-016,King Doudou,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-010,Florentino,Neoperreo,techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-010,Florentino,Neoperreo,baile funk,Q1931130,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-010,Florentino,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-010,Florentino,Neoperreo,dancehall,Q474027,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-010,Florentino,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://en.wikipedia.org/wiki/Neoperreo https://es.wikipedia.org/wiki/Neoperreo https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-012,Jace Kimura,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-012,Jace Kimura,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-018,La Goony Chonga,Neoperreo,hip hop,Q11401,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/La_Goony_Chonga
+NEO-018,La Goony Chonga,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/La_Goony_Chonga https://www.intomore.com/culture/escandalo-brings-the-latinx-neoperreo-wave-to-los-angeles/
+NEO-018,La Goony Chonga,Neoperreo,Latin trap,Q54329757,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/La_Goony_Chonga
+NEO-018,La Goony Chonga,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/La_Goony_Chonga https://www.intomore.com/culture/escandalo-brings-the-latinx-neoperreo-wave-to-los-angeles/
+NEO-002,Bad Gyal,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://en.wikipedia.org/wiki/Neoperreo
+NEO-001,Arca,Neoperreo,Experimental,Q1640319,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://es.wikipedia.org/wiki/Arca_(cantante) https://www.hypebot.com/neoperreo-deconstruction-the-future-of-latin-urban-music-beyond-reggaeton/
+NEO-001,Arca,Neoperreo,industrial,Q487965,genre,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Arca_(cantante) https://www.hypebot.com/neoperreo-deconstruction-the-future-of-latin-urban-music-beyond-reggaeton/
+NEO-001,Arca,Neoperreo,Noise,Q726239,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Arca_(cantante)
+NEO-001,Arca,Neoperreo,deconstructed club,Q96376113,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Neoperreo https://es.wikipedia.org/wiki/Arca_(cantante) https://www.hypebot.com/neoperreo-deconstruction-the-future-of-latin-urban-music-beyond-reggaeton/
+NEO-001,Arca,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Neoperreo https://es.wikipedia.org/wiki/Arca_(cantante) https://www.hypebot.com/neoperreo-deconstruction-the-future-of-latin-urban-music-beyond-reggaeton/
+NEO-001,Arca,Neoperreo,Electronic,Q9778,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://es.wikipedia.org/wiki/Arca_(cantante)
+NEO-028,Sassyggirl,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-028,Sassyggirl,Neoperreo,electronic,Q9778,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Satisfire
+NEO-014,Kelman Duran,Neoperreo,deconstructed club,Q96376113,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Neoperreo https://es.wikipedia.org/wiki/Neoperreo
+NEO-014,Kelman Duran,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Neoperreo https://es.wikipedia.org/wiki/Neoperreo
+NEO-033,TECH GRL,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://boilerroom.tv/article/welcome-to-neoperreo-reggaetons-dark-twisted-fantasy
+NEO-035,Ynfynyt Scroll,Neoperreo,kuduro,Q1191544,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-035,Ynfynyt Scroll,Neoperreo,dembow,Q16491869,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-035,Ynfynyt Scroll,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-035,Ynfynyt Scroll,Neoperreo,pop,Q37073,genre,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-035,Ynfynyt Scroll,Neoperreo,Afro house,Q388100,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-035,Ynfynyt Scroll,Neoperreo,Neo-perreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-009,El Plvybxy,Neoperreo,Neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-013,Jamez Manuel,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://boilerroom.tv/article/welcome-to-neoperreo-reggaetons-dark-twisted-fantasy https://daily.bandcamp.com/lists/neoperreo-list https://www.thefader.com/2018/08/23/neoperreo-interview-tomasa-del-real-ms-nina-rip-txny-chaboi-el-licenciado
+NEO-008,DJ Sustancia,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Neoperreo
+NEO-019,La Zowi,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Neoperreo https://es.wikipedia.org/wiki/La_Zowi
+NEO-019,La Zowi,Neoperreo,trap,Q2913982,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/La_Zowi
+NEO-019,La Zowi,Neoperreo,Spanish trap,Q54329757,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/La_Zowi
+NEO-019,La Zowi,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Neoperreo
+NEO-036,Yung Beef,Neoperreo,Hip hop,Q11401,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Yung_Beef
+NEO-036,Yung Beef,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Yung_Beef
+NEO-036,Yung Beef,Neoperreo,trap,Q2913982,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Yung_Beef
+NEO-036,Yung Beef,Neoperreo,Spanish trap,Q54329757,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Yung_Beef
+NEO-015,Khaled,Neoperreo,rap,Q11401,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Yung_Beef
+NEO-015,Khaled,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Yung_Beef
+NEO-015,Khaled,Neoperreo,trap,Q2913982,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Yung_Beef
+NEO-030,Somadamantina,Neoperreo,trap,Q2913982,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Los_Santos_(banda)
+NEO-030,Somadamantina,Neoperreo,Spanish trap,Q54329757,scene,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://es.wikipedia.org/wiki/Los_Santos_(banda)
+NEO-022,MC Buzz,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-022,MC Buzz,Neoperreo,trap,Q2913982,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-022,MC Buzz,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-007,Dinamarca,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Neoperreo https://es.wikipedia.org/wiki/Neoperreo https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-007,Dinamarca,Neoperreo,Dancehall,Q474027,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-007,Dinamarca,Neoperreo,Deconstructed club,Q96376113,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Neoperreo https://es.wikipedia.org/wiki/Neoperreo
+NEO-007,Dinamarca,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list https://en.wikipedia.org/wiki/Neoperreo https://es.wikipedia.org/wiki/Neoperreo https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-025,Rosa Perreo,Neoperreo,hip-hop,Q11401,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/music/rosa-perreos-cabrona-virus-comp-brings-a-much-needed-energy/
+NEO-025,Rosa Perreo,Neoperreo,dembow,Q16491869,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/music/rosa-perreos-cabrona-virus-comp-brings-a-much-needed-energy/
+NEO-025,Rosa Perreo,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/music/rosa-perreos-cabrona-virus-comp-brings-a-much-needed-energy/ https://www.timeout.com/newyork/nightlife/rosa-perreo-pride-digital-dance-party
+NEO-025,Rosa Perreo,Neoperreo,house,Q20502,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/music/rosa-perreos-cabrona-virus-comp-brings-a-much-needed-energy/
+NEO-025,Rosa Perreo,Neoperreo,trap,Q2913982,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/music/rosa-perreos-cabrona-virus-comp-brings-a-much-needed-energy/
+NEO-025,Rosa Perreo,Neoperreo,neo-perreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/music/rosa-perreos-cabrona-virus-comp-brings-a-much-needed-energy/ https://www.timeout.com/newyork/nightlife/rosa-perreo-pride-digital-dance-party
+MAH-014,Oka W Ortega,Mahraganat,Mahraganat,Q25230739,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-007,El Madfaagya,Mahraganat,Mahraganat,Q25230739,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Mahraganat https://last.fm/music/Various+Artists/100Copies+Mahraganaat+2015 https://www.madamasr.com/en/?p=777 https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-013,Oka,Mahraganat,Mahraganat,Q25230739,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Mahraganat https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-009,Filo,Mahraganat,Mahraganat,Q25230739,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Mahraganat https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-004,DJ Figo,Mahraganat,Shaabi,Q16323732,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Mahraganat https://www.thefader.com/2012/10/16/cairo-something-new
+MAH-004,DJ Figo,Mahraganat,Mahraganat,Q25230739,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Mahraganat https://old.afropop.org/articles/mahraganat-the-establishment-of-a-genre https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017 https://www.thefader.com/2012/10/16/cairo-something-new
+MAH-018,Sadat,Mahraganat,shaabi,Q16323732,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Mahraganat https://thequietus.com/?p=13317
+MAH-018,Sadat,Mahraganat,mahraganat,Q25230739,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://dotheastralplane.com/2014/07/18/cairo-liberation-front-mix-for-the-astra https://en.wikipedia.org/wiki/Mahraganat https://thequietus.com/?p=13317 https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-017,Rozzma,Mahraganat,shaabi,Q16323732,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://scenenoise.com/Features/meet-pharoah-masked-mystery-rave-bass-producer-rozzma
+MAH-017,Rozzma,Mahraganat,garage,Q211573,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://scenenoise.com/Features/meet-pharoah-masked-mystery-rave-bass-producer-rozzma
+MAH-017,Rozzma,Mahraganat,Electro chaabi,Q25230739,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://pan-african-music.com/en/rozzma-hout/ https://scenenoise.com/Features/meet-pharoah-masked-mystery-rave-bass-producer-rozzma https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-017,Rozzma,Mahraganat,rave bass,,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://scenenoise.com/Features/meet-pharoah-masked-mystery-rave-bass-producer-rozzma
+MAH-002,Abyusif,Mahraganat,Hip hop,Q11401,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Egyptian_hip-hop
+MAH-002,Abyusif,Mahraganat,trap,Q2913982,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Egyptian_hip-hop
+MAH-002,Abyusif,Mahraganat,Egyptian hip hop,Q5348475,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Egyptian_hip-hop
+MAH-006,El Dakhlaweya,Mahraganat,Mahraganat,Q25230739,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://ar.wikipedia.org/wiki/مهرجانات_شعبية_مصرية https://last.fm/music/Various+Artists/100Copies+Mahraganaat+2015 https://www.set79.com/tracklist/soundcloud.com/wah6ah/mahraganat-podcast
+MAH-003,Amr Haha,Mahraganat,Mahraganat,Q25230739,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Wegz https://last.fm/music/Various+Artists/100Copies+Mahraganaat+2015
+MAH-019,Wegz,Mahraganat,Shaabi,Q16323732,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Wegz
+MAH-019,Wegz,Mahraganat,Mahraganat,Q25230739,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Wegz https://www.slate.fr/story/238531/comment-wegz-redefini-musique-egypte-rap-rappeur-ahmed-ali-jeunesse-espoir
+MAH-019,Wegz,Mahraganat,Trap,Q2913982,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Wegz https://www.slate.fr/story/238531/comment-wegz-redefini-musique-egypte-rap-rappeur-ahmed-ali-jeunesse-espoir
+MAH-019,Wegz,Mahraganat,Arabic hip hop,Q624221,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Wegz https://www.slate.fr/story/238531/comment-wegz-redefini-musique-egypte-rap-rappeur-ahmed-ali-jeunesse-espoir
+MAH-019,Wegz,Mahraganat,Egyptian trap,,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Wegz https://www.slate.fr/story/238531/comment-wegz-redefini-musique-egypte-rap-rappeur-ahmed-ali-jeunesse-espoir
+MAH-008,El Sawareekh,Mahraganat,Shaabi,Q16323732,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cairoscene.com/Noise/Mahraganat-Stars-El-Sawareekh-Set-to-Join-Wegz-Tour-in-London
+MAH-008,El Sawareekh,Mahraganat,Mahraganat,Q25230739,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cairoscene.com/Noise/Mahraganat-Stars-El-Sawareekh-Set-to-Join-Wegz-Tour-in-London https://www.musicinafrica.net/node/288623
+MAH-016,Ortega,Mahraganat,Mahraganat,Q25230739,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Mahraganat https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-015,Omar Kamal,Mahraganat,Mahraganat,Q25230739,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://scenenow.com/buzz/mahraganat-singer-omar-kamal-suspended-by-musicians-syndicate
+MAH-011,Hassan Shakosh,Mahraganat,Mahraganat,Q25230739,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://gulfnews.com/world/mena/egypt-cracks-down-on-new-mahraganat-trap-style-music-deeming-it-too-racy-1.1582025651571
+MAH-010,Hamo Bika,Mahraganat,Mahraganat,Q25230739,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.ajnet.me/politics/2018/9/30/انتصار-بطعم-الهزيمة-أغاني-المهرجانات
+MAH-001,3enba,Mahraganat,hip-hop,Q11401,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://scenenoise.com/New-Music/Egypt-s-3enba-Lil-Baba-Collaborate-for-Surprise-Release-Bata
+MAH-001,3enba,Mahraganat,Mahraganat,Q25230739,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Mahraganat https://scenenoise.com/New-Music/Egypt-s-3enba-Lil-Baba-Collaborate-for-Surprise-Release-Bata
+MAH-012,Mohamed Ramadan,Mahraganat,Rap,Q11401,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://thenationalnews.com/arts-culture/music-stage/2023/01/03/why-mohamed-ramadans-music-videos-are-so-successful
+MAH-012,Mohamed Ramadan,Mahraganat,Mahraganat,Q25230739,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Mahraganat
+MAH-012,Mohamed Ramadan,Mahraganat,Khaleeji,Q585588,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://thenationalnews.com/arts-culture/music-stage/2023/01/03/why-mohamed-ramadans-music-videos-are-so-successful
+ASI-028,Talvin Singh,Asian Underground,Indian classical music,Q1323698,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://de.wikipedia.org/wiki/Talvin_Singh https://en.wikipedia.org/wiki/Talvin_Singh https://fr.wikipedia.org/wiki/Talvin_Singh
+ASI-028,Talvin Singh,Asian Underground,Drum and bass,Q188994,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://de.wikipedia.org/wiki/Talvin_Singh https://en.wikipedia.org/wiki/Talvin_Singh https://fr.wikipedia.org/wiki/Talvin_Singh
+ASI-028,Talvin Singh,Asian Underground,Ambient,Q193207,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://de.wikipedia.org/wiki/Talvin_Singh https://en.wikipedia.org/wiki/Talvin_Singh
+ASI-028,Talvin Singh,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html https://de.wikipedia.org/wiki/Talvin_Singh https://en.wikipedia.org/wiki/Talvin_Singh https://fr.wikipedia.org/wiki/Talvin_Singh
+ASI-028,Talvin Singh,Asian Underground,Trip hop,Q205560,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Talvin_Singh
+ASI-026,State of Bengal,Asian Underground,jungle,Q1102161,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://fr.wikipedia.org/wiki/State_of_Bengal
+ASI-026,State of Bengal,Asian Underground,drum and bass,Q188994,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://fr.wikipedia.org/wiki/State_of_Bengal
+ASI-026,State of Bengal,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html https://en.wikipedia.org/wiki/State_of_Bengal https://fr.wikipedia.org/wiki/State_of_Bengal https://ru.wikipedia.org/wiki/State_of_Bengal
+ASI-026,State of Bengal,Asian Underground,Electronic,Q9778,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://ru.wikipedia.org/wiki/State_of_Bengal
+ASI-002,A. R. Rahman,Asian Underground,World music,Q205049,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://fr.wikipedia.org/wiki/Allah_Rakha_Rahman
+ASI-002,A. R. Rahman,Asian Underground,Film score,Q492264,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://fr.wikipedia.org/wiki/Allah_Rakha_Rahman
+ASI-002,A. R. Rahman,Asian Underground,Filmi,Q6942022,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://fr.wikipedia.org/wiki/Allah_Rakha_Rahman
+ASI-002,A. R. Rahman,Asian Underground,Electronic music,Q9778,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://fr.wikipedia.org/wiki/Allah_Rakha_Rahman
+ASI-003,Amar,Asian Underground,UK garage,Q1165777,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Amar_(British_singer)
+ASI-003,Amar,Asian Underground,Asian underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://ar.wikipedia.org/wiki/أمار https://en.wikipedia.org/wiki/Amar_(British_singer)
+ASI-003,Amar,Asian Underground,Electronic,Q9778,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://ar.wikipedia.org/wiki/أمار https://en.wikipedia.org/wiki/Amar_(British_singer)
+ASI-018,Kingsuk Biswas,Asian Underground,drum and bass,Q188994,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Anokha_–_Soundz_of_the_Asian_Underground
+ASI-018,Kingsuk Biswas,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Anokha_–_Soundz_of_the_Asian_Underground
+ASI-018,Kingsuk Biswas,Asian Underground,breakbeat,Q663519,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Anokha_–_Soundz_of_the_Asian_Underground
+ASI-018,Kingsuk Biswas,Asian Underground,electronic,Q9778,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Anokha_–_Soundz_of_the_Asian_Underground
+ASI-021,Nitin Sawhney,Asian Underground,hip-hop,Q11401,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://fr.wikipedia.org/wiki/Nitin_Sawhney
+ASI-021,Nitin Sawhney,Asian Underground,Drum and bass,Q188994,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://fr.wikipedia.org/wiki/Nitin_Sawhney
+ASI-021,Nitin Sawhney,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://fr.wikipedia.org/wiki/Nitin_Sawhney https://popmatters.com/various-swaraj-2496140479.html
+ASI-021,Nitin Sawhney,Asian Underground,Electronica,Q817138,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Nitin_Sawhney https://fr.wikipedia.org/wiki/Nitin_Sawhney https://popmatters.com/various-swaraj-2496140479.html
+ASI-021,Nitin Sawhney,Asian Underground,Jazz,Q8341,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://fr.wikipedia.org/wiki/Nitin_Sawhney
+ASI-021,Nitin Sawhney,Asian Underground,Flamenco,Q9764,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Nitin_Sawhney https://fr.wikipedia.org/wiki/Nitin_Sawhney
+ASI-006,Asian Dub Foundation,Asian Underground,drum and bass,Q188994,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Asian_Dub_Foundation https://fr.wikipedia.org/wiki/Asian_Dub_Foundation https://ru.wikipedia.org/wiki/Asian_Dub_Foundation
+ASI-006,Asian Dub Foundation,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-006,Asian Dub Foundation,Asian Underground,dub,Q212688,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Asian_Dub_Foundation https://es.wikipedia.org/wiki/Asian_Dub_Foundation https://fr.wikipedia.org/wiki/Asian_Dub_Foundation https://ru.wikipedia.org/wiki/Asian_Dub_Foundation
+ASI-006,Asian Dub Foundation,Asian Underground,Ragga jungle,Q2710523,scene,2,qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Asian_Dub_Foundation https://fr.wikipedia.org/wiki/Asian_Dub_Foundation
+ASI-004,Ananda Shankar,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html https://en.wikipedia.org/wiki/State_of_Bengal
+ASI-009,Black Star Liner,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html https://en.wikipedia.org/wiki/Black_Star_Liner
+ASI-009,Black Star Liner,Asian Underground,dub,Q212688,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Black_Star_Liner
+ASI-009,Black Star Liner,Asian Underground,dance music,Q316930,genre,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Black_Star_Liner
+ASI-016,Joi,Asian Underground,techno,Q170611,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Joi_(band)
+ASI-016,Joi,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html https://en.wikipedia.org/wiki/Joi_(band)
+ASI-016,Joi,Asian Underground,Dub,Q212688,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Joi_(band)
+ASI-016,Joi,Asian Underground,dance music,Q316930,genre,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Joi_(band)
+ASI-013,Fun-Da-Mental,Asian Underground,hip-hop,Q11401,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://de.wikipedia.org/wiki/Fun-Da-Mental https://en.wikipedia.org/wiki/Fun-Da-Mental
+ASI-013,Fun-Da-Mental,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html https://popmatters.com/various-swaraj-2496140479.html
+ASI-013,Fun-Da-Mental,Asian Underground,ethno-techno,Q2549052,genre,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Fun-Da-Mental
+ASI-013,Fun-Da-Mental,Asian Underground,World fusion,Q4020968,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://de.wikipedia.org/wiki/Fun-Da-Mental https://en.wikipedia.org/wiki/Fun-Da-Mental
+ASI-013,Fun-Da-Mental,Asian Underground,Qawwali,Q512410,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://de.wikipedia.org/wiki/Fun-Da-Mental https://en.wikipedia.org/wiki/Fun-Da-Mental https://popmatters.com/various-swaraj-2496140479.html
+ASI-013,Fun-Da-Mental,Asian Underground,Electronica,Q817138,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Fun-Da-Mental https://popmatters.com/various-swaraj-2496140479.html
+ASI-030,Uzma,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-029,TJ Rehmi,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html https://popmatters.com/various-swaraj-2496140479.html
+ASI-020,Mo Magic,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-024,Ravi Harris And The Prophets,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-027,Swami,Asian Underground,world music,Q205049,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Swami_(band)
+ASI-027,Swami,Asian Underground,bhangra,Q854844,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Swami_(band)
+ASI-027,Swami,Asian Underground,electronic music,Q9778,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Swami_(band)
+ASI-027,Swami,Asian Underground,British bhangra,,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Swami_(band)
+ASI-023,Panjabi MC,Asian Underground,jungle,Q1102161,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Asian_Underground
+ASI-023,Panjabi MC,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Asian_Underground
+ASI-023,Panjabi MC,Asian Underground,bhangra,Q854844,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Asian_Underground
+ASI-005,Apache Indian,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Asian_Underground
+ASI-015,Jay Sean,Asian Underground,Hip hop,Q11401,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Jay_Sean
+ASI-015,Jay Sean,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Asian_Underground https://en.wikipedia.org/wiki/Jay_Sean
+ASI-015,Jay Sean,Asian Underground,Contemporary R&B,Q850412,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Asian_Underground https://en.wikipedia.org/wiki/Jay_Sean
+ASI-015,Jay Sean,Asian Underground,Bhangra,Q854844,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Asian_Underground https://en.wikipedia.org/wiki/Jay_Sean
+ASI-015,Jay Sean,Asian Underground,Bhangra-R&B fusion,,scene,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Asian_Underground https://en.wikipedia.org/wiki/Jay_Sean
+ASI-019,M.I.A.,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Asian_Underground
+ASI-011,Dum Dum Project,Asian Underground,synth-funk,Q30632022,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://popmatters.com/various-swaraj-2496140479.html
+ASI-011,Dum Dum Project,Asian Underground,Bollywood,,genre,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://popmatters.com/various-swaraj-2496140479.html
+ASI-025,Rishi Rich,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Rishi_Rich https://www.forcedexposure.com/CATALOG/CASTE.037CD.html
+ASI-025,Rishi Rich,Asian Underground,Bhangra,Q854844,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Rishi_Rich
+ASI-025,Rishi Rich,Asian Underground,Asian-R&B fusion,,genre,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Rishi_Rich
+ASI-010,DJ Vix,Asian Underground,UK Asian music,,scene,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://en.wikipedia.org/wiki/UK_Asian_Music_Awards
+ASI-007,Badmarsh,Asian Underground,Hip hop,Q11401,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Badmarsh_&_Shri
+ASI-007,Badmarsh,Asian Underground,Indian classical music,Q1323698,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Badmarsh_&_Shri
+ASI-007,Badmarsh,Asian Underground,drum and bass,Q188994,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Badmarsh_&_Shri https://www.forcedexposure.com/CATALOG/CASTE.037CD.html
+ASI-007,Badmarsh,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://popmatters.com/various-swaraj-2496140479.html
+ASI-007,Badmarsh,Asian Underground,electronic dance music,Q851213,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Badmarsh_&_Shri https://popmatters.com/various-swaraj-2496140479.html
+ASI-017,Juttla,Asian Underground,funk,Q164444,genre,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://popmatters.com/various-swaraj-2496140479.html
+ASI-017,Juttla,Asian Underground,drum and bass,Q188994,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://popmatters.com/various-swaraj-2496140479.html
+ASI-017,Juttla,Asian Underground,house,Q20502,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://popmatters.com/various-swaraj-2496140479.html
+ASI-017,Juttla,Asian Underground,reggae,Q9794,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://popmatters.com/various-swaraj-2496140479.html
+ASI-008,Bandish Projekt,Asian Underground,electronic folk,Q107486984,scene,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Bandish_Projekt
+ASI-008,Bandish Projekt,Asian Underground,Drum and bass,Q188994,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Bandish_Projekt
+ASI-008,Bandish Projekt,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Bandish_Projekt
+ASI-008,Bandish Projekt,Asian Underground,Dubstep,Q20474,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Bandish_Projekt
+ASI-008,Bandish Projekt,Asian Underground,EDM,Q851213,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Bandish_Projekt
+ASI-008,Bandish Projekt,Asian Underground,Indian electronic,,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Bandish_Projekt
+KYI-X01,Alex Schultz,Kyiv underground techno,techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://puretool.bandcamp.com/album/srez
+KYI-X02,Bakunn,Kyiv underground techno,Breakbeat Hardcore,Q1585075,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/shows/cxema/episodes/cxema-4th-november-2024
+KYI-X02,Bakunn,Kyiv underground techno,Techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/shows/cxema/episodes/cxema-4th-november-2024
+KYI-X02,Bakunn,Kyiv underground techno,Electro,Q217597,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/shows/cxema/episodes/cxema-4th-november-2024
+KYI-X02,Bakunn,Kyiv underground techno,Breaks,Q65937774,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/shows/cxema/episodes/cxema-4th-november-2024
+KYI-X03,Danilenko,Kyiv underground techno,techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://puretool.bandcamp.com/album/srez
+KYI-X04,E03,Kyiv underground techno,Experimental,Q1640319,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/mobile/shows/cxema/episodes/cxema-20th-april-2026
+KYI-X04,E03,Kyiv underground techno,Ambient,Q193207,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/mobile/shows/cxema/episodes/cxema-20th-april-2026
+KYI-X04,E03,Kyiv underground techno,Electronica,Q817138,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/mobile/shows/cxema/episodes/cxema-20th-april-2026
+KYI-X06,Gulaev,Kyiv underground techno,techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://puretool.bandcamp.com/album/srez
+KYI-X08,Ostap Oleksyn,Kyiv underground techno,techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://puretool.bandcamp.com/album/srez
+KYI-X09,Pogulyay,Kyiv underground techno,Experimental,Q1640319,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/mobile/shows/cxema/episodes/cxema-5th-october-2026
+KYI-X09,Pogulyay,Kyiv underground techno,Ambient,Q193207,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/mobile/shows/cxema/episodes/cxema-5th-october-2026
+KYI-X09,Pogulyay,Kyiv underground techno,Electronica,Q817138,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.nts.live/mobile/shows/cxema/episodes/cxema-5th-october-2026
+KYI-X12,Vitalii Shevchenko,Kyiv underground techno,techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://puretool.bandcamp.com/album/srez
+KYI-X13,Алексей Быстрый,Kyiv underground techno,techno,Q170611,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://puretool.bandcamp.com/album/srez
+AMA-X02,DJ Stoks,Amapiano,amapiano,Q85741139,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.musicinafrica.net/node/358112
+NEO-X05,Coral Casino,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-X05,Coral Casino,Neoperreo,neo-perreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-X08,El Jordan 23,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-X09,Esa Mi Pau,Neoperreo,Reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-X09,Esa Mi Pau,Neoperreo,Chilango reggaeton,,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-X13,Jossie A,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-X16,Kinder Malo,Neoperreo,trap,Q2913982,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Los_Santos_(banda)
+NEO-X16,Kinder Malo,Neoperreo,Barcelona trap,,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Los_Santos_(banda)
+NEO-X19,Las Sucias,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-X19,Las Sucias,Neoperreo,Industrial,Q487965,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-X19,Las Sucias,Neoperreo,noise,Q726239,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-X19,Las Sucias,Neoperreo,Neo-perreo,Q96395212,scene,2,qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-X19,Las Sucias,Neoperreo,perreo,,genre,2,deepseek/deepseek-v4-pro|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-X21,Maldy,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-X22,NATTI NATASHA,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-X23,Pieri,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-X26,Santa Muerte,Neoperreo,dembow,Q16491869,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-X26,Santa Muerte,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-X26,Santa Muerte,Neoperreo,neo-perreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-X27,Sara Hebe,Neoperreo,Rap,Q11401,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://es.wikipedia.org/wiki/Sasha_Sathya
+NEO-X28,Standly,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-X33,York Delhampa,Neoperreo,reggaeton,Q202930,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-X33,York Delhampa,Neoperreo,Chilango reggaeton,,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-X34,Young Miko,Neoperreo,neoperreo,Q96395212,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+MAH-X04,Benzima,Mahraganat,Mahraganat,Q25230739,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-X09,Hoda Nasser,Mahraganat,Mahraganat,Q25230739,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.set79.com/tracklist/soundcloud.com/wah6ah/mahraganat-podcast
+MAH-X10,Khaled Maykal,Mahraganat,Mahraganat,Q25230739,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-X12,Mafia El Avatar02,Mahraganat,Mahraganat,Q25230739,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.set79.com/tracklist/soundcloud.com/wah6ah/mahraganat-podcast
+MAH-X15,Ngom,Mahraganat,mahraganat,Q25230739,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://dotheastralplane.com/2014/07/18/cairo-liberation-front-mix-for-the-astra
+MAH-X17,Ramy Blazin,Mahraganat,Mahraganat,Q25230739,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-X18,Team Matbaa,Mahraganat,Mahraganat,Q25230739,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://last.fm/music/Various+Artists/100Copies+Mahraganaat+2015
+MAH-X19,The Synaptik,Mahraganat,Trap,Q2913982,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-X20,حسن البرنس,Mahraganat,Mahraganat,Q25230739,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://www.set79.com/tracklist/soundcloud.com/wah6ah/mahraganat-podcast
+ASI-X02,Cornershop,Asian Underground,Alternative rock,Q11366,genre,2,deepseek/deepseek-v4-pro|qwen/qwen4-max,https://en.wikipedia.org/wiki/Cornershop
+ASI-X02,Cornershop,Asian Underground,Indie rock,Q183504,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Cornershop
+ASI-X02,Cornershop,Asian Underground,Britpop,Q189045,genre,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Asian_Underground
+ASI-X02,Cornershop,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Asian_Underground
+ASI-X02,Cornershop,Asian Underground,Noise pop,Q2545135,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://en.wikipedia.org/wiki/Cornershop
+ASI-X03,James Asher,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-X09,Orchestral World Groove,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-X11,ShivaNova,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-X12,Sister India,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-X15,Viragi,Asian Underground,Asian Underground,Q1976128,scene,3,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,https://popmatters.com/various-swaraj-2496140479.html
+ASI-X15,Viragi,Asian Underground,Dance,Q851213,genre,2,qwen/qwen4-max|x-ai/grok-4.7,https://popmatters.com/various-swaraj-2496140479.html

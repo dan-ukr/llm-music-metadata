@@ -1,0 +1,188 @@
+artist_id,case,labelled,n_in_vocab,n_gold,n_gold_relevant,hit1_any,hit5_any,hit10_any,hit1_relevant,hit5_relevant,hit10_relevant
+KYI-002,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-003,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-006,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-008,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-010,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-013,Kyiv techno/rave (Ukrainian artists only),True,0,1,0,False,False,False,False,False,False
+KYI-015,Kyiv techno/rave (Ukrainian artists only),False,1,0,0,False,False,False,False,False,False
+KYI-019,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-024,Kyiv techno/rave (Ukrainian artists only),True,0,3,2,False,False,False,False,False,False
+KYI-001,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-005,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-012,Kyiv techno/rave (Ukrainian artists only),True,0,1,0,False,False,False,False,False,False
+KYI-016,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-017,Kyiv techno/rave (Ukrainian artists only),True,0,5,4,False,False,False,False,False,False
+KYI-021,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-020,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-022,Kyiv techno/rave (Ukrainian artists only),True,1,2,1,True,True,True,False,False,False
+KYI-031,Kyiv techno/rave (Ukrainian artists only),True,0,3,0,False,False,False,False,False,False
+KYI-033,Kyiv techno/rave (Ukrainian artists only),True,0,3,1,False,False,False,False,False,False
+KYI-028,Kyiv techno/rave (Ukrainian artists only),True,1,1,0,True,True,True,False,False,False
+KYI-014,Kyiv techno/rave (Ukrainian artists only),True,0,1,0,False,False,False,False,False,False
+KYI-009,Kyiv techno/rave (Ukrainian artists only),True,1,6,3,True,True,True,False,False,False
+KYI-011,Kyiv techno/rave (Ukrainian artists only),True,0,4,2,False,False,False,False,False,False
+KYI-027,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-034,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-030,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-026,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-025,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-018,Kyiv techno/rave (Ukrainian artists only),True,0,5,3,False,False,False,False,False,False
+KYI-007,Kyiv techno/rave (Ukrainian artists only),True,0,2,0,False,False,False,False,False,False
+KYI-032,Kyiv techno/rave (Ukrainian artists only),True,0,4,2,False,False,False,False,False,False
+KYI-023,Kyiv techno/rave (Ukrainian artists only),True,0,4,3,False,False,False,False,False,False
+KYI-004,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+KYI-029,Kyiv techno/rave (Ukrainian artists only),False,0,0,0,False,False,False,False,False,False
+AMA-015,Amapiano (control),True,4,5,3,True,True,True,False,False,False
+AMA-024,Amapiano (control),True,0,3,2,False,False,False,False,False,False
+AMA-013,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-030,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-049,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-054,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-037,Amapiano (control),True,0,2,1,False,False,False,False,False,False
+AMA-052,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-020,Amapiano (control),True,0,2,1,False,False,False,False,False,False
+AMA-006,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-019,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-067,Amapiano (control),True,0,2,1,False,False,False,False,False,False
+AMA-008,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-033,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-016,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-018,Amapiano (control),True,1,3,3,False,False,False,False,False,False
+AMA-065,Amapiano (control),True,0,2,2,False,False,False,False,False,False
+AMA-064,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-031,Amapiano (control),True,0,2,1,False,False,False,False,False,False
+AMA-063,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-040,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-045,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-003,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-001,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-002,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-005,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-012,Amapiano (control),True,0,2,1,False,False,False,False,False,False
+AMA-056,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-041,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-057,Amapiano (control),True,0,4,2,False,False,False,False,False,False
+AMA-011,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-046,Amapiano (control),True,0,3,1,False,False,False,False,False,False
+AMA-053,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-036,Amapiano (control),True,0,3,3,False,False,False,False,False,False
+AMA-035,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-061,Amapiano (control),True,1,1,1,False,False,False,False,False,False
+AMA-017,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-007,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-022,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-055,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-025,Amapiano (control),True,0,4,3,False,False,False,False,False,False
+AMA-048,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-026,Amapiano (control),True,0,2,2,False,False,False,False,False,False
+AMA-034,Amapiano (control),True,0,2,2,False,False,False,False,False,False
+AMA-032,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-023,Amapiano (control),True,0,2,1,False,False,False,False,False,False
+AMA-038,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-044,Amapiano (control),True,0,4,1,False,False,False,False,False,False
+AMA-050,Amapiano (control),True,0,2,1,False,False,False,False,False,False
+AMA-028,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-058,Amapiano (control),True,0,2,2,False,False,False,False,False,False
+AMA-021,Amapiano (control),True,0,4,2,False,False,False,False,False,False
+AMA-014,Amapiano (control),True,0,2,2,False,False,False,False,False,False
+AMA-029,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-068,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-004,Amapiano (control),True,0,3,3,False,False,False,False,False,False
+AMA-059,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-043,Amapiano (control),True,0,6,4,False,False,False,False,False,False
+AMA-062,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-047,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-051,Amapiano (control),True,0,2,1,False,False,False,False,False,False
+AMA-066,Amapiano (control),True,0,3,1,False,False,False,False,False,False
+AMA-027,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-039,Amapiano (control),True,0,2,1,False,False,False,False,False,False
+AMA-010,Amapiano (control),True,0,2,2,False,False,False,False,False,False
+AMA-009,Amapiano (control),True,0,2,1,False,False,False,False,False,False
+AMA-042,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+AMA-060,Amapiano (control),True,0,1,1,False,False,False,False,False,False
+NEO-003,Neoperreo,True,3,2,1,True,True,True,False,False,False
+NEO-023,Neoperreo,True,1,5,3,True,True,True,False,False,False
+NEO-011,Neoperreo,True,16,4,2,True,True,True,False,False,False
+NEO-034,Neoperreo,True,4,2,1,True,True,True,False,False,False
+NEO-005,Neoperreo,True,0,2,1,False,False,False,False,False,False
+NEO-026,Neoperreo,True,3,1,1,False,False,False,False,False,False
+NEO-004,Neoperreo,True,0,4,3,False,False,False,False,False,False
+NEO-020,Neoperreo,True,0,1,1,False,False,False,False,False,False
+NEO-006,Neoperreo,True,0,1,1,False,False,False,False,False,False
+NEO-029,Neoperreo,True,2,5,3,False,False,True,False,False,False
+NEO-021,Neoperreo,True,0,1,1,False,False,False,False,False,False
+NEO-031,Neoperreo,True,9,2,1,True,True,True,False,False,False
+NEO-017,Neoperreo,True,9,5,3,True,True,True,False,False,False
+NEO-024,Neoperreo,True,0,3,1,False,False,False,False,False,False
+NEO-032,Neoperreo,True,0,3,2,False,False,False,False,False,False
+NEO-027,Neoperreo,True,0,5,3,False,False,False,False,False,False
+NEO-016,Neoperreo,True,0,6,5,False,False,False,False,False,False
+NEO-010,Neoperreo,True,0,5,3,False,False,False,False,False,False
+NEO-012,Neoperreo,True,0,2,1,False,False,False,False,False,False
+NEO-018,Neoperreo,True,8,4,1,True,True,True,False,False,False
+NEO-002,Neoperreo,True,4,1,1,False,False,False,False,False,False
+NEO-001,Neoperreo,True,16,6,4,True,True,True,False,False,False
+NEO-028,Neoperreo,True,0,2,1,False,False,False,False,False,False
+NEO-014,Neoperreo,True,0,2,2,False,False,False,False,False,False
+NEO-033,Neoperreo,True,0,1,1,False,False,False,False,False,False
+NEO-035,Neoperreo,True,0,6,3,False,False,False,False,False,False
+NEO-009,Neoperreo,True,0,1,1,False,False,False,False,False,False
+NEO-013,Neoperreo,True,0,1,1,False,False,False,False,False,False
+NEO-008,Neoperreo,True,0,1,1,False,False,False,False,False,False
+NEO-019,Neoperreo,True,0,4,2,False,False,False,False,False,False
+NEO-036,Neoperreo,True,0,4,1,False,False,False,False,False,False
+NEO-015,Neoperreo,True,0,3,0,False,False,False,False,False,False
+NEO-030,Neoperreo,True,0,2,1,False,False,False,False,False,False
+NEO-022,Neoperreo,True,0,3,1,False,False,False,False,False,False
+NEO-007,Neoperreo,True,0,4,3,False,False,False,False,False,False
+NEO-025,Neoperreo,True,0,6,2,False,False,False,False,False,False
+MAH-014,Mahraganat,True,0,1,1,False,False,False,False,False,False
+MAH-007,Mahraganat,True,0,1,1,False,False,False,False,False,False
+MAH-013,Mahraganat,True,0,1,1,False,False,False,False,False,False
+MAH-009,Mahraganat,True,0,1,1,False,False,False,False,False,False
+MAH-004,Mahraganat,True,0,2,1,False,False,False,False,False,False
+MAH-018,Mahraganat,True,0,2,1,False,False,False,False,False,False
+MAH-017,Mahraganat,True,0,4,3,False,False,False,False,False,False
+MAH-002,Mahraganat,True,0,3,1,False,False,False,False,False,False
+MAH-006,Mahraganat,True,0,1,1,False,False,False,False,False,False
+MAH-003,Mahraganat,True,0,1,1,False,False,False,False,False,False
+MAH-019,Mahraganat,True,0,5,3,False,False,False,False,False,False
+MAH-008,Mahraganat,True,0,2,1,False,False,False,False,False,False
+MAH-016,Mahraganat,True,0,1,1,False,False,False,False,False,False
+MAH-015,Mahraganat,True,0,1,1,False,False,False,False,False,False
+MAH-011,Mahraganat,True,0,1,1,False,False,False,False,False,False
+MAH-010,Mahraganat,True,0,1,1,False,False,False,False,False,False
+MAH-001,Mahraganat,True,0,2,1,False,False,False,False,False,False
+MAH-012,Mahraganat,True,0,3,2,False,False,False,False,False,False
+MAH-005,Mahraganat,False,0,0,0,False,False,False,False,False,False
+ASI-028,Asian Underground,True,0,5,2,False,False,False,False,False,False
+ASI-026,Asian Underground,True,2,4,2,False,False,False,False,False,False
+ASI-014,Asian Underground,False,0,0,0,False,False,False,False,False,False
+ASI-002,Asian Underground,True,43,4,2,True,True,True,False,True,True
+ASI-003,Asian Underground,True,2,3,2,False,False,False,False,False,False
+ASI-012,Asian Underground,False,0,0,0,False,False,False,False,False,False
+ASI-022,Asian Underground,False,0,0,0,False,False,False,False,False,False
+ASI-018,Asian Underground,True,0,4,1,False,False,False,False,False,False
+ASI-021,Asian Underground,True,13,6,2,True,True,True,False,False,False
+ASI-006,Asian Underground,True,7,4,2,False,False,False,False,False,False
+ASI-004,Asian Underground,True,6,1,1,False,False,False,False,False,False
+ASI-009,Asian Underground,True,12,3,1,False,False,True,False,False,False
+ASI-016,Asian Underground,True,1,4,1,False,False,True,False,False,False
+ASI-013,Asian Underground,True,6,6,4,True,True,True,False,False,False
+ASI-030,Asian Underground,True,0,1,1,False,False,False,False,False,False
+ASI-029,Asian Underground,True,1,1,1,False,False,False,False,False,False
+ASI-020,Asian Underground,True,0,1,1,False,False,False,False,False,False
+ASI-024,Asian Underground,True,0,1,1,False,False,False,False,False,False
+ASI-027,Asian Underground,True,6,4,1,False,False,False,False,False,False
+ASI-023,Asian Underground,True,7,3,2,False,False,False,False,False,False
+ASI-005,Asian Underground,True,2,1,1,False,False,False,False,False,False
+ASI-015,Asian Underground,True,17,5,2,True,True,True,False,False,False
+ASI-019,Asian Underground,True,43,1,1,False,False,False,False,False,False
+ASI-011,Asian Underground,True,0,2,1,False,False,False,False,False,False
+ASI-025,Asian Underground,True,0,3,2,False,False,False,False,False,False
+ASI-010,Asian Underground,True,0,1,1,False,False,False,False,False,False
+ASI-007,Asian Underground,True,5,5,2,False,True,True,False,False,False
+ASI-001,Asian Underground,False,7,0,0,False,False,False,False,False,False
+ASI-017,Asian Underground,True,0,4,1,False,False,False,False,False,False
+ASI-008,Asian Underground,True,0,6,4,False,False,False,False,False,False

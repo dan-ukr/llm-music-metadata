@@ -1,0 +1,6 @@
+measure,raters,items,value,run_date
+fleiss_kappa,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,768,0.5270570993707429,2026-12-17
+cohen_kappa,deepseek/deepseek-v4-pro|qwen/qwen4-max,768,0.5351514938241193,2026-12-17
+cohen_kappa,deepseek/deepseek-v4-pro|x-ai/grok-4.7,768,0.5722729266306049,2026-12-17
+cohen_kappa,qwen/qwen4-max|x-ai/grok-4.7,768,0.4776784724224345,2026-12-17
+fleiss_kappa_has_scene_label,deepseek/deepseek-v4-pro|qwen/qwen4-max|x-ai/grok-4.7,278,0.6230901600876051,2026-12-17

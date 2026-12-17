@@ -1,0 +1,769 @@
+artist_id,unit,label,type,qid,models_any,models_majority,accepted,case,gold_a,rejection_kind
+AMA-001,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-002,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-002,Q9778,Electronic,collective/label/org,Q9778,1,0,False,Amapiano (control),True,wording variant of another rejected label (no consensus on wording)
+AMA-002,str:south african electronic,South African electronic music,genre (unmapped),,2,0,False,Amapiano (control),True,wording variant of another rejected label (no consensus on wording)
+AMA-003,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-004,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-004,Q972634,African pop,genre,Q972634,1,0,False,Amapiano (control),True,distinct concept
+AMA-004,str:popiano,popiano,genre (unmapped),,3,3,True,Amapiano (control),True,nan
+AMA-004,str:private school piano,private school piano,genre (unmapped),,3,3,True,Amapiano (control),True,nan
+AMA-005,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-006,Q20502,house,genre (unmapped),Q20502,1,0,False,Amapiano (control),True,distinct concept
+AMA-006,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-007,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-008,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-009,Q11401,Hip hop,genre,Q11401,2,2,True,Amapiano (control),True,nan
+AMA-009,Q130247893,South African hip hop,genre,Q130247893,1,0,False,Amapiano (control),True,wording variant of an accepted label
+AMA-009,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-009,str:trapiano,Trapiano,genre (unmapped),,2,0,False,Amapiano (control),True,distinct concept
+AMA-010,Q135369460,Bacardi,genre (unmapped),Q135369460,3,3,True,Amapiano (control),True,nan
+AMA-010,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-011,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-012,Q20502,House,genre (unmapped),Q20502,1,1,False,Amapiano (control),True,distinct concept
+AMA-012,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-012,Q956717,Kwaito,genre,Q956717,2,2,True,Amapiano (control),True,nan
+AMA-013,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-014,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-014,str:private school piano,Private school piano,genre (unmapped),,2,2,True,Amapiano (control),True,nan
+AMA-015,Q20502,house,genre (unmapped),Q20502,3,3,True,Amapiano (control),True,nan
+AMA-015,Q29973057,gqom,genre,Q29973057,3,3,True,Amapiano (control),True,nan
+AMA-015,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-015,Q956717,kwaito,genre,Q956717,2,2,True,Amapiano (control),True,nan
+AMA-015,Q972634,afropop,genre,Q972634,3,3,True,Amapiano (control),True,nan
+AMA-016,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-017,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-018,Q123413364,afro tech,genre,Q123413364,3,3,True,Amapiano (control),True,nan
+AMA-018,Q29973057,gqom,genre,Q29973057,3,3,True,Amapiano (control),True,nan
+AMA-018,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-019,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-019,Q956717,Kwaito,genre,Q956717,1,1,False,Amapiano (control),True,distinct concept
+AMA-020,Q11401,hip hop,genre,Q11401,3,3,True,Amapiano (control),True,nan
+AMA-020,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-021,Q11401,Hip hop,genre,Q11401,2,2,True,Amapiano (control),True,nan
+AMA-021,Q20502,House,genre (unmapped),Q20502,3,3,True,Amapiano (control),True,nan
+AMA-021,Q60729751,Soulful house,genre,Q60729751,3,3,True,Amapiano (control),True,nan
+AMA-021,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-022,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-023,Q20502,House,genre (unmapped),Q20502,2,1,False,Amapiano (control),True,distinct concept
+AMA-023,Q25099840,Afrobeats,genre,Q25099840,3,3,True,Amapiano (control),True,nan
+AMA-023,Q29973057,Gqom,genre,Q29973057,1,0,False,Amapiano (control),True,distinct concept
+AMA-023,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-024,Q20502,House,genre (unmapped),Q20502,3,3,True,Amapiano (control),True,nan
+AMA-024,Q388100,Afro house,genre,Q388100,1,1,False,Amapiano (control),True,wording variant of an accepted label
+AMA-024,Q851213,EDM,genre,Q851213,3,2,True,Amapiano (control),True,nan
+AMA-024,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-024,Q956717,Kwaito,genre,Q956717,1,1,False,Amapiano (control),True,distinct concept
+AMA-024,str:afro fused house,Afro-fused house,genre (unmapped),,2,1,False,Amapiano (control),True,wording variant of an accepted label
+AMA-025,Q29973057,gqom,genre,Q29973057,3,2,True,Amapiano (control),True,nan
+AMA-025,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-025,Q956717,kwaito,genre,Q956717,3,2,True,Amapiano (control),True,nan
+AMA-025,str:pantsula,pantsula,genre (unmapped),,3,2,True,Amapiano (control),True,nan
+AMA-026,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-026,str:private school piano,private school piano,genre (unmapped),,3,3,True,Amapiano (control),True,nan
+AMA-027,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-028,Q131272,soul,genre,Q131272,1,0,False,Amapiano (control),True,wording variant of another rejected label (no consensus on wording)
+AMA-028,Q45981,R&B,genre,Q45981,2,1,False,Amapiano (control),True,wording variant of another rejected label (no consensus on wording)
+AMA-028,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-028,str:r&b soul,R&B/Soul,genre (unmapped),,2,0,False,Amapiano (control),True,wording variant of another rejected label (no consensus on wording)
+AMA-029,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-030,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-031,Q20502,House,genre (unmapped),Q20502,3,3,True,Amapiano (control),True,nan
+AMA-031,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-031,str:commercial house,Commercial House,genre (unmapped),,1,1,False,Amapiano (control),True,wording variant of an accepted label
+AMA-032,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-033,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-034,Q6783396,Maskandi,genre,Q6783396,3,3,True,Amapiano (control),True,nan
+AMA-034,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-035,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-036,Q135369460,Bacardi house,genre,Q135369460,3,2,True,Amapiano (control),True,nan
+AMA-036,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-036,str:new age bacardi,New Age Bacardi,genre (unmapped),,3,3,True,Amapiano (control),True,nan
+AMA-037,Q20502,House,genre (unmapped),Q20502,3,2,True,Amapiano (control),True,nan
+AMA-037,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-038,Q20502,House,genre (unmapped),Q20502,1,1,False,Amapiano (control),True,distinct concept
+AMA-038,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-039,Q11401,Hip hop,genre,Q11401,3,3,True,Amapiano (control),True,nan
+AMA-039,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-040,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-041,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-042,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-043,Q112829330,deep tech,genre (unmapped),Q112829330,3,3,True,Amapiano (control),True,nan
+AMA-043,Q1136331,nu jazz,genre,Q1136331,3,3,True,Amapiano (control),True,nan
+AMA-043,Q1141081,lounge music,genre,Q1141081,3,3,True,Amapiano (control),True,nan
+AMA-043,Q20502,house,genre (unmapped),Q20502,3,3,True,Amapiano (control),True,nan
+AMA-043,Q2406633,broken beat,genre,Q2406633,3,3,True,Amapiano (control),True,nan
+AMA-043,Q874038,deep house,genre,Q874038,3,3,True,Amapiano (control),True,nan
+AMA-044,Q20502,House,genre (unmapped),Q20502,3,2,True,Amapiano (control),True,nan
+AMA-044,Q388100,Afro-house,genre,Q388100,3,3,True,Amapiano (control),True,nan
+AMA-044,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-044,Q956717,Kwaito,genre,Q956717,3,3,True,Amapiano (control),True,nan
+AMA-045,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-046,Q11401,Hip hop,genre,Q11401,3,3,True,Amapiano (control),True,nan
+AMA-046,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-046,Q956717,Kwaito,genre,Q956717,3,3,True,Amapiano (control),True,nan
+AMA-047,Q29973057,Gqom,genre,Q29973057,2,1,False,Amapiano (control),True,distinct concept
+AMA-047,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-048,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-049,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-050,Q20502,house,genre (unmapped),Q20502,3,2,True,Amapiano (control),True,nan
+AMA-050,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-050,Q956717,kwaito,genre,Q956717,2,0,False,Amapiano (control),True,distinct concept
+AMA-051,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-051,Q956717,Kwaito,genre,Q956717,3,3,True,Amapiano (control),True,nan
+AMA-052,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-053,Q20502,House,genre (unmapped),Q20502,1,1,False,Amapiano (control),True,distinct concept
+AMA-053,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-053,str:pretoria amapiano,Pretoria amapiano,genre (unmapped),,1,0,False,Amapiano (control),True,wording variant of an accepted label
+AMA-054,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-055,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-056,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-057,Q11401,Hip hop,genre,Q11401,3,3,True,Amapiano (control),True,nan
+AMA-057,Q29973057,Gqom,genre,Q29973057,3,3,True,Amapiano (control),True,nan
+AMA-057,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-057,Q956717,Kwaito,genre,Q956717,3,2,True,Amapiano (control),True,nan
+AMA-058,Q85741139,Amapiano,genre,Q85741139,2,2,True,Amapiano (control),True,nan
+AMA-058,str:isbhujwa,Isbhujwa,genre (unmapped),,2,2,True,Amapiano (control),True,nan
+AMA-059,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-060,Q8341,Jazz,genre,Q8341,1,1,False,Amapiano (control),True,distinct concept
+AMA-060,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-061,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-061,Q956717,kwaito,genre,Q956717,1,0,False,Amapiano (control),True,distinct concept
+AMA-062,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-063,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-064,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-065,Q268253,neo-soul,genre,Q268253,2,1,False,Amapiano (control),True,distinct concept
+AMA-065,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-065,Q972634,afropop,genre,Q972634,3,2,True,Amapiano (control),True,nan
+AMA-066,Q123413364,Afrotech,genre,Q123413364,1,0,False,Amapiano (control),True,distinct concept
+AMA-066,Q170611,Techno,genre,Q170611,3,3,True,Amapiano (control),True,nan
+AMA-066,Q20502,House,genre (unmapped),Q20502,3,2,True,Amapiano (control),True,nan
+AMA-066,Q217597,Electro,genre,Q217597,2,1,False,Amapiano (control),True,wording variant of another rejected label (no consensus on wording)
+AMA-066,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-066,Q874038,Deep House,genre,Q874038,1,0,False,Amapiano (control),True,wording variant of an accepted label
+AMA-066,str:electro,electro,genre (unmapped),,1,1,False,Amapiano (control),True,wording variant of another rejected label (no consensus on wording)
+AMA-066,str:experimental amapiano,Experimental amapiano,genre (unmapped),,1,0,False,Amapiano (control),True,wording variant of an accepted label
+AMA-066,str:rave,rave,genre (unmapped),,2,1,False,Amapiano (control),True,distinct concept
+AMA-067,Q11401,hip-hop,genre,Q11401,3,3,True,Amapiano (control),True,nan
+AMA-067,Q85741139,Amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-068,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),True,nan
+AMA-X02,Q85741139,amapiano,genre,Q85741139,3,3,True,Amapiano (control),False,nan
+AMA-X06,Q9794,reggae,genre,Q9794,1,1,False,Amapiano (control),False,distinct concept
+ASI-002,Q1323698,Indian classical music,genre,Q1323698,3,1,False,Asian Underground,True,distinct concept
+ASI-002,Q205049,World music,genre,Q205049,3,3,True,Asian Underground,True,nan
+ASI-002,Q492264,Film score,genre,Q492264,2,2,True,Asian Underground,True,nan
+ASI-002,Q544440,Indian film music,genre,Q544440,1,0,False,Asian Underground,True,distinct concept
+ASI-002,Q6942022,Filmi,genre (unmapped),Q6942022,3,3,True,Asian Underground,True,nan
+ASI-002,Q9778,Electronic music,genre,Q9778,3,3,True,Asian Underground,True,nan
+ASI-002,str:bollywood,Bollywood,genre (unmapped),,2,1,False,Asian Underground,True,distinct concept
+ASI-002,str:eastern classical,Eastern classical music,genre (unmapped),,1,0,False,Asian Underground,True,distinct concept
+ASI-002,str:oriental classical,Oriental classical music,genre (unmapped),,1,0,False,Asian Underground,True,distinct concept
+ASI-003,Q1165777,UK garage,genre,Q1165777,3,3,True,Asian Underground,True,nan
+ASI-003,Q1976128,Asian underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-003,Q9778,Electronic,collective/label/org,Q9778,3,3,True,Asian Underground,True,nan
+ASI-004,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-005,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-006,Q1102161,jungle,genre (unmapped),Q1102161,1,0,False,Asian Underground,True,wording variant of an accepted label
+ASI-006,Q1702909,raga rock,genre,Q1702909,1,1,False,Asian Underground,True,distinct concept
+ASI-006,Q188994,drum and bass,genre,Q188994,3,3,True,Asian Underground,True,nan
+ASI-006,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-006,Q212688,dub,genre (unmapped),Q212688,3,3,True,Asian Underground,True,nan
+ASI-006,Q2710523,Ragga jungle,genre,Q2710523,3,2,True,Asian Underground,True,nan
+ASI-006,Q3071,punk rock,genre,Q3071,1,0,False,Asian Underground,True,distinct concept
+ASI-006,Q474027,Dancehall,genre,Q474027,2,1,False,Asian Underground,True,distinct concept
+ASI-006,Q740911,ragga,genre,Q740911,3,1,False,Asian Underground,True,wording variant of an accepted label
+ASI-006,Q817138,electronica,genre,Q817138,1,0,False,Asian Underground,True,distinct concept
+ASI-006,Q854844,bhangra,genre,Q854844,2,1,False,Asian Underground,True,distinct concept
+ASI-006,Q877693,Rap rock,genre,Q877693,2,1,False,Asian Underground,True,distinct concept
+ASI-007,Q11401,hip hop,genre,Q11401,3,2,True,Asian Underground,True,nan
+ASI-007,Q1323698,Indian classical music,genre,Q1323698,3,2,True,Asian Underground,True,nan
+ASI-007,Q188994,drum and bass,genre,Q188994,3,3,True,Asian Underground,True,nan
+ASI-007,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-007,Q316930,dance music,genre,Q316930,1,0,False,Asian Underground,True,wording variant of an accepted label
+ASI-007,Q474027,Dancehall,genre,Q474027,1,0,False,Asian Underground,True,wording variant of another rejected label (no consensus on wording)
+ASI-007,Q663519,breakbeat,genre,Q663519,2,0,False,Asian Underground,True,distinct concept
+ASI-007,Q817138,electronica,genre,Q817138,1,0,False,Asian Underground,True,wording variant of another rejected label (no consensus on wording)
+ASI-007,Q8341,jazz,genre,Q8341,3,1,False,Asian Underground,True,distinct concept
+ASI-007,Q851213,electronic dance music,genre,Q851213,3,3,True,Asian Underground,True,nan
+ASI-007,Q9778,electronic,collective/label/org,Q9778,1,0,False,Asian Underground,True,wording variant of an accepted label
+ASI-008,Q107486984,electronic folk,genre,Q107486984,2,2,True,Asian Underground,True,nan
+ASI-008,Q1435509,Folktronica,genre,Q1435509,1,1,False,Asian Underground,True,distinct concept
+ASI-008,Q188994,Drum and bass,genre,Q188994,3,3,True,Asian Underground,True,nan
+ASI-008,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-008,Q20474,Dubstep,genre,Q20474,3,3,True,Asian Underground,True,nan
+ASI-008,Q851213,EDM,genre,Q851213,3,2,True,Asian Underground,True,nan
+ASI-008,Q9778,Electronic,collective/label/org,Q9778,1,0,False,Asian Underground,True,wording variant of an accepted label
+ASI-008,str:indian electronic,Indian electronic,collective/label/org,,3,3,True,Asian Underground,True,nan
+ASI-009,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-009,Q212688,dub,genre (unmapped),Q212688,3,3,True,Asian Underground,True,nan
+ASI-009,Q316930,dance music,genre,Q316930,2,2,True,Asian Underground,True,nan
+ASI-009,Q525073,Asian music,genre,Q525073,2,1,False,Asian Underground,True,wording variant of an accepted label
+ASI-009,Q851213,Dance,genre (unmapped),Q851213,1,1,False,Asian Underground,True,wording variant of an accepted label
+ASI-010,str:uk asian,UK Asian music,genre (unmapped),,3,2,True,Asian Underground,True,nan
+ASI-011,Q1976128,Asian Underground,scene/movement,Q1976128,1,1,False,Asian Underground,True,distinct concept
+ASI-011,Q30632022,synth-funk,genre,Q30632022,3,3,True,Asian Underground,True,nan
+ASI-011,str:bollywood,Bollywood,genre (unmapped),,3,2,True,Asian Underground,True,nan
+ASI-013,Q11401,hip-hop,genre,Q11401,3,3,True,Asian Underground,True,nan
+ASI-013,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-013,Q217597,Electro,genre,Q217597,1,0,False,Asian Underground,True,wording variant of an accepted label
+ASI-013,Q2549052,ethno-techno,genre,Q2549052,2,2,True,Asian Underground,True,nan
+ASI-013,Q4020968,World fusion,genre,Q4020968,3,3,True,Asian Underground,True,nan
+ASI-013,Q512410,Qawwali,genre,Q512410,3,3,True,Asian Underground,True,nan
+ASI-013,Q817138,electronica,genre,Q817138,3,2,True,Asian Underground,True,nan
+ASI-013,Q969663,Political hip hop,genre,Q969663,1,0,False,Asian Underground,True,wording variant of an accepted label
+ASI-013,str:electro,electro,genre (unmapped),,1,1,False,Asian Underground,True,wording variant of an accepted label
+ASI-015,Q11401,Hip hop,genre,Q11401,3,2,True,Asian Underground,True,nan
+ASI-015,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-015,Q45981,R&B,genre,Q45981,1,1,False,Asian Underground,True,wording variant of an accepted label
+ASI-015,Q850412,Contemporary R&B,genre,Q850412,3,2,True,Asian Underground,True,nan
+ASI-015,Q854844,Bhangra,genre,Q854844,3,2,True,Asian Underground,True,nan
+ASI-015,str:bhangra r&b,Bhangra-R&B,genre (unmapped),,1,1,False,Asian Underground,True,wording variant of an accepted label
+ASI-015,str:bhangra r&b fusion,Bhangra-R&B fusion,genre (unmapped),,3,2,True,Asian Underground,True,nan
+ASI-016,Q11401,hip hop,genre,Q11401,2,1,False,Asian Underground,True,distinct concept
+ASI-016,Q170611,Techno,genre,Q170611,3,2,True,Asian Underground,True,nan
+ASI-016,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-016,Q212688,dub,genre (unmapped),Q212688,3,2,True,Asian Underground,True,nan
+ASI-016,Q316930,dance music,genre,Q316930,2,2,True,Asian Underground,True,nan
+ASI-016,Q851213,Dance,genre (unmapped),Q851213,2,1,False,Asian Underground,True,wording variant of an accepted label
+ASI-016,str:alternative dub,Alternative Dub,genre (unmapped),,1,1,False,Asian Underground,True,wording variant of an accepted label
+ASI-016,str:asian dance,Asian dance,genre (unmapped),,1,1,False,Asian Underground,True,wording variant of an accepted label
+ASI-017,Q164444,funk,genre (unmapped),Q164444,3,2,True,Asian Underground,True,nan
+ASI-017,Q188994,drum and bass,genre,Q188994,3,3,True,Asian Underground,True,nan
+ASI-017,Q20502,house,genre (unmapped),Q20502,3,3,True,Asian Underground,True,nan
+ASI-017,Q9794,reggae,genre,Q9794,3,3,True,Asian Underground,True,nan
+ASI-018,Q188994,drum and bass,genre,Q188994,3,3,True,Asian Underground,True,nan
+ASI-018,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-018,Q2064394,worldbeat,genre (unmapped),Q2064394,1,0,False,Asian Underground,True,distinct concept
+ASI-018,Q531426,Indian music,genre,Q531426,1,1,False,Asian Underground,True,distinct concept
+ASI-018,Q663519,breakbeat,genre,Q663519,3,3,True,Asian Underground,True,nan
+ASI-018,Q9778,electronic,collective/label/org,Q9778,3,2,True,Asian Underground,True,nan
+ASI-019,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-020,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-021,Q11401,hip-hop,genre,Q11401,3,3,True,Asian Underground,True,nan
+ASI-021,Q188994,Drum and bass,genre,Q188994,3,3,True,Asian Underground,True,nan
+ASI-021,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-021,Q663519,breakbeat,genre,Q663519,2,1,False,Asian Underground,True,distinct concept
+ASI-021,Q817138,Electronica,genre,Q817138,3,3,True,Asian Underground,True,nan
+ASI-021,Q8341,Jazz,genre,Q8341,3,3,True,Asian Underground,True,nan
+ASI-021,Q9764,Flamenco,genre,Q9764,3,3,True,Asian Underground,True,nan
+ASI-023,Q1102161,jungle,genre (unmapped),Q1102161,3,3,True,Asian Underground,True,nan
+ASI-023,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-023,Q854844,bhangra,genre,Q854844,3,3,True,Asian Underground,True,nan
+ASI-024,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-025,Q1165777,UK garage,genre,Q1165777,1,0,False,Asian Underground,True,distinct concept
+ASI-025,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-025,Q2529400,Urban music,genre,Q2529400,1,0,False,Asian Underground,True,wording variant of another rejected label (no consensus on wording)
+ASI-025,Q3535998,Indian pop,genre,Q3535998,2,1,False,Asian Underground,True,distinct concept
+ASI-025,Q45981,R&B,genre,Q45981,2,1,False,Asian Underground,True,wording variant of an accepted label
+ASI-025,Q6942022,Bollywood music,genre,Q6942022,2,0,False,Asian Underground,True,wording variant of another rejected label (no consensus on wording)
+ASI-025,Q850412,Contemporary R&B,genre,Q850412,2,1,False,Asian Underground,True,wording variant of another rejected label (no consensus on wording)
+ASI-025,Q854844,Bhangra,genre,Q854844,3,3,True,Asian Underground,True,nan
+ASI-025,Q9778,Electronic,collective/label/org,Q9778,1,0,False,Asian Underground,True,distinct concept
+ASI-025,str:asian r&b fusion,Asian-R&B fusion,genre (unmapped),,3,2,True,Asian Underground,True,nan
+ASI-025,str:bhangra r&b fusion,Bhangra-R&B fusion,genre (unmapped),,1,0,False,Asian Underground,True,wording variant of an accepted label
+ASI-025,str:bollywood,Bollywood,genre (unmapped),,1,0,False,Asian Underground,True,wording variant of another rejected label (no consensus on wording)
+ASI-025,str:british asian,British Asian music,genre (unmapped),,1,0,False,Asian Underground,True,distinct concept
+ASI-025,str:r&b bhangra fusion,R&B-bhangra fusion,genre (unmapped),,1,1,False,Asian Underground,True,wording variant of an accepted label
+ASI-025,str:uk club scene,UK club scene,collective/label/org,,1,0,False,Asian Underground,True,distinct concept
+ASI-025,str:urban,urban,genre (unmapped),,1,1,False,Asian Underground,True,wording variant of another rejected label (no consensus on wording)
+ASI-026,Q1102161,jungle,genre (unmapped),Q1102161,3,3,True,Asian Underground,True,nan
+ASI-026,Q188994,drum and bass,genre,Q188994,3,3,True,Asian Underground,True,nan
+ASI-026,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-026,Q316930,dance music,genre,Q316930,1,0,False,Asian Underground,True,wording variant of another rejected label (no consensus on wording)
+ASI-026,Q851213,dance,genre (unmapped),Q851213,1,1,False,Asian Underground,True,wording variant of another rejected label (no consensus on wording)
+ASI-026,Q9778,Electronic,collective/label/org,Q9778,2,2,True,Asian Underground,True,nan
+ASI-026,str:bengali ethnic,Bengali ethnic music,genre (unmapped),,1,1,False,Asian Underground,True,distinct concept
+ASI-027,Q11399,rock,genre,Q11399,2,0,False,Asian Underground,True,distinct concept
+ASI-027,Q116985035,Electronic pop,genre,Q116985035,2,0,False,Asian Underground,True,wording variant of an accepted label
+ASI-027,Q205049,world music,genre,Q205049,3,3,True,Asian Underground,True,nan
+ASI-027,Q316930,dance music,genre,Q316930,2,0,False,Asian Underground,True,distinct concept
+ASI-027,Q598593,Tech house,genre,Q598593,2,1,False,Asian Underground,True,distinct concept
+ASI-027,Q854844,bhangra,genre,Q854844,3,3,True,Asian Underground,True,nan
+ASI-027,Q874038,Deep house,genre,Q874038,2,1,False,Asian Underground,True,distinct concept
+ASI-027,Q9778,electronic music,genre,Q9778,3,3,True,Asian Underground,True,nan
+ASI-027,str:british asian,British Asian music,genre (unmapped),,1,1,False,Asian Underground,True,wording variant of another rejected label (no consensus on wording)
+ASI-027,str:british asian music scene,British Asian music scene,scene/movement,,2,1,False,Asian Underground,True,wording variant of another rejected label (no consensus on wording)
+ASI-027,str:british bhangra,British bhangra,genre (unmapped),,3,3,True,Asian Underground,True,nan
+ASI-028,Q1323698,Indian classical music,genre,Q1323698,2,2,True,Asian Underground,True,nan
+ASI-028,Q188994,Drum and bass,genre,Q188994,3,3,True,Asian Underground,True,nan
+ASI-028,Q193207,Ambient,genre,Q193207,3,3,True,Asian Underground,True,nan
+ASI-028,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-028,Q205560,Trip hop,genre,Q205560,3,2,True,Asian Underground,True,nan
+ASI-028,Q9778,Electronic,collective/label/org,Q9778,2,1,False,Asian Underground,True,distinct concept
+ASI-028,str:tablatronics,Tablatronics,genre (unmapped),,1,1,False,Asian Underground,True,distinct concept
+ASI-029,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-029,Q316930,dance music,genre,Q316930,1,0,False,Asian Underground,True,wording variant of another rejected label (no consensus on wording)
+ASI-029,Q8341,jazz,genre,Q8341,1,1,False,Asian Underground,True,distinct concept
+ASI-029,Q851213,dance,genre (unmapped),Q851213,2,1,False,Asian Underground,True,wording variant of another rejected label (no consensus on wording)
+ASI-029,Q9778,Electronic,collective/label/org,Q9778,1,0,False,Asian Underground,True,distinct concept
+ASI-030,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,True,nan
+ASI-X02,Q11366,Alternative rock,genre,Q11366,2,2,True,Asian Underground,False,nan
+ASI-X02,Q183504,Indie rock,genre,Q183504,3,3,True,Asian Underground,False,nan
+ASI-X02,Q189045,Britpop,genre,Q189045,3,3,True,Asian Underground,False,nan
+ASI-X02,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,False,nan
+ASI-X02,Q206159,Psychedelic rock,genre,Q206159,1,0,False,Asian Underground,False,distinct concept
+ASI-X02,Q2545135,Noise pop,genre,Q2545135,2,2,True,Asian Underground,False,nan
+ASI-X02,Q531426,Indian music,genre,Q531426,1,1,False,Asian Underground,False,distinct concept
+ASI-X02,Q851213,Electronic dance music,genre,Q851213,3,1,False,Asian Underground,False,distinct concept
+ASI-X02,str:bollywood,Bollywood,genre (unmapped),,1,0,False,Asian Underground,False,distinct concept
+ASI-X02,str:punjabi,Punjabi music,genre (unmapped),,2,1,False,Asian Underground,False,distinct concept
+ASI-X03,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,False,nan
+ASI-X06,Q11401,Hip-hop,genre,Q11401,1,0,False,Asian Underground,False,distinct concept
+ASI-X06,Q188994,drum and bass,genre,Q188994,1,0,False,Asian Underground,False,distinct concept
+ASI-X06,Q1976128,Asian Underground,scene/movement,Q1976128,2,1,False,Asian Underground,False,distinct concept
+ASI-X06,str:future asian beat,Future Asian Beat,genre (unmapped),,2,0,False,Asian Underground,False,distinct concept
+ASI-X09,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,False,nan
+ASI-X11,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,False,nan
+ASI-X12,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,False,nan
+ASI-X15,Q1976128,Asian Underground,scene/movement,Q1976128,3,3,True,Asian Underground,False,nan
+ASI-X15,Q316930,dance music,genre,Q316930,1,0,False,Asian Underground,False,wording variant of an accepted label
+ASI-X15,Q851213,Dance,genre (unmapped),Q851213,3,2,True,Asian Underground,False,nan
+ASI-X15,str:future asian beat,Future Asian Beat,genre (unmapped),,1,0,False,Asian Underground,False,distinct concept
+KYI-001,str:ukrainian electronic,Ukrainian electronic music,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-005,str:ukrainian electronic,Ukrainian electronic music,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-005,str:ukrainian electronic music scene,Ukrainian electronic music scene,scene/movement,,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-007,Q1640319,Experimental,genre,Q1640319,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-007,Q817138,Electronica,genre,Q817138,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-007,str:kyiv rave culture,Kyiv rave culture,genre (unmapped),,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-007,str:kyiv rave scene,Kyiv rave scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-007,str:kyiv rave scene cxema,Kyiv rave scene (Cxema),scene/movement,,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-007,str:ukraines independent music scene,Ukraine's independent music scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-007,str:ukrainian independent music scene,Ukrainian independent music scene,scene/movement,,2,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-009,Q170435,Trance,genre,Q170435,3,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-009,Q170611,Techno,genre,Q170611,3,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-009,Q217597,Electro,genre,Q217597,3,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-009,Q341364,Acid,genre (unmapped),Q341364,3,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-009,Q372103,EBM,genre (unmapped),Q372103,3,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-009,Q598593,Tech House,genre,Q598593,3,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-009,str:mala junta,Mala Junta,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-011,Q170435,trance,genre,Q170435,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-011,Q170611,techno,genre,Q170611,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-011,Q29480448,Industrial techno,genre,Q29480448,3,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-011,Q341364,acid,genre (unmapped),Q341364,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-011,Q372103,EBM,genre (unmapped),Q372103,2,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-011,Q487965,Industrial,genre,Q487965,2,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-011,str:kyiv queer scene,Kyiv queer scene,scene/movement,,3,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-011,str:kyivs queer scene,Kyiv's queer scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of an accepted label
+KYI-012,Q105763581,experimental electronic,genre,Q105763581,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-012,Q193207,ambient,genre,Q193207,3,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-012,Q9149801,ambient techno,genre,Q9149801,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of an accepted label
+KYI-012,Q9778,Electronic,collective/label/org,Q9778,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-013,Q170611,techno,genre,Q170611,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-013,str:kyiv techno,Kyiv techno,genre (unmapped),,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of an accepted label
+KYI-014,Q10922,Hardcore,genre,Q10922,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-014,Q1640319,Experimental,genre,Q1640319,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-014,Q170611,Techno,genre,Q170611,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-014,Q2913982,Trap,genre,Q2913982,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-014,Q9778,Electronic,collective/label/org,Q9778,2,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-014,str:ukrainian electronic scene,Ukrainian electronic scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of an accepted label
+KYI-016,Q9778,electronic,collective/label/org,Q9778,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-016,str:ukrainian electronic,Ukrainian electronic,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-017,Q106130091,post-dubstep,genre,Q106130091,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-017,Q1102161,jungle,genre (unmapped),Q1102161,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-017,Q1640319,experimental,genre,Q1640319,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-017,Q170611,Techno,genre,Q170611,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-017,Q205560,trip-hop,genre,Q205560,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-017,Q217597,Electro,genre,Q217597,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of an accepted label
+KYI-017,Q2346991,bass music,genre,Q2346991,3,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-017,str:electro,electro,genre (unmapped),,3,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-017,str:new club,new-club,collective/label/org,,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-017,str:ukrainian electronic scene,Ukrainian electronic scene,scene/movement,,3,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-018,Q170611,techno,genre,Q170611,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-018,Q217597,Electro,genre,Q217597,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of an accepted label
+KYI-018,Q341364,acid,genre (unmapped),Q341364,2,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-018,Q4155078,dark electro,genre,Q4155078,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-018,Q9778,electronic,collective/label/org,Q9778,2,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-018,str:electro,electro,genre (unmapped),,3,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-021,Q9778,Electronic,collective/label/org,Q9778,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-021,str:ukrainian electronic scene,Ukrainian electronic scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-022,Q170435,Trance,genre,Q170435,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-022,Q170611,Techno,genre,Q170611,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-022,Q217597,Electro,genre,Q217597,2,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-022,Q29480448,Industrial Techno,genre,Q29480448,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of an accepted label
+KYI-022,Q372103,EBM,genre (unmapped),Q372103,2,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-022,Q487965,Industrial,genre,Q487965,3,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-022,Q598593,Tech House,genre,Q598593,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-023,Q193207,ambient,genre,Q193207,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-023,Q2687544,power electronics,genre (unmapped),Q2687544,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-023,Q650316,drone,genre (unmapped),Q650316,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-023,Q726239,noise,genre (unmapped),Q726239,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-023,str:ambient drone,ambient drone,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of an accepted label
+KYI-023,str:kyiv rave scene,Kyiv rave scene,scene/movement,,2,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-023,str:kyiv scene,Kyiv scene,scene/movement,,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-023,str:melodic noise,melodic noise,genre (unmapped),,2,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of an accepted label
+KYI-023,str:ukraines independent music scene,Ukraine's independent music scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-023,str:ukrainian independent music scene,Ukrainian independent music scene,scene/movement,,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-024,Q170435,Trance,genre,Q170435,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-024,Q170611,Techno,genre,Q170611,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-024,Q217597,Electro,genre,Q217597,2,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-024,Q341364,Acid,genre (unmapped),Q341364,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-024,Q372103,EBM,genre (unmapped),Q372103,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-024,Q487965,Industrial,genre,Q487965,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-024,Q598593,Tech House,genre,Q598593,2,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-025,Q1640319,Experimental,genre,Q1640319,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-025,str:cxema,Cxema,genre (unmapped),,2,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-026,str:cxema,Cxema,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-028,Q170435,Trance,genre,Q170435,3,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-028,Q170611,Techno,genre,Q170611,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-028,Q217597,Electro,genre,Q217597,2,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-028,Q341364,Acid,genre (unmapped),Q341364,2,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-028,Q372103,EBM,genre (unmapped),Q372103,3,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-028,Q598593,Tech House,genre,Q598593,2,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-028,Q9778,Electronic,collective/label/org,Q9778,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-028,str:electro,electro,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-028,str:kyiv electronic scene,Kyiv electronic scene,scene/movement,,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-028,str:ukrainian electronic scene,Ukrainian electronic scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-029,Q170611,Techno,genre,Q170611,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-029,Q217597,Electro,genre,Q217597,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-029,Q65937774,Breaks,genre,Q65937774,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-029,str:cxema,Cxema,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-030,Q1640319,Experimental,genre,Q1640319,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-030,Q170435,Trance,genre,Q170435,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-030,Q170611,Techno,genre,Q170611,2,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-030,Q65937774,Breaks,genre,Q65937774,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-030,str:cxema,Cxema,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-031,Q1640319,Experimental,genre,Q1640319,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-031,Q193207,Ambient,genre,Q193207,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-031,Q817138,Electronica,genre,Q817138,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-031,str:cxema kyiv rave scene,Cxema (Kyiv rave scene),scene/movement,,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-031,str:rave,Rave,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-031,str:ukraines independent music scene,Ukraine's independent music scene,scene/movement,,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-031,str:ukrainian electronic scene,Ukrainian electronic scene,scene/movement,,2,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-031,str:ukrainian independent music scene,Ukrainian independent music scene,scene/movement,,2,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-031,str:ukrainian rave scene,Ukrainian rave scene,scene/movement,,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-032,Q1326777,Electroacoustic,genre,Q1326777,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-032,Q1640319,Experimental,genre,Q1640319,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-032,Q9778,Electronic,collective/label/org,Q9778,3,2,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-032,str:kyiv rave scene,Kyiv rave scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-032,str:leftfield techno,Leftfield Techno,genre (unmapped),,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-032,str:ukraines independent music scene,Ukraine's independent music scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-032,str:ukrainian independent music scene,Ukrainian independent music scene,scene/movement,,2,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-033,Q1640319,Experimental,genre,Q1640319,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-033,Q170435,Trance,genre,Q170435,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-033,Q170611,Techno,genre,Q170611,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-033,Q663519,Breakbeat,genre,Q663519,2,1,False,Kyiv techno/rave (Ukrainian artists only),True,distinct concept
+KYI-033,str:cxema,Cxema,genre (unmapped),,3,3,True,Kyiv techno/rave (Ukrainian artists only),True,nan
+KYI-033,str:cxema kyiv rave scene,Cxema (Kyiv rave scene),scene/movement,,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of an accepted label
+KYI-033,str:kyiv rave scene,Kyiv rave scene,scene/movement,,2,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-033,str:kyiv scene,Kyiv scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of another rejected label (no consensus on wording)
+KYI-033,str:leftfield techno,Leftfield Techno,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of an accepted label
+KYI-033,str:trance infused techno,Trance-infused techno,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),True,wording variant of an accepted label
+KYI-X01,Q170611,techno,genre,Q170611,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X01,str:ukrainian techno,Ukrainian techno,genre (unmapped),,2,1,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of an accepted label
+KYI-X02,Q1585075,Breakbeat Hardcore,genre,Q1585075,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X02,Q170611,Techno,genre,Q170611,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X02,Q217597,Electro,genre,Q217597,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X02,Q65937774,Breaks,genre,Q65937774,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X02,str:kyiv rave culture,Kyiv rave culture,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X02,str:kyiv rave scene,Kyiv rave scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X02,str:ukraines independent music scene,Ukraine's independent music scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X02,str:ukrainian independent music scene,Ukrainian independent music scene,scene/movement,,2,1,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X03,Q170611,techno,genre,Q170611,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X03,str:kyiv,Kyiv,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X03,str:kyiv techno,Kyiv techno,genre (unmapped),,2,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of an accepted label
+KYI-X03,str:kyiv techno scene,Kyiv techno scene,scene/movement,,1,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of an accepted label
+KYI-X03,str:ukrainian techno,Ukrainian techno,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of an accepted label
+KYI-X04,Q1640319,Experimental,genre,Q1640319,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X04,Q193207,Ambient,genre,Q193207,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X04,Q817138,Electronica,genre,Q817138,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X04,str:kyiv rave scene,Kyiv rave scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X04,str:ukraines independent music scene,Ukraine's independent music scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X04,str:ukrainian independent music scene,Ukrainian independent music scene,scene/movement,,1,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X04,str:ukrainian rave scene,Ukrainian rave scene,scene/movement,,1,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X05,Q9778,Electronic,collective/label/org,Q9778,1,1,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X05,str:ukrainian electronic scene,Ukrainian electronic scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X06,Q170611,techno,genre,Q170611,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X06,str:kyiv techno,Kyiv techno,genre (unmapped),,2,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of an accepted label
+KYI-X06,str:ukrainian techno,Ukrainian techno,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of an accepted label
+KYI-X08,Q170611,techno,genre,Q170611,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X08,str:kyiv techno,Kyiv techno,genre (unmapped),,2,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of an accepted label
+KYI-X09,Q1640319,Experimental,genre,Q1640319,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X09,Q193207,Ambient,genre,Q193207,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X09,Q817138,Electronica,genre,Q817138,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X09,str:cxema,Cxema,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),False,distinct concept
+KYI-X09,str:kyiv rave scene,Kyiv rave scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),False,distinct concept
+KYI-X09,str:ukraines independent music scene,Ukraine's independent music scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X09,str:ukrainian independent music scene,Ukrainian independent music scene,scene/movement,,1,1,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X09,str:ukrainian rave,Ukrainian rave,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X09,str:ukrainian rave culture,Ukrainian rave culture,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of another rejected label (no consensus on wording)
+KYI-X12,Q170611,techno,genre,Q170611,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X12,str:kyiv techno,Kyiv techno,genre (unmapped),,1,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of an accepted label
+KYI-X13,Q170611,techno,genre,Q170611,3,3,True,Kyiv techno/rave (Ukrainian artists only),False,nan
+KYI-X13,str:kyiv techno,Kyiv techno,genre (unmapped),,2,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of an accepted label
+KYI-X13,str:ukrainian techno,Ukrainian techno,genre (unmapped),,2,0,False,Kyiv techno/rave (Ukrainian artists only),False,wording variant of an accepted label
+MAH-001,Q11401,hip-hop,genre,Q11401,3,3,True,Mahraganat,True,nan
+MAH-001,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-002,Q11401,hip hop,genre,Q11401,3,2,True,Mahraganat,True,nan
+MAH-002,Q2913982,trap,genre,Q2913982,3,3,True,Mahraganat,True,nan
+MAH-002,Q5348475,Egyptian hip hop,genre,Q5348475,3,3,True,Mahraganat,True,nan
+MAH-002,str:egyptian trap,Egyptian trap,genre (unmapped),,1,1,False,Mahraganat,True,wording variant of an accepted label
+MAH-003,Q16323732,Shaabi,genre,Q16323732,1,1,False,Mahraganat,True,distinct concept
+MAH-003,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-004,Q11401,Hip-hop,genre,Q11401,1,0,False,Mahraganat,True,distinct concept
+MAH-004,Q16323732,Shaabi,genre,Q16323732,3,2,True,Mahraganat,True,nan
+MAH-004,Q170611,Techno,genre,Q170611,1,0,False,Mahraganat,True,distinct concept
+MAH-004,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-004,Q851213,EDM,genre,Q851213,1,0,False,Mahraganat,True,distinct concept
+MAH-004,Q9778,Electronic,collective/label/org,Q9778,1,0,False,Mahraganat,True,distinct concept
+MAH-005,Q25230739,Mahraganat,genre,Q25230739,1,1,False,Mahraganat,True,distinct concept
+MAH-005,Q5348475,Egyptian hip hop,genre,Q5348475,1,1,False,Mahraganat,True,distinct concept
+MAH-006,Q16323732,Shaabi,genre,Q16323732,2,1,False,Mahraganat,True,distinct concept
+MAH-006,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-007,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-008,Q11401,rap,genre,Q11401,2,1,False,Mahraganat,True,wording variant of another rejected label (no consensus on wording)
+MAH-008,Q16323732,Shaabi,genre,Q16323732,3,3,True,Mahraganat,True,nan
+MAH-008,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-008,Q5348475,Egyptian rap,genre,Q5348475,3,1,False,Mahraganat,True,wording variant of another rejected label (no consensus on wording)
+MAH-009,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-010,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-011,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-011,Q2913982,trap,genre,Q2913982,1,0,False,Mahraganat,True,distinct concept
+MAH-012,Q11401,Rap,genre,Q11401,3,3,True,Mahraganat,True,nan
+MAH-012,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-012,Q585588,Khaleeji,genre,Q585588,2,2,True,Mahraganat,True,nan
+MAH-013,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-014,Q25230739,Mahraganat,genre,Q25230739,2,2,True,Mahraganat,True,nan
+MAH-015,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-016,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-017,Q105763581,Experimental electronic,genre,Q105763581,1,1,False,Mahraganat,True,wording variant of another rejected label (no consensus on wording)
+MAH-017,Q110584468,experimental electro,genre,Q110584468,2,1,False,Mahraganat,True,wording variant of another rejected label (no consensus on wording)
+MAH-017,Q16323732,shaabi,genre,Q16323732,3,2,True,Mahraganat,True,nan
+MAH-017,Q211573,garage,genre (unmapped),Q211573,3,2,True,Mahraganat,True,nan
+MAH-017,Q2346991,Bass music,genre,Q2346991,1,0,False,Mahraganat,True,wording variant of an accepted label
+MAH-017,Q25230739,Electro chaabi,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-017,Q2961766,chaâbi,genre,Q2961766,1,0,False,Mahraganat,True,distinct concept
+MAH-017,Q9778,electronic,collective/label/org,Q9778,3,0,False,Mahraganat,True,wording variant of another rejected label (no consensus on wording)
+MAH-017,str:rave,rave,genre (unmapped),,1,1,False,Mahraganat,True,wording variant of an accepted label
+MAH-017,str:rave bass,rave bass,genre (unmapped),,3,3,True,Mahraganat,True,nan
+MAH-018,Q11401,rap,genre,Q11401,1,1,False,Mahraganat,True,distinct concept
+MAH-018,Q16323732,shaabi,genre,Q16323732,3,3,True,Mahraganat,True,nan
+MAH-018,Q25230739,mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-018,str:electro chaabi,electro chaabi,genre (unmapped),,1,1,False,Mahraganat,True,distinct concept
+MAH-019,Q11401,Hip hop,genre,Q11401,3,1,False,Mahraganat,True,wording variant of an accepted label
+MAH-019,Q15697534,Drill,genre (unmapped),Q15697534,1,0,False,Mahraganat,True,distinct concept
+MAH-019,Q16323732,Shaabi,genre,Q16323732,3,3,True,Mahraganat,True,nan
+MAH-019,Q25099840,Afrobeats,genre,Q25099840,2,0,False,Mahraganat,True,distinct concept
+MAH-019,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,True,nan
+MAH-019,Q2913982,Trap,genre,Q2913982,3,2,True,Mahraganat,True,nan
+MAH-019,Q30638997,Mumble rap,genre,Q30638997,2,1,False,Mahraganat,True,distinct concept
+MAH-019,Q624221,Arabic hip hop,genre,Q624221,3,2,True,Mahraganat,True,nan
+MAH-019,str:egyptian trap,Egyptian trap,genre (unmapped),,3,3,True,Mahraganat,True,nan
+MAH-X01,Q25230739,Mahraganat,genre,Q25230739,2,1,False,Mahraganat,False,distinct concept
+MAH-X02,Q25230739,Mahraganat,genre,Q25230739,2,1,False,Mahraganat,False,distinct concept
+MAH-X03,Q25230739,Mahraganat,genre,Q25230739,1,1,False,Mahraganat,False,distinct concept
+MAH-X04,Q25230739,Mahraganat,genre,Q25230739,2,2,True,Mahraganat,False,nan
+MAH-X09,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,False,nan
+MAH-X10,Q25230739,Mahraganat,genre,Q25230739,2,2,True,Mahraganat,False,nan
+MAH-X11,Q25230739,Mahraganat,genre,Q25230739,1,1,False,Mahraganat,False,distinct concept
+MAH-X11,Q5348475,Egyptian hip hop,genre,Q5348475,1,0,False,Mahraganat,False,distinct concept
+MAH-X11,str:arak trap,Arak Trap,genre (unmapped),,1,0,False,Mahraganat,False,distinct concept
+MAH-X12,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,False,nan
+MAH-X15,Q25230739,mahraganat,genre,Q25230739,3,3,True,Mahraganat,False,nan
+MAH-X16,Q25230739,Mahraganat,genre,Q25230739,1,1,False,Mahraganat,False,distinct concept
+MAH-X17,Q25230739,Mahraganat,genre,Q25230739,2,2,True,Mahraganat,False,nan
+MAH-X18,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,False,nan
+MAH-X19,Q25230739,Mahraganat,genre,Q25230739,1,1,False,Mahraganat,False,distinct concept
+MAH-X19,Q2913982,Trap,genre,Q2913982,2,2,True,Mahraganat,False,nan
+MAH-X20,Q25230739,Mahraganat,genre,Q25230739,3,3,True,Mahraganat,False,nan
+NEO-001,Q1640319,Experimental,genre,Q1640319,3,2,True,Neoperreo,True,nan
+NEO-001,Q2004156,industrial hip hop,genre,Q2004156,1,0,False,Neoperreo,True,wording variant of an accepted label
+NEO-001,Q202930,Reggaeton,genre,Q202930,2,1,False,Neoperreo,True,wording variant of another rejected label (no consensus on wording)
+NEO-001,Q205560,trip hop,genre,Q205560,1,0,False,Neoperreo,True,distinct concept
+NEO-001,Q4736555,alternative reggaeton,genre,Q4736555,1,0,False,Neoperreo,True,wording variant of another rejected label (no consensus on wording)
+NEO-001,Q487965,industrial,genre,Q487965,2,2,True,Neoperreo,True,nan
+NEO-001,Q5071702,Raptor house,genre,Q5071702,3,0,False,Neoperreo,True,distinct concept
+NEO-001,Q726239,Noise,genre (unmapped),Q726239,3,2,True,Neoperreo,True,nan
+NEO-001,Q96376113,deconstructed club,collective/label/org,Q96376113,3,3,True,Neoperreo,True,nan
+NEO-001,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-001,Q9778,Electronic,collective/label/org,Q9778,3,2,True,Neoperreo,True,nan
+NEO-001,str:hard fusion,Hard Fusion,genre (unmapped),,2,0,False,Neoperreo,True,distinct concept
+NEO-001,str:hyper reggaeton,hyper-reggaeton,genre (unmapped),,1,0,False,Neoperreo,True,wording variant of another rejected label (no consensus on wording)
+NEO-002,Q202930,Reggaeton,genre,Q202930,2,1,False,Neoperreo,True,distinct concept
+NEO-002,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-003,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-003,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-004,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-004,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-004,str:chilango reggaeton,Chilango reggaeton,genre (unmapped),,3,3,True,Neoperreo,True,nan
+NEO-004,str:mexican reggaeton,Mexican reggaeton,genre (unmapped),,1,0,False,Neoperreo,True,wording variant of an accepted label
+NEO-004,str:perreo,perreo,genre (unmapped),,3,2,True,Neoperreo,True,nan
+NEO-005,Q118744385,Latin dance music,genre,Q118744385,1,1,False,Neoperreo,True,distinct concept
+NEO-005,Q202930,Reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-005,Q96395212,Neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-006,Q202930,reggaeton,genre,Q202930,2,1,False,Neoperreo,True,distinct concept
+NEO-006,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-007,Q16491869,dembow,genre,Q16491869,3,1,False,Neoperreo,True,distinct concept
+NEO-007,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-007,Q474027,Dancehall,genre,Q474027,3,2,True,Neoperreo,True,nan
+NEO-007,Q740911,ragga,genre,Q740911,2,1,False,Neoperreo,True,distinct concept
+NEO-007,Q96376113,Deconstructed club,collective/label/org,Q96376113,3,3,True,Neoperreo,True,nan
+NEO-007,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-008,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-009,Q96395212,Neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-010,Q170611,techno,genre,Q170611,3,3,True,Neoperreo,True,nan
+NEO-010,Q1931130,baile funk,genre,Q1931130,3,3,True,Neoperreo,True,nan
+NEO-010,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-010,Q474027,dancehall,genre,Q474027,3,3,True,Neoperreo,True,nan
+NEO-010,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-011,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-011,Q37073,pop,genre,Q37073,3,3,True,Neoperreo,True,nan
+NEO-011,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-011,str:perreo pop,perreo-pop,genre (unmapped),,3,3,True,Neoperreo,True,nan
+NEO-012,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-012,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-012,str:chilango reggaeton,Chilango reggaeton,genre (unmapped),,3,1,False,Neoperreo,True,wording variant of an accepted label
+NEO-012,str:chilango reggaeton mexico city reggaeton scene,Chilango reggaeton (Mexico City reggaeton scene),scene/movement,,1,1,False,Neoperreo,True,wording variant of an accepted label
+NEO-012,str:perreo,perreo,genre (unmapped),,3,1,False,Neoperreo,True,wording variant of an accepted label
+NEO-013,Q202930,reggaeton,genre,Q202930,2,1,False,Neoperreo,True,distinct concept
+NEO-013,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-014,Q202930,Reggaeton,genre,Q202930,2,1,False,Neoperreo,True,distinct concept
+NEO-014,Q96376113,deconstructed club,collective/label/org,Q96376113,3,3,True,Neoperreo,True,nan
+NEO-014,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-015,Q11401,rap,genre,Q11401,2,2,True,Neoperreo,True,nan
+NEO-015,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-015,Q2913982,trap,genre,Q2913982,3,3,True,Neoperreo,True,nan
+NEO-015,Q54329757,Spanish trap,genre,Q54329757,2,1,False,Neoperreo,True,wording variant of an accepted label
+NEO-015,str:urban,urban,genre (unmapped),,1,1,False,Neoperreo,True,distinct concept
+NEO-016,Q1143744,digital cumbia,genre,Q1143744,3,3,True,Neoperreo,True,nan
+NEO-016,Q1143752,cumbia villera,genre,Q1143752,3,3,True,Neoperreo,True,nan
+NEO-016,Q16491869,dembow,genre,Q16491869,3,3,True,Neoperreo,True,nan
+NEO-016,Q170435,trance,genre,Q170435,1,0,False,Neoperreo,True,distinct concept
+NEO-016,Q170611,techno,genre,Q170611,1,0,False,Neoperreo,True,distinct concept
+NEO-016,Q1931130,baile funk,genre,Q1931130,3,3,True,Neoperreo,True,nan
+NEO-016,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-016,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-017,Q105334717,progressive R&B,genre,Q105334717,3,2,True,Neoperreo,True,nan
+NEO-017,Q1089050,Latin alternative,genre,Q1089050,2,1,False,Neoperreo,True,distinct concept
+NEO-017,Q16491869,dembow,genre,Q16491869,3,3,True,Neoperreo,True,nan
+NEO-017,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-017,Q45981,R&B,genre,Q45981,1,0,False,Neoperreo,True,wording variant of an accepted label
+NEO-017,Q474027,Dancehall,genre,Q474027,2,0,False,Neoperreo,True,distinct concept
+NEO-017,Q54329757,Latin trap,genre,Q54329757,3,3,True,Neoperreo,True,nan
+NEO-017,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-017,Q9764,flamenco,genre,Q9764,2,1,False,Neoperreo,True,distinct concept
+NEO-017,Q9778,electronic music,genre,Q9778,1,1,False,Neoperreo,True,distinct concept
+NEO-018,Q11401,hip hop,genre,Q11401,3,3,True,Neoperreo,True,nan
+NEO-018,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-018,Q2913982,trap,genre,Q2913982,2,1,False,Neoperreo,True,wording variant of an accepted label
+NEO-018,Q54329757,Latin trap,genre,Q54329757,3,3,True,Neoperreo,True,nan
+NEO-018,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-019,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-019,Q2913982,trap,genre,Q2913982,3,3,True,Neoperreo,True,nan
+NEO-019,Q54329757,Spanish trap,genre,Q54329757,3,3,True,Neoperreo,True,nan
+NEO-019,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-020,Q202930,reggaeton,genre,Q202930,1,1,False,Neoperreo,True,distinct concept
+NEO-020,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-021,Q96395212,Neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-022,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-022,Q2913982,trap,genre,Q2913982,3,3,True,Neoperreo,True,nan
+NEO-022,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-023,Q16491869,dembow,genre,Q16491869,3,3,True,Neoperreo,True,nan
+NEO-023,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-023,Q2913982,trap,genre,Q2913982,3,3,True,Neoperreo,True,nan
+NEO-023,Q54329757,Latin trap,genre,Q54329757,1,0,False,Neoperreo,True,wording variant of an accepted label
+NEO-023,Q723418,cumbia,genre (unmapped),Q723418,3,3,True,Neoperreo,True,nan
+NEO-023,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-024,Q110527222,Experimental Club,collective/label/org,Q110527222,1,0,False,Neoperreo,True,wording variant of an accepted label
+NEO-024,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-024,Q316930,dance music,genre,Q316930,1,1,False,Neoperreo,True,distinct concept
+NEO-024,Q851213,club music,collective/label/org,Q851213,2,2,True,Neoperreo,True,nan
+NEO-024,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-025,Q11401,hip-hop,genre,Q11401,3,2,True,Neoperreo,True,nan
+NEO-025,Q16491869,dembow,genre,Q16491869,3,3,True,Neoperreo,True,nan
+NEO-025,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-025,Q20502,house,genre (unmapped),Q20502,3,2,True,Neoperreo,True,nan
+NEO-025,Q2913982,trap,genre,Q2913982,3,2,True,Neoperreo,True,nan
+NEO-025,Q96395212,neo-perreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-026,Q96395212,Neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-027,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-027,Q2529400,música urbana,collective/label/org,Q2529400,2,1,False,Neoperreo,True,distinct concept
+NEO-027,Q2913982,trap,genre,Q2913982,3,3,True,Neoperreo,True,nan
+NEO-027,Q45981,R&B,genre,Q45981,2,1,False,Neoperreo,True,distinct concept
+NEO-027,Q474027,dancehall,genre,Q474027,3,3,True,Neoperreo,True,nan
+NEO-027,Q723418,cumbia,genre (unmapped),Q723418,3,3,True,Neoperreo,True,nan
+NEO-027,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-027,str:buenos aires transfeminist underground,Buenos Aires transfeminist underground,scene/movement,,1,0,False,Neoperreo,True,wording variant of another rejected label (no consensus on wording)
+NEO-027,str:buenos aires underground transfeminist scene,Buenos Aires underground transfeminist scene,scene/movement,,1,0,False,Neoperreo,True,wording variant of another rejected label (no consensus on wording)
+NEO-028,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-028,Q9778,electronic,collective/label/org,Q9778,3,3,True,Neoperreo,True,nan
+NEO-028,str:buenos aires electronic underground,Buenos Aires electronic underground,scene/movement,,1,1,False,Neoperreo,True,wording variant of an accepted label
+NEO-028,str:buenos aires underground,Buenos Aires underground,scene/movement,,2,1,False,Neoperreo,True,wording variant of another rejected label (no consensus on wording)
+NEO-028,str:buenos aires underground electronic scene,Buenos Aires underground electronic scene,scene/movement,,1,1,False,Neoperreo,True,wording variant of an accepted label
+NEO-029,Q170435,trance,genre,Q170435,3,3,True,Neoperreo,True,nan
+NEO-029,Q170611,techno,genre,Q170611,3,3,True,Neoperreo,True,nan
+NEO-029,Q202930,reggaeton,genre,Q202930,1,0,False,Neoperreo,True,wording variant of an accepted label
+NEO-029,Q4736555,alternative reggaeton,genre,Q4736555,3,3,True,Neoperreo,True,nan
+NEO-029,Q517415,europop,genre,Q517415,3,3,True,Neoperreo,True,nan
+NEO-029,Q898709,rave music,genre,Q898709,1,0,False,Neoperreo,True,wording variant of another rejected label (no consensus on wording)
+NEO-029,Q95469495,alternative pop,genre,Q95469495,2,1,False,Neoperreo,True,distinct concept
+NEO-029,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-029,Q9778,Electronic,collective/label/org,Q9778,1,1,False,Neoperreo,True,distinct concept
+NEO-029,str:rave,rave,genre (unmapped),,1,1,False,Neoperreo,True,wording variant of another rejected label (no consensus on wording)
+NEO-030,Q2913982,trap,genre,Q2913982,3,3,True,Neoperreo,True,nan
+NEO-030,Q54329757,Spanish trap,genre,Q54329757,3,2,True,Neoperreo,True,nan
+NEO-031,Q37073,pop,genre,Q37073,2,2,True,Neoperreo,True,nan
+NEO-031,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-032,Q1298934,synthpop,genre,Q1298934,3,3,True,Neoperreo,True,nan
+NEO-032,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-032,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-032,str:perreo,perreo,genre (unmapped),,1,0,False,Neoperreo,True,wording variant of an accepted label
+NEO-033,Q202930,Reggaeton,genre,Q202930,1,1,False,Neoperreo,True,distinct concept
+NEO-033,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-034,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-034,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-035,Q1191544,kuduro,genre,Q1191544,3,3,True,Neoperreo,True,nan
+NEO-035,Q16491869,dembow,genre,Q16491869,3,3,True,Neoperreo,True,nan
+NEO-035,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-035,Q37073,pop,genre,Q37073,2,2,True,Neoperreo,True,nan
+NEO-035,Q388100,Afro house,genre,Q388100,3,3,True,Neoperreo,True,nan
+NEO-035,Q851213,EDM,genre,Q851213,2,1,False,Neoperreo,True,distinct concept
+NEO-035,Q96395212,Neo-perreo,genre,Q96395212,3,3,True,Neoperreo,True,nan
+NEO-036,Q1089050,Latin alternative,genre,Q1089050,2,1,False,Neoperreo,True,distinct concept
+NEO-036,Q11401,rap,genre,Q11401,3,2,True,Neoperreo,True,nan
+NEO-036,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,True,nan
+NEO-036,Q2529400,urban music,genre,Q2529400,1,0,False,Neoperreo,True,wording variant of another rejected label (no consensus on wording)
+NEO-036,Q2913982,trap,genre,Q2913982,3,3,True,Neoperreo,True,nan
+NEO-036,Q54329757,Spanish trap,genre,Q54329757,3,3,True,Neoperreo,True,nan
+NEO-036,str:atlanta trap,Atlanta trap,genre (unmapped),,2,1,False,Neoperreo,True,wording variant of an accepted label
+NEO-036,str:urban,urban,genre (unmapped),,2,1,False,Neoperreo,True,wording variant of another rejected label (no consensus on wording)
+NEO-X05,Q1507298,lo-fi,genre,Q1507298,1,1,False,Neoperreo,False,distinct concept
+NEO-X05,Q16491869,dembow,genre,Q16491869,2,1,False,Neoperreo,False,distinct concept
+NEO-X05,Q193207,ambient,genre,Q193207,1,0,False,Neoperreo,False,distinct concept
+NEO-X05,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,False,nan
+NEO-X05,Q487965,industrial,genre,Q487965,1,0,False,Neoperreo,False,distinct concept
+NEO-X05,Q726239,noise,genre (unmapped),Q726239,1,0,False,Neoperreo,False,distinct concept
+NEO-X05,Q96395212,neo-perreo,genre,Q96395212,3,3,True,Neoperreo,False,nan
+NEO-X05,str:perreo,perreo,genre (unmapped),,2,1,False,Neoperreo,False,wording variant of an accepted label
+NEO-X05,str:playa pop,playa pop,genre (unmapped),,1,1,False,Neoperreo,False,distinct concept
+NEO-X08,Q202930,reggaetón,genre,Q202930,1,0,False,Neoperreo,False,distinct concept
+NEO-X08,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,False,nan
+NEO-X09,Q202930,Reggaeton,genre,Q202930,3,3,True,Neoperreo,False,nan
+NEO-X09,Q96395212,Neoperreo,genre,Q96395212,2,1,False,Neoperreo,False,distinct concept
+NEO-X09,str:chilango reggaeton,Chilango reggaeton,genre (unmapped),,3,3,True,Neoperreo,False,nan
+NEO-X13,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,False,nan
+NEO-X16,Q2913982,trap,genre,Q2913982,3,3,True,Neoperreo,False,nan
+NEO-X16,str:barcelona trap,Barcelona trap,genre (unmapped),,3,3,True,Neoperreo,False,nan
+NEO-X16,str:barcelona trap scene,Barcelona trap scene,scene/movement,,2,0,False,Neoperreo,False,wording variant of an accepted label
+NEO-X19,Q1640319,experimental,genre,Q1640319,1,0,False,Neoperreo,False,distinct concept
+NEO-X19,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,False,nan
+NEO-X19,Q487965,Industrial,genre,Q487965,2,2,True,Neoperreo,False,nan
+NEO-X19,Q726239,noise,genre (unmapped),Q726239,3,3,True,Neoperreo,False,nan
+NEO-X19,Q96395212,Neo-perreo,genre,Q96395212,2,2,True,Neoperreo,False,nan
+NEO-X19,str:perreo,perreo,genre (unmapped),,2,2,True,Neoperreo,False,nan
+NEO-X21,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,False,nan
+NEO-X22,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,False,nan
+NEO-X23,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,False,nan
+NEO-X26,Q105763581,Experimental electronic,genre,Q105763581,1,1,False,Neoperreo,False,distinct concept
+NEO-X26,Q16491869,dembow,genre,Q16491869,3,3,True,Neoperreo,False,nan
+NEO-X26,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,False,nan
+NEO-X26,Q96395212,neo-perreo,genre,Q96395212,3,3,True,Neoperreo,False,nan
+NEO-X26,str:goth n grind,goth 'n' grind,genre (unmapped),,2,1,False,Neoperreo,False,distinct concept
+NEO-X26,str:houston club scene,Houston club scene,collective/label/org,,2,1,False,Neoperreo,False,distinct concept
+NEO-X27,Q11401,Rap,genre,Q11401,3,3,True,Neoperreo,False,nan
+NEO-X28,Q202930,reggaeton,genre,Q202930,1,0,False,Neoperreo,False,distinct concept
+NEO-X28,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,False,nan
+NEO-X33,Q202930,reggaeton,genre,Q202930,3,3,True,Neoperreo,False,nan
+NEO-X33,Q96395212,Neoperreo,genre,Q96395212,2,1,False,Neoperreo,False,distinct concept
+NEO-X33,str:chilango reggaeton,Chilango reggaeton,genre (unmapped),,3,3,True,Neoperreo,False,nan
+NEO-X33,str:chilango reggaeton mexico city reggaeton,Chilango reggaeton (Mexico City reggaeton),genre (unmapped),,1,0,False,Neoperreo,False,wording variant of an accepted label
+NEO-X34,Q96395212,neoperreo,genre,Q96395212,3,3,True,Neoperreo,False,nan

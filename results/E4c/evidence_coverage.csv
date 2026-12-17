@@ -1,0 +1,208 @@
+artist_id,name,case,n_passages,n_flagged,name_found
+KYI-002,Biøs,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-003,Bodro,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-006,D.Dan,Kyiv techno/rave (Ukrainian artists only),6,1,6
+KYI-008,Distortion (UA),Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-010,Ezy,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-013,Incorrect Waves,Kyiv techno/rave (Ukrainian artists only),6,1,6
+KYI-015,Julia Govor,Kyiv techno/rave (Ukrainian artists only),6,1,5
+KYI-019,Lostlojic,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-024,Omon Breaker,Kyiv techno/rave (Ukrainian artists only),6,0,5
+KYI-001,Andriy Kostyukov,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-005,Chaosy,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-012,Hanna Svirska,Kyiv techno/rave (Ukrainian artists only),6,2,6
+KYI-016,Katarina Gryvul,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-017,Koloah,Kyiv techno/rave (Ukrainian artists only),6,0,5
+KYI-021,Maryana Klochko,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-020,Louwave,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-022,Nastya Vogan,Kyiv techno/rave (Ukrainian artists only),6,0,4
+KYI-031,Tofudj,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-033,Voin Oruwu,Kyiv techno/rave (Ukrainian artists only),6,0,5
+KYI-028,Recid,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-014,John Object,Kyiv techno/rave (Ukrainian artists only),6,1,6
+KYI-009,DJ Tool,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-011,Gael,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-027,Radiant Futur,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-034,Wulffius,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-030,Stanislav Tolkachev,Kyiv techno/rave (Ukrainian artists only),6,0,5
+KYI-026,Potreba,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-025,Poly Chain,Kyiv techno/rave (Ukrainian artists only),6,1,6
+KYI-018,Lectromagnetique,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-007,Demian Feriy,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-032,Ujif Notfound,Kyiv techno/rave (Ukrainian artists only),6,1,5
+KYI-023,Oleksii Podat,Kyiv techno/rave (Ukrainian artists only),6,0,5
+KYI-004,Borys,Kyiv techno/rave (Ukrainian artists only),6,0,6
+KYI-029,Spekulant,Kyiv techno/rave (Ukrainian artists only),6,0,6
+AMA-015,DJ Maphorisa,Amapiano (control),6,1,6
+AMA-024,Kabza De Small,Amapiano (control),6,1,6
+AMA-013,De Mthuda,Amapiano (control),6,0,5
+AMA-030,Kwiish SA,Amapiano (control),6,0,5
+AMA-049,Samthing Soweto,Amapiano (control),6,1,6
+AMA-054,Sha Sha,Amapiano (control),6,1,5
+AMA-037,MFR Souls,Amapiano (control),6,0,6
+AMA-052,Semi Tee,Amapiano (control),6,0,6
+AMA-020,Focalistic,Amapiano (control),6,1,5
+AMA-006,Busta 929,Amapiano (control),6,0,6
+AMA-019,Felo Le Tee,Amapiano (control),6,0,6
+AMA-067,Young Stunna,Amapiano (control),6,1,5
+AMA-008,Ch'cco,Amapiano (control),6,1,2
+AMA-033,Mas Musiq,Amapiano (control),6,1,6
+AMA-016,DJ Stokie,Amapiano (control),6,2,6
+AMA-018,Dlala Thukzin,Amapiano (control),6,0,6
+AMA-065,Uncle Waffles,Amapiano (control),6,0,4
+AMA-064,uLazi,Amapiano (control),6,0,6
+AMA-031,Lady Amar,Amapiano (control),6,1,6
+AMA-063,Tyler ICU,Amapiano (control),6,1,6
+AMA-040,Murumba Pitch,Amapiano (control),6,1,6
+AMA-045,Pabi Cooper,Amapiano (control),6,0,6
+AMA-003,Aymos,Amapiano (control),6,0,6
+AMA-001,2Point1,Amapiano (control),6,1,6
+AMA-002,2wobunnies,Amapiano (control),6,0,5
+AMA-005,Bassie,Amapiano (control),6,0,6
+AMA-012,DBN Gogo,Amapiano (control),6,0,5
+AMA-056,Shaunmusiq,Amapiano (control),6,1,6
+AMA-041,Myztro,Amapiano (control),6,1,6
+AMA-057,Sho Madjozi,Amapiano (control),6,2,6
+AMA-011,Daliwonga,Amapiano (control),6,0,6
+AMA-046,Pcee,Amapiano (control),6,0,5
+AMA-053,Sfarzo Rtee,Amapiano (control),6,0,6
+AMA-036,Mellow,Amapiano (control),6,0,6
+AMA-035,Megadrumz,Amapiano (control),6,0,6
+AMA-061,TitoM,Amapiano (control),6,0,6
+AMA-017,DJ Tshegu,Amapiano (control),6,0,6
+AMA-007,Ceeka RSA,Amapiano (control),6,0,6
+AMA-022,HarryCane,Amapiano (control),6,1,6
+AMA-055,Shakes,Amapiano (control),6,0,6
+AMA-025,Kamo Mphela,Amapiano (control),6,1,5
+AMA-048,Sam Deep,Amapiano (control),6,1,6
+AMA-026,Kelvin Momo,Amapiano (control),6,0,6
+AMA-034,MaWhoo,Amapiano (control),6,0,5
+AMA-032,Major League DJz,Amapiano (control),6,0,5
+AMA-023,Juls,Amapiano (control),6,0,6
+AMA-038,Mr JazziQ,Amapiano (control),6,0,6
+AMA-044,Oskido,Amapiano (control),6,1,5
+AMA-050,Scorpion Kings,Amapiano (control),6,0,6
+AMA-028,King Monada,Amapiano (control),6,2,6
+AMA-058,Soweto's Finest,Amapiano (control),6,0,6
+AMA-021,Gaba Cannal,Amapiano (control),6,1,6
+AMA-014,DJ Jaivane,Amapiano (control),6,0,6
+AMA-029,KMAT,Amapiano (control),6,0,6
+AMA-068,Zee Nxumalo,Amapiano (control),6,1,4
+AMA-004,Babalwa M,Amapiano (control),6,1,4
+AMA-059,Stixx,Amapiano (control),6,0,6
+AMA-043,Oscar Mbo,Amapiano (control),6,1,6
+AMA-062,TNK MusiQ,Amapiano (control),6,1,6
+AMA-047,Royal Musiq,Amapiano (control),6,0,6
+AMA-051,Scotts Maphuma,Amapiano (control),6,1,6
+AMA-066,Vigro Deep,Amapiano (control),6,0,5
+AMA-027,Khalil Harrison,Amapiano (control),6,1,6
+AMA-039,Mr Pilato,Amapiano (control),6,0,6
+AMA-010,Cyfred,Amapiano (control),6,1,6
+AMA-009,Costa Titch,Amapiano (control),6,0,5
+AMA-042,Ntate Stunna,Amapiano (control),6,0,6
+AMA-060,TeepeeMassoxs,Amapiano (control),6,0,6
+NEO-003,Bellakath,Neoperreo,6,0,6
+NEO-023,Ms Nina,Neoperreo,6,1,5
+NEO-011,Isabella Lovestory,Neoperreo,6,0,5
+NEO-034,Tomasa del Real,Neoperreo,6,0,6
+NEO-005,cherry chola,Neoperreo,6,0,6
+NEO-026,Rosa Pistola,Neoperreo,6,0,6
+NEO-004,Charly Gynn,Neoperreo,6,0,5
+NEO-020,lila sky,Neoperreo,6,0,5
+NEO-006,Chico Sonido,Neoperreo,6,0,5
+NEO-029,Six Sex,Neoperreo,6,0,5
+NEO-021,Lizz,Neoperreo,6,1,6
+NEO-031,Taichu,Neoperreo,6,0,6
+NEO-017,La Favi,Neoperreo,6,2,6
+NEO-024,Paul Marmota,Neoperreo,6,1,6
+NEO-032,Talisto,Neoperreo,6,0,6
+NEO-027,Sasha Sathya,Neoperreo,6,0,4
+NEO-016,King Doudou,Neoperreo,6,0,6
+NEO-010,Florentino,Neoperreo,6,1,6
+NEO-012,Jace Kimura,Neoperreo,6,0,6
+NEO-018,La Goony Chonga,Neoperreo,6,0,6
+NEO-002,Bad Gyal,Neoperreo,6,1,5
+NEO-001,Arca,Neoperreo,6,1,5
+NEO-028,Sassyggirl,Neoperreo,6,1,6
+NEO-014,Kelman Duran,Neoperreo,6,1,5
+NEO-033,TECH GRL,Neoperreo,6,0,6
+NEO-035,Ynfynyt Scroll,Neoperreo,6,1,6
+NEO-009,El Plvybxy,Neoperreo,6,0,6
+NEO-013,Jamez Manuel,Neoperreo,6,0,6
+NEO-008,DJ Sustancia,Neoperreo,6,0,6
+NEO-019,La Zowi,Neoperreo,6,1,6
+NEO-036,Yung Beef,Neoperreo,6,1,5
+NEO-015,Khaled,Neoperreo,6,0,6
+NEO-030,Somadamantina,Neoperreo,6,1,6
+NEO-022,MC Buzz,Neoperreo,6,0,5
+NEO-007,Dinamarca,Neoperreo,6,0,5
+NEO-025,Rosa Perreo,Neoperreo,6,0,4
+MAH-014,Oka W Ortega,Mahraganat,6,0,5
+MAH-007,El Madfaagya,Mahraganat,6,0,6
+MAH-013,Oka,Mahraganat,6,0,6
+MAH-009,Filo,Mahraganat,6,0,6
+MAH-004,DJ Figo,Mahraganat,6,0,6
+MAH-018,Sadat,Mahraganat,6,0,6
+MAH-017,Rozzma,Mahraganat,6,1,6
+MAH-002,Abyusif,Mahraganat,6,0,5
+MAH-006,El Dakhlaweya,Mahraganat,6,0,5
+MAH-003,Amr Haha,Mahraganat,6,0,6
+MAH-019,Wegz,Mahraganat,6,0,6
+MAH-008,El Sawareekh,Mahraganat,6,0,4
+MAH-016,Ortega,Mahraganat,6,0,6
+MAH-015,Omar Kamal,Mahraganat,6,0,5
+MAH-011,Hassan Shakosh,Mahraganat,6,0,6
+MAH-010,Hamo Bika,Mahraganat,6,0,6
+MAH-001,3enba,Mahraganat,6,0,6
+MAH-012,Mohamed Ramadan,Mahraganat,6,0,6
+MAH-005,DJ Totti,Mahraganat,6,0,6
+ASI-028,Talvin Singh,Asian Underground,6,0,6
+ASI-026,State of Bengal,Asian Underground,6,0,4
+ASI-014,Future Soundz of India,Asian Underground,6,0,6
+ASI-002,A. R. Rahman,Asian Underground,6,0,3
+ASI-003,Amar,Asian Underground,6,1,6
+ASI-012,Equal I,Asian Underground,6,0,6
+ASI-022,Osmani Soundz,Asian Underground,6,0,6
+ASI-018,Kingsuk Biswas,Asian Underground,6,0,6
+ASI-021,Nitin Sawhney,Asian Underground,6,0,4
+ASI-006,Asian Dub Foundation,Asian Underground,6,0,5
+ASI-004,Ananda Shankar,Asian Underground,6,1,4
+ASI-009,Black Star Liner,Asian Underground,6,0,6
+ASI-016,Joi,Asian Underground,6,1,6
+ASI-013,Fun-Da-Mental,Asian Underground,6,0,3
+ASI-030,Uzma,Asian Underground,6,0,6
+ASI-029,TJ Rehmi,Asian Underground,6,0,6
+ASI-020,Mo Magic,Asian Underground,6,0,6
+ASI-024,Ravi Harris And The Prophets,Asian Underground,6,0,4
+ASI-027,Swami,Asian Underground,6,1,6
+ASI-023,Panjabi MC,Asian Underground,6,1,6
+ASI-005,Apache Indian,Asian Underground,6,1,4
+ASI-015,Jay Sean,Asian Underground,6,1,5
+ASI-019,M.I.A.,Asian Underground,6,0,5
+ASI-011,Dum Dum Project,Asian Underground,6,0,6
+ASI-025,Rishi Rich,Asian Underground,6,0,6
+ASI-010,DJ Vix,Asian Underground,6,0,6
+ASI-007,Badmarsh,Asian Underground,6,1,5
+ASI-001,4 Hero,Asian Underground,6,1,2
+ASI-017,Juttla,Asian Underground,6,0,5
+ASI-008,Bandish Projekt,Asian Underground,6,1,4
+DEV-00,DJ Lag,dev,6,0,5
+DEV-01,Distruction Boyz,dev,6,0,5
+DEV-02,Rudeboyz,dev,6,0,6
+DEV-03,DJ Rashad,dev,6,0,6
+DEV-04,RP Boo,dev,6,0,6
+DEV-05,Jlin,dev,6,0,6
+DEV-06,DJ Marfox,dev,6,0,6
+DEV-07,Nídia,dev,6,0,6
+DEV-08,DJ Nigga Fox,dev,6,0,6
+DEV-09,MC Bin Laden,dev,6,0,5
+DEV-10,DJ Polo,dev,6,0,6
+DEV-11,Buraka Som Sistema,dev,6,0,5
+DEV-12,DJ Sliink,dev,6,0,6
+DEV-13,UNiiQU3,dev,6,0,6
+DEV-14,Nozinja,dev,6,0,6
+DEV-15,Tshetsha Boys,dev,6,0,6
+DEV-16,Jay Mitta,dev,6,0,6
+DEV-17,Sisso,dev,6,0,6
+DEV-18,Damas Gratis,dev,6,0,6
+DEV-19,DJ Love (budots),dev,6,0,0

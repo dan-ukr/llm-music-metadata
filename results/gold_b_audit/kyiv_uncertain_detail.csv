@@ -1,0 +1,58 @@
+artist_id,name,model,labels_majority,labels_any_run
+KYI-002,Biøs,deepseek-v4-pro,(none),(none)
+KYI-002,Biøs,qwen4-max,(none),(none)
+KYI-002,Biøs,grok-4.7,(none),(none)
+KYI-003,Bodro,deepseek-v4-pro,(none),(none)
+KYI-003,Bodro,qwen4-max,(none),(none)
+KYI-003,Bodro,grok-4.7,(none),(none)
+KYI-006,D.Dan,deepseek-v4-pro,(none),(none)
+KYI-006,D.Dan,qwen4-max,(none),(none)
+KYI-006,D.Dan,grok-4.7,(none),(none)
+KYI-008,Distortion (UA),deepseek-v4-pro,(none),(none)
+KYI-008,Distortion (UA),qwen4-max,(none),(none)
+KYI-008,Distortion (UA),grok-4.7,(none),(none)
+KYI-010,Ezy,deepseek-v4-pro,(none),(none)
+KYI-010,Ezy,qwen4-max,(none),(none)
+KYI-010,Ezy,grok-4.7,(none),(none)
+KYI-015,Julia Govor,deepseek-v4-pro,(none),(none)
+KYI-015,Julia Govor,qwen4-max,(none),(none)
+KYI-015,Julia Govor,grok-4.7,(none),(none)
+KYI-019,Lostlojic,deepseek-v4-pro,(none),(none)
+KYI-019,Lostlojic,qwen4-max,(none),(none)
+KYI-019,Lostlojic,grok-4.7,(none),(none)
+KYI-001,Andriy Kostyukov,deepseek-v4-pro,(none),Ukrainian electronic music
+KYI-001,Andriy Kostyukov,qwen4-max,(none),(none)
+KYI-001,Andriy Kostyukov,grok-4.7,(none),(none)
+KYI-005,Chaosy,deepseek-v4-pro,(none),Ukrainian electronic music; Ukrainian electronic music scene
+KYI-005,Chaosy,qwen4-max,(none),(none)
+KYI-005,Chaosy,grok-4.7,(none),(none)
+KYI-016,Katarina Gryvul,deepseek-v4-pro,(none),Ukrainian electronic; electronic
+KYI-016,Katarina Gryvul,qwen4-max,(none),(none)
+KYI-016,Katarina Gryvul,grok-4.7,(none),(none)
+KYI-021,Maryana Klochko,deepseek-v4-pro,(none),(none)
+KYI-021,Maryana Klochko,qwen4-max,Electronic [collective/label/org]; Ukrainian electronic scene [scene/movement],Electronic; Ukrainian electronic scene
+KYI-021,Maryana Klochko,grok-4.7,(none),(none)
+KYI-020,Louwave,deepseek-v4-pro,(none),(none)
+KYI-020,Louwave,qwen4-max,(none),(none)
+KYI-020,Louwave,grok-4.7,(none),(none)
+KYI-027,Radiant Futur,deepseek-v4-pro,(none),(none)
+KYI-027,Radiant Futur,qwen4-max,(none),(none)
+KYI-027,Radiant Futur,grok-4.7,(none),(none)
+KYI-034,Wulffius,deepseek-v4-pro,(none),(none)
+KYI-034,Wulffius,qwen4-max,(none),(none)
+KYI-034,Wulffius,grok-4.7,(none),(none)
+KYI-030,Stanislav Tolkachev,deepseek-v4-pro,(none),Breaks; Experimental; Techno; Trance
+KYI-030,Stanislav Tolkachev,qwen4-max,(none),Cxema; Techno
+KYI-030,Stanislav Tolkachev,grok-4.7,(none),(none)
+KYI-026,Potreba,deepseek-v4-pro,(none),Cxema
+KYI-026,Potreba,qwen4-max,(none),(none)
+KYI-026,Potreba,grok-4.7,(none),(none)
+KYI-025,Poly Chain,deepseek-v4-pro,(none),Cxema
+KYI-025,Poly Chain,qwen4-max,(none),Cxema; Experimental
+KYI-025,Poly Chain,grok-4.7,(none),(none)
+KYI-004,Borys,deepseek-v4-pro,(none),(none)
+KYI-004,Borys,qwen4-max,(none),(none)
+KYI-004,Borys,grok-4.7,(none),(none)
+KYI-029,Spekulant,deepseek-v4-pro,(none),(none)
+KYI-029,Spekulant,qwen4-max,Techno [genre]; Electro [genre]; Breaks [genre],Breaks; Cxema; Electro; Techno
+KYI-029,Spekulant,grok-4.7,(none),(none)

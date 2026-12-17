@@ -1,0 +1,8 @@
+artist_id,mbid,n_mb_tags,n_mb_genres,n_mb_relations,has_wikidata
+MAH-018,4b4b2a15-5613-4428-b0d4-f3fc65d1979b,0,0,3,False
+MAH-002,4feec1b2-ac4f-48d7-8cea-a58520e2bd8e,7,2,4,False
+MAH-008,7d0f25ed-29a7-4827-add1-ce394c331d0e,0,0,0,False
+MAH-015,76fdac06-c678-47ec-be6a-e1ed70eb3333,0,0,4,False
+MAH-011,a2ea4c03-7132-4044-a67c-43e6e9d35985,0,0,4,False
+MAH-010,dd5a333e-377a-4c42-b8ca-56b18324e00c,0,0,5,False
+MAH-012,53964800-5093-4e97-960b-16dcdd0a1710,0,0,12,True

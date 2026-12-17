@@ -1,0 +1,24 @@
+__pycache__/
+*.log
+!enrichment/*.log
+
+# HTTP and LLM response cache (~380 MB, third-party page text); not distributed
+enrichment/cache.sqlite
+# Muzeeglot embeddings: download separately (README)
+data/muzeeglot/
+
+# E4(c) web excerpts contain third-party contact details; rebuilt by run_all.py
+results/E4c/retrieved.csv
+results/E4c/evidence.csv
+
+# Platform-derived popularity values and genre labels (Deezer fans and genres, track ranks)
+# are not released (paper, Ethics and Data Statement); run_all.py --corpus regenerates them
+enrichment/enriched.xlsx
+corpus.xlsx
+corpus_tracks.csv
+data/features.parquet
+data/deezer_fixes.csv
+results/E1/deezer_low_fans_check.csv
+results/E2/labels.csv
+results/E2/labels_judged.csv
+results/E3/oov_labels.csv

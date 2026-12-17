@@ -1,0 +1,121 @@
+population,case,indicator,n_with_record,n_population,median,q1,q3,n_zero,run_date,input_hash
+goldA,Amapiano (control),n_mb_tags,32,68,0.0,0.0,0.25,24,2026-12-17,fd4266810037
+goldA,Amapiano (control),n_mb_genres,32,68,0.0,0.0,0.25,24,2026-12-17,fd4266810037
+goldA,Amapiano (control),n_mb_relations,32,68,5.0,2.0,7.25,2,2026-12-17,fd4266810037
+goldA,Amapiano (control),n_wd_statements,8,68,21.0,16.25,32.5,0,2026-12-17,fd4266810037
+goldA,Amapiano (control),n_wiki_langs,8,68,3.5,2.0,6.25,0,2026-12-17,fd4266810037
+goldA,Amapiano (control),lb_n_similar,32,68,0.0,0.0,0.0,28,2026-12-17,fd4266810037
+goldA,Amapiano (control),deezer_fans,63,68,8319.0,1781.5,35047.0,0,2026-12-17,fd4266810037
+goldA,Amapiano (control),lb_listeners,31,68,147.0,99.0,256.0,0,2026-12-17,fd4266810037
+goldA,Asian Underground,n_mb_tags,29,30,1.0,0.0,5.0,14,2026-12-17,fd4266810037
+goldA,Asian Underground,n_mb_genres,29,30,0.0,0.0,3.0,17,2026-12-17,fd4266810037
+goldA,Asian Underground,n_mb_relations,29,30,9.0,3.0,20.0,0,2026-12-17,fd4266810037
+goldA,Asian Underground,n_wd_statements,17,30,49.0,19.0,72.0,0,2026-12-17,fd4266810037
+goldA,Asian Underground,n_wiki_langs,17,30,9.0,2.0,15.0,1,2026-12-17,fd4266810037
+goldA,Asian Underground,lb_n_similar,29,30,46.0,11.0,100.0,4,2026-12-17,fd4266810037
+goldA,Asian Underground,deezer_fans,20,30,4454.0,393.0,14874.5,0,2026-12-17,fd4266810037
+goldA,Asian Underground,lb_listeners,29,30,3804.0,999.0,16657.0,0,2026-12-17,fd4266810037
+goldA,Kyiv techno/rave,n_mb_tags,25,34,0.0,0.0,0.0,21,2026-12-17,fd4266810037
+goldA,Kyiv techno/rave,n_mb_genres,25,34,0.0,0.0,0.0,21,2026-12-17,fd4266810037
+goldA,Kyiv techno/rave,n_mb_relations,25,34,5.0,4.0,7.0,0,2026-12-17,fd4266810037
+goldA,Kyiv techno/rave,n_wd_statements,0,34,,,,0,2026-12-17,fd4266810037
+goldA,Kyiv techno/rave,n_wiki_langs,0,34,,,,0,2026-12-17,fd4266810037
+goldA,Kyiv techno/rave,lb_n_similar,25,34,0.0,0.0,0.0,22,2026-12-17,fd4266810037
+goldA,Kyiv techno/rave,deezer_fans,13,34,53.0,29.0,184.0,1,2026-12-17,fd4266810037
+goldA,Kyiv techno/rave,lb_listeners,24,34,9.5,4.0,61.5,0,2026-12-17,fd4266810037
+goldA,Mahraganat,n_mb_tags,4,19,0.0,0.0,0.0,4,2026-12-17,fd4266810037
+goldA,Mahraganat,n_mb_genres,4,19,0.0,0.0,0.0,4,2026-12-17,fd4266810037
+goldA,Mahraganat,n_mb_relations,4,19,6.0,4.75,8.75,0,2026-12-17,fd4266810037
+goldA,Mahraganat,n_wd_statements,1,19,49.0,49.0,49.0,0,2026-12-17,fd4266810037
+goldA,Mahraganat,n_wiki_langs,1,19,16.0,16.0,16.0,0,2026-12-17,fd4266810037
+goldA,Mahraganat,lb_n_similar,4,19,0.0,0.0,0.25,3,2026-12-17,fd4266810037
+goldA,Mahraganat,deezer_fans,8,19,163977.5,72905.5,364564.0,0,2026-12-17,fd4266810037
+goldA,Mahraganat,lb_listeners,4,19,185.0,108.75,291.0,0,2026-12-17,fd4266810037
+goldA,Neoperreo,n_mb_tags,23,36,0.0,0.0,3.5,14,2026-12-17,fd4266810037
+goldA,Neoperreo,n_mb_genres,23,36,0.0,0.0,3.5,14,2026-12-17,fd4266810037
+goldA,Neoperreo,n_mb_relations,23,36,10.0,5.0,15.0,0,2026-12-17,fd4266810037
+goldA,Neoperreo,n_wd_statements,8,36,29.0,23.25,57.25,0,2026-12-17,fd4266810037
+goldA,Neoperreo,n_wiki_langs,8,36,4.0,2.0,7.75,0,2026-12-17,fd4266810037
+goldA,Neoperreo,lb_n_similar,23,36,4.0,0.0,32.0,7,2026-12-17,fd4266810037
+goldA,Neoperreo,deezer_fans,28,36,748.5,215.25,3066.25,0,2026-12-17,fd4266810037
+goldA,Neoperreo,lb_listeners,23,36,401.0,119.0,918.5,0,2026-12-17,fd4266810037
+excluded,Amapiano (control),n_mb_tags,1,8,0.0,0.0,0.0,1,2026-12-17,fd4266810037
+excluded,Amapiano (control),n_mb_genres,1,8,0.0,0.0,0.0,1,2026-12-17,fd4266810037
+excluded,Amapiano (control),n_mb_relations,1,8,0.0,0.0,0.0,1,2026-12-17,fd4266810037
+excluded,Amapiano (control),n_wd_statements,0,8,,,,0,2026-12-17,fd4266810037
+excluded,Amapiano (control),n_wiki_langs,0,8,,,,0,2026-12-17,fd4266810037
+excluded,Amapiano (control),lb_n_similar,1,8,0.0,0.0,0.0,1,2026-12-17,fd4266810037
+excluded,Amapiano (control),deezer_fans,7,8,158.0,91.5,216.0,0,2026-12-17,fd4266810037
+excluded,Amapiano (control),lb_listeners,1,8,3.0,3.0,3.0,0,2026-12-17,fd4266810037
+excluded,Asian Underground,n_mb_tags,14,16,0.0,0.0,0.75,10,2026-12-17,fd4266810037
+excluded,Asian Underground,n_mb_genres,14,16,0.0,0.0,0.0,11,2026-12-17,fd4266810037
+excluded,Asian Underground,n_mb_relations,14,16,2.5,1.0,7.25,1,2026-12-17,fd4266810037
+excluded,Asian Underground,n_wd_statements,3,16,31.0,28.0,39.5,0,2026-12-17,fd4266810037
+excluded,Asian Underground,n_wiki_langs,3,16,9.0,4.5,11.0,1,2026-12-17,fd4266810037
+excluded,Asian Underground,lb_n_similar,14,16,9.0,0.0,11.0,6,2026-12-17,fd4266810037
+excluded,Asian Underground,deezer_fans,7,16,560.0,52.0,917.0,0,2026-12-17,fd4266810037
+excluded,Asian Underground,lb_listeners,14,16,334.0,239.5,948.0,0,2026-12-17,fd4266810037
+excluded,Kyiv techno/rave,n_mb_tags,0,13,,,,0,2026-12-17,fd4266810037
+excluded,Kyiv techno/rave,n_mb_genres,0,13,,,,0,2026-12-17,fd4266810037
+excluded,Kyiv techno/rave,n_mb_relations,0,13,,,,0,2026-12-17,fd4266810037
+excluded,Kyiv techno/rave,n_wd_statements,0,13,,,,0,2026-12-17,fd4266810037
+excluded,Kyiv techno/rave,n_wiki_langs,0,13,,,,0,2026-12-17,fd4266810037
+excluded,Kyiv techno/rave,lb_n_similar,0,13,,,,0,2026-12-17,fd4266810037
+excluded,Kyiv techno/rave,deezer_fans,1,13,20.0,20.0,20.0,0,2026-12-17,fd4266810037
+excluded,Kyiv techno/rave,lb_listeners,0,13,,,,0,2026-12-17,fd4266810037
+excluded,Mahraganat,n_mb_tags,0,20,,,,0,2026-12-17,fd4266810037
+excluded,Mahraganat,n_mb_genres,0,20,,,,0,2026-12-17,fd4266810037
+excluded,Mahraganat,n_mb_relations,0,20,,,,0,2026-12-17,fd4266810037
+excluded,Mahraganat,n_wd_statements,0,20,,,,0,2026-12-17,fd4266810037
+excluded,Mahraganat,n_wiki_langs,0,20,,,,0,2026-12-17,fd4266810037
+excluded,Mahraganat,lb_n_similar,0,20,,,,0,2026-12-17,fd4266810037
+excluded,Mahraganat,deezer_fans,0,20,,,,0,2026-12-17,fd4266810037
+excluded,Mahraganat,lb_listeners,0,20,,,,0,2026-12-17,fd4266810037
+excluded,Neoperreo,n_mb_tags,8,34,0.5,0.0,3.25,4,2026-12-17,fd4266810037
+excluded,Neoperreo,n_mb_genres,8,34,0.5,0.0,2.25,4,2026-12-17,fd4266810037
+excluded,Neoperreo,n_mb_relations,8,34,12.0,8.25,16.5,0,2026-12-17,fd4266810037
+excluded,Neoperreo,n_wd_statements,5,34,40.0,34.0,80.0,0,2026-12-17,fd4266810037
+excluded,Neoperreo,n_wiki_langs,5,34,8.0,2.0,15.0,1,2026-12-17,fd4266810037
+excluded,Neoperreo,lb_n_similar,8,34,1.0,0.0,21.5,4,2026-12-17,fd4266810037
+excluded,Neoperreo,deezer_fans,13,34,5972.0,792.0,13022.0,0,2026-12-17,fd4266810037
+excluded,Neoperreo,lb_listeners,8,34,413.5,241.0,1574.5,0,2026-12-17,fd4266810037
+confirmed,Amapiano (control),n_mb_tags,32,32,0.0,0.0,0.25,24,2026-12-17,fd4266810037
+confirmed,Amapiano (control),n_mb_genres,32,32,0.0,0.0,0.25,24,2026-12-17,fd4266810037
+confirmed,Amapiano (control),n_mb_relations,32,32,5.0,2.0,7.25,2,2026-12-17,fd4266810037
+confirmed,Amapiano (control),n_wd_statements,8,32,21.0,16.25,32.5,0,2026-12-17,fd4266810037
+confirmed,Amapiano (control),n_wiki_langs,8,32,3.5,2.0,6.25,0,2026-12-17,fd4266810037
+confirmed,Amapiano (control),lb_n_similar,32,32,0.0,0.0,0.0,28,2026-12-17,fd4266810037
+confirmed,Amapiano (control),deezer_fans,32,32,19439.0,3274.5,41238.75,0,2026-12-17,fd4266810037
+confirmed,Amapiano (control),lb_listeners,31,32,147.0,99.0,256.0,0,2026-12-17,fd4266810037
+confirmed,Asian Underground,n_mb_tags,29,29,1.0,0.0,5.0,14,2026-12-17,fd4266810037
+confirmed,Asian Underground,n_mb_genres,29,29,0.0,0.0,3.0,17,2026-12-17,fd4266810037
+confirmed,Asian Underground,n_mb_relations,29,29,9.0,3.0,20.0,0,2026-12-17,fd4266810037
+confirmed,Asian Underground,n_wd_statements,17,29,49.0,19.0,72.0,0,2026-12-17,fd4266810037
+confirmed,Asian Underground,n_wiki_langs,17,29,9.0,2.0,15.0,1,2026-12-17,fd4266810037
+confirmed,Asian Underground,lb_n_similar,29,29,46.0,11.0,100.0,4,2026-12-17,fd4266810037
+confirmed,Asian Underground,deezer_fans,19,29,5503.0,522.0,16245.0,0,2026-12-17,fd4266810037
+confirmed,Asian Underground,lb_listeners,29,29,3804.0,999.0,16657.0,0,2026-12-17,fd4266810037
+confirmed,Kyiv techno/rave,n_mb_tags,25,25,0.0,0.0,0.0,21,2026-12-17,fd4266810037
+confirmed,Kyiv techno/rave,n_mb_genres,25,25,0.0,0.0,0.0,21,2026-12-17,fd4266810037
+confirmed,Kyiv techno/rave,n_mb_relations,25,25,5.0,4.0,7.0,0,2026-12-17,fd4266810037
+confirmed,Kyiv techno/rave,n_wd_statements,0,25,,,,0,2026-12-17,fd4266810037
+confirmed,Kyiv techno/rave,n_wiki_langs,0,25,,,,0,2026-12-17,fd4266810037
+confirmed,Kyiv techno/rave,lb_n_similar,25,25,0.0,0.0,0.0,22,2026-12-17,fd4266810037
+confirmed,Kyiv techno/rave,deezer_fans,12,25,62.5,30.75,265.75,1,2026-12-17,fd4266810037
+confirmed,Kyiv techno/rave,lb_listeners,24,25,9.5,4.0,61.5,0,2026-12-17,fd4266810037
+confirmed,Mahraganat,n_mb_tags,4,4,0.0,0.0,0.0,4,2026-12-17,fd4266810037
+confirmed,Mahraganat,n_mb_genres,4,4,0.0,0.0,0.0,4,2026-12-17,fd4266810037
+confirmed,Mahraganat,n_mb_relations,4,4,6.0,4.75,8.75,0,2026-12-17,fd4266810037
+confirmed,Mahraganat,n_wd_statements,1,4,49.0,49.0,49.0,0,2026-12-17,fd4266810037
+confirmed,Mahraganat,n_wiki_langs,1,4,16.0,16.0,16.0,0,2026-12-17,fd4266810037
+confirmed,Mahraganat,lb_n_similar,4,4,0.0,0.0,0.25,3,2026-12-17,fd4266810037
+confirmed,Mahraganat,deezer_fans,4,4,235905.5,115893.0,367888.75,0,2026-12-17,fd4266810037
+confirmed,Mahraganat,lb_listeners,4,4,185.0,108.75,291.0,0,2026-12-17,fd4266810037
+confirmed,Neoperreo,n_mb_tags,23,23,0.0,0.0,3.5,14,2026-12-17,fd4266810037
+confirmed,Neoperreo,n_mb_genres,23,23,0.0,0.0,3.5,14,2026-12-17,fd4266810037
+confirmed,Neoperreo,n_mb_relations,23,23,10.0,5.0,15.0,0,2026-12-17,fd4266810037
+confirmed,Neoperreo,n_wd_statements,8,23,29.0,23.25,57.25,0,2026-12-17,fd4266810037
+confirmed,Neoperreo,n_wiki_langs,8,23,4.0,2.0,7.75,0,2026-12-17,fd4266810037
+confirmed,Neoperreo,lb_n_similar,23,23,4.0,0.0,32.0,7,2026-12-17,fd4266810037
+confirmed,Neoperreo,deezer_fans,23,23,838.0,371.5,3461.5,0,2026-12-17,fd4266810037
+confirmed,Neoperreo,lb_listeners,23,23,401.0,119.0,918.5,0,2026-12-17,fd4266810037

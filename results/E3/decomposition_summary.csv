@@ -1,0 +1,31 @@
+gold,k,case,A no labels,B source OOV,C gold not in target vocabulary,D mapping miss,E hit
+any,1,Amapiano (control),17,48,2,0,1
+any,1,Asian Underground,5,5,5,5,6
+any,1,Kyiv techno/rave (Ukrainian artists only),7,5,0,0,3
+any,1,Mahraganat,11,7,0,0,0
+any,1,Neoperreo,8,17,2,1,8
+any,5,Amapiano (control),17,48,2,0,1
+any,5,Asian Underground,5,5,5,4,7
+any,5,Kyiv techno/rave (Ukrainian artists only),7,5,0,0,3
+any,5,Mahraganat,11,7,0,0,0
+any,5,Neoperreo,8,17,2,1,8
+any,10,Amapiano (control),17,48,2,0,1
+any,10,Asian Underground,5,5,5,3,8
+any,10,Kyiv techno/rave (Ukrainian artists only),7,5,0,0,3
+any,10,Mahraganat,11,7,0,0,0
+any,10,Neoperreo,8,17,2,0,9
+relevant,1,Amapiano (control),17,48,3,0,0
+relevant,1,Asian Underground,5,5,12,3,1
+relevant,1,Kyiv techno/rave (Ukrainian artists only),7,5,1,2,0
+relevant,1,Mahraganat,11,7,0,0,0
+relevant,1,Neoperreo,8,17,8,2,1
+relevant,5,Amapiano (control),17,48,3,0,0
+relevant,5,Asian Underground,5,5,12,3,1
+relevant,5,Kyiv techno/rave (Ukrainian artists only),7,5,1,1,1
+relevant,5,Mahraganat,11,7,0,0,0
+relevant,5,Neoperreo,8,17,8,2,1
+relevant,10,Amapiano (control),17,48,3,0,0
+relevant,10,Asian Underground,5,5,12,3,1
+relevant,10,Kyiv techno/rave (Ukrainian artists only),7,5,1,0,2
+relevant,10,Mahraganat,11,7,0,0,0
+relevant,10,Neoperreo,8,17,8,1,2

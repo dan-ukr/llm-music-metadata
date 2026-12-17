@@ -1,0 +1,770 @@
+artist_id,name,scene,admitted,source_key,source_kind,detail,url
+AMA-001,2Point1,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-001,2Point1,Amapiano,True,press:Music In Africa,press,A09,https://www.musicinafrica.net/node/358112
+AMA-001,2Point1,Amapiano,True,press:Sowetan,press,web:,https://www.sowetanlive.co.za/s-mag/culture/2023-11-22-2point1-amapiano-duo-say-winning-two-samas-is-surreal/
+AMA-002,2wobunnies,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Ultra South Africa (mentions artist),
+AMA-002,2wobunnies,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-003,Aymos,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Aymos (mentions artist),
+AMA-003,Aymos,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-003,Aymos,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-003,Aymos,Amapiano,True,press:OkayAfrica,press,A07,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-004,Babalwa M,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: A*Pop (mentions artist),
+AMA-004,Babalwa M,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-004,Babalwa M,Amapiano,True,press:OkayAfrica,press,A07,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-005,Bassie,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Izenzo (song) (mentions artist),
+AMA-005,Bassie,Amapiano,True,event:Amapiano Festival Kempton Park,event,"line-up: Amapiano Festival, Kempton Park, 9 May 2026",
+AMA-005,Bassie,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-005,Bassie,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-006,Busta 929,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Mr JazziQ (mentions artist),
+AMA-006,Busta 929,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-007,Ceeka RSA,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Mnike (mentions artist),
+AMA-007,Ceeka RSA,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-008,Ch'cco,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Kesivan Naidoo (mentions artist),
+AMA-008,Ch'cco,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-008,Ch'cco,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-009,Costa Titch,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Costa Titch (mentions artist),
+AMA-009,Costa Titch,Amapiano,True,press:Briefly,press,web:,https://briefly.co.za/people/213068-dancing-costa-titch-streets-los-angeles-sa-dancer-pops-amapiano-la
+AMA-009,Costa Titch,Amapiano,True,press:The Star Kenya,press,web:,https://www.the-star.co.ke/news/2023-03-13-fans-mourn-amapiano-star-costa-titch
+AMA-010,Cyfred,Amapiano,True,press:The Beat 103.6 London,press,web:,https://thebeat1036.com/inside-amapiano-with-cyfred-taking-south-africas-sound-global
+AMA-010,Cyfred,Amapiano,True,press:The Yanos Mag,press,web:,https://theyanos.co.za/2023/08/5-things-you-probably-didnt-know-about-cyfred
+AMA-011,Daliwonga,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: I Am the King of Amapiano: Sweet & Dust (mentions artist),
+AMA-011,Daliwonga,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-011,Daliwonga,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-012,DBN Gogo,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: DBN Gogo (mentions artist),
+AMA-012,DBN Gogo,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-012,DBN Gogo,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-013,De Mthuda,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: De Mthuda (mentions artist),
+AMA-013,De Mthuda,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-013,De Mthuda,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-014,DJ Jaivane,Amapiano,True,press:News24 Drum,press,web:,https://www.news24.com/drum/celebs/amapiano-djs-stokie-and-jaivane-on-how-they-pioneered-the-sound-20191101
+AMA-014,DJ Jaivane,Amapiano,True,press:OkayAfrica,press,A07,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-014,DJ Jaivane,Amapiano,True,press:TimesLive,press,web:,https://www.timeslive.co.za/tshisa-live/tshisa-live/2025-07-31-dj-jaivane-vows-to-pay-royalties-owed-to-artists-ngisayo-bhadala-amajitaa/
+AMA-015,DJ Maphorisa,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: DJ Maphorisa,
+AMA-015,DJ Maphorisa,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-015,DJ Maphorisa,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-016,DJ Stokie,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: DJ Stokie (mentions artist),
+AMA-016,DJ Stokie,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-016,DJ Stokie,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-017,DJ Tshegu,Amapiano,True,press:EDM.com,press,web:,https://edm.com/features/10-amapiano-djs-you-need-to-have-on-your-radar/
+AMA-017,DJ Tshegu,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-017,DJ Tshegu,Amapiano,True,press:Sowetan,press,web:,https://www.sowetan.co.za/s-mag/culture/2026-02-05-dj-tshegu-to-rock-south-koreans-next-week/
+AMA-017,DJ Tshegu,Amapiano,True,press:The Yanos Mag,press,web:,https://theyanos.co.za/2024/11/dj-tshegu-to-headline-afro-nations-amapiano-stage-in-europe
+AMA-018,Dlala Thukzin,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Dlala Thukzin,
+AMA-018,Dlala Thukzin,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-018,Dlala Thukzin,Amapiano,True,press:Music In Africa,press,A09,https://www.musicinafrica.net/node/358112
+AMA-019,Felo Le Tee,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Young Stunna (mentions artist),
+AMA-019,Felo Le Tee,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-019,Felo Le Tee,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-020,Focalistic,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Focalistic (mentions artist),
+AMA-020,Focalistic,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-020,Focalistic,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-020,Focalistic,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-021,Gaba Cannal,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Gaba Cannal (mentions artist),
+AMA-021,Gaba Cannal,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-022,HarryCane,Amapiano,True,press:Mmegi,press,web:,https://mmegi.bw/lifestyle/harrycane-latimmy-drop-amapiano-ep/news
+AMA-022,HarryCane,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-022,HarryCane,Amapiano,True,press:The Yanos Mag,press,web:,https://theyanos.co.za/2023/08/latimmy-and-harrycane-drop-much-anticipated-amapiano-ep
+AMA-023,Juls,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Juls,
+AMA-023,Juls,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-024,Kabza De Small,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Kabza de Small,
+AMA-024,Kabza De Small,Amapiano,True,Wikipedia,Wikipedia,fr.wikipedia: Kabza De Small,
+AMA-024,Kabza De Small,Amapiano,True,event:Amapiano Music Festival Windhoek,event,"line-up: Amapiano Music Festival, Windhoek",
+AMA-024,Kabza De Small,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-024,Kabza De Small,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-024,Kabza De Small,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-024,Kabza De Small,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-024,Kabza De Small,Amapiano,True,press:OkayAfrica,press,A07,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-025,Kamo Mphela,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Kamo Mphela (mentions artist),
+AMA-025,Kamo Mphela,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-026,Kelvin Momo,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: I Am the King of Amapiano: Sweet & Dust (mentions artist),
+AMA-026,Kelvin Momo,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-026,Kelvin Momo,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-026,Kelvin Momo,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-026,Kelvin Momo,Amapiano,True,press:Music In Africa,press,A09,https://www.musicinafrica.net/node/358112
+AMA-026,Kelvin Momo,Amapiano,True,press:OkayAfrica,press,A07,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-027,Khalil Harrison,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Kamo Mphela (mentions artist),
+AMA-027,Khalil Harrison,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-028,King Monada,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: No Ties (Tshego song) (mentions artist),
+AMA-028,King Monada,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-029,KMAT,Amapiano,True,press:OkayAfrica,press,A07,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-029,KMAT,Amapiano,True,press:Sowetan,press,web:,https://www.sowetan.co.za/s-mag/culture/2023-02-03-future-looks-luminous-for-rising-kmat/
+AMA-029,KMAT,Amapiano,True,press:The Yanos Mag,press,web:,https://theyanos.co.za/2023/02/5-things-you-should-know-about-kmat-dj
+AMA-030,Kwiish SA,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-030,Kwiish SA,Amapiano,True,press:Red Bull,press,web:,https://www.redbull.com/za-en/KwiishSA-Rings-the-Gong
+AMA-030,Kwiish SA,Amapiano,True,press:Sowetan,press,web:,https://www.sowetanlive.co.za/s-mag/2019-07-17-amapiano-why-this-township-sound-is-here-to-stay/
+AMA-031,Lady Amar,Amapiano,True,press:Gagasi FM,press,web:,https://gagasiworld.co.za/lady-amar-releases-her-new-single-emuva-after-hamba-juba-success/
+AMA-031,Lady Amar,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-031,Lady Amar,Amapiano,True,press:The Yanos Mag,press,web:,https://theyanos.co.za/2023/04/5-things-you-should-know-about-lady-amar
+AMA-032,Major League DJz,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Nkosazana Daughter (mentions artist),
+AMA-032,Major League DJz,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-033,Mas Musiq,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Aymos (mentions artist),
+AMA-033,Mas Musiq,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-033,Mas Musiq,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-033,Mas Musiq,Amapiano,True,press:OkayAfrica,press,A07,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-034,MaWhoo,Amapiano,True,press:Briefly,press,web:,https://briefly.co.za/entertainment/celebrities/217720-amapiano-vocalist-mawhoo-drop-song-bengicela-friday-sa-reacts-t-wait-chomi
+AMA-034,MaWhoo,Amapiano,True,press:IOL,press,web:,https://sundaytribune.co.za/news/2026-01-02-amapiano-star-mawhoo-targeted-in-alleged-racial-attack-misses-major-sun-city-new-years-eve-gig/
+AMA-034,MaWhoo,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-035,Megadrumz,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-035,Megadrumz,Amapiano,True,press:Sowetan,press,web:,https://www.sowetan.co.za/s-mag/culture/2023-12-07-megadrumz-happy-to-see-fans-dancing-to-their-beat/
+AMA-035,Megadrumz,Amapiano,True,press:The Yanos Mag,press,web:,https://theyanos.co.za/2023/09/megadrumz-lady-dus-single-tjina-dominates-tik-tok-dance-challenges
+AMA-036,Mellow,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Amapiano (mentions artist),
+AMA-036,Mellow,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-036,Mellow,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-037,MFR Souls,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: MFR Souls (mentions artist),
+AMA-037,MFR Souls,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-037,MFR Souls,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-037,MFR Souls,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-037,MFR Souls,Amapiano,True,press:OkayAfrica,press,A07,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-038,Mr JazziQ,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Mr JazziQ (mentions artist),
+AMA-038,Mr JazziQ,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-039,Mr Pilato,Amapiano,True,press:Capital FM Kenya,press,web:,https://capitalfm.africa/biri-marung-hitmaker-mr-pilato-unveils-new-sizzling-single-telephone/
+AMA-039,Mr Pilato,Amapiano,True,press:The Yanos Mag,press,web:,https://theyanos.co.za/2024/11/mr-pilato-release-highly-anticipated-single-biri-marung-ft-ego-slimflow-tebogo-g-mashego-sje-konka-focalistic-dj-maphorisa-scotts-maphuma
+AMA-040,Murumba Pitch,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Mr JazziQ (mentions artist),
+AMA-040,Murumba Pitch,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-041,Myztro,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: DJ Maphorisa (mentions artist),
+AMA-041,Myztro,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-041,Myztro,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-042,Ntate Stunna,Amapiano,True,press:Music In Africa,press,A09,https://www.musicinafrica.net/node/358112
+AMA-042,Ntate Stunna,Amapiano,True,press:OkayAfrica,press,web:,https://okayafrica.com/amp/amapiano-songs-music-best-2659749374
+AMA-043,Oscar Mbo,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Oscar Mbo (mentions artist),
+AMA-043,Oscar Mbo,Amapiano,True,press:The Yanos Mag,press,web:,https://theyanos.co.za/2021/05/oscar-mbo-responds-to-sizwe-dhlomos-top-3-amapiano-producers
+AMA-044,Oskido,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Oskido (mentions artist),
+AMA-044,Oskido,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-045,Pabi Cooper,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-045,Pabi Cooper,Amapiano,True,press:OkayAfrica,press,A07,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-046,Pcee,Amapiano,True,press:Briefly,press,web:,https://briefly.co.za/entertainment/celebrities/213950-uncle-waffles-spotlight-pcee-breaks-silence-amapiano-exploitation
+AMA-046,Pcee,Amapiano,True,press:IOL,press,web:,https://themercury.co.za/entertainment/celebrity-news/2025-04-15-pcee-sounds-the-alarm-amapianos-exploitation-exposed-is-he-ready-to-walk-away/
+AMA-046,Pcee,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-047,Royal Musiq,Amapiano,True,press:Afrocritik,press,web:,https://afrocritik.com/uncle-waffles-royal-musiq-4-da-streets-review/
+AMA-047,Royal Musiq,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-047,Royal Musiq,Amapiano,True,press:New Times Rwanda,press,web:,https://www.newtimes.co.rw/article/36369/entertainment/music/amapiano-takes-kigali-five-south-african-acts-to-watch-this-summer/amp
+AMA-048,Sam Deep,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Nia Pearl (mentions artist),
+AMA-048,Sam Deep,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-049,Samthing Soweto,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: DJ Maphorisa (mentions artist),
+AMA-049,Samthing Soweto,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-050,Scorpion Kings,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Kabza de Small (mentions artist),
+AMA-050,Scorpion Kings,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-051,Scotts Maphuma,Amapiano,True,press:Briefly,press,web:,https://briefly.co.za/entertainment/celebrities/219110-scotts-maphuma-drops-catchy-afrikaans-freestyle-amapiano-beat/
+AMA-051,Scotts Maphuma,Amapiano,True,press:IOL,press,web:,https://pretorianews.co.za/entertainment/music/local/2024-12-20-scotts-maphuma-the-next-big-thing-in-amapiano-music/
+AMA-051,Scotts Maphuma,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-052,Semi Tee,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: 27th Annual South African Music Awards (mentions artist),
+AMA-052,Semi Tee,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-052,Semi Tee,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-053,Sfarzo Rtee,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-053,Sfarzo Rtee,Amapiano,True,press:OkayAfrica,press,web:,https://www.okayafrica.com/the-top-amapiano-songs-to-stream-right-now-october-2025-edition/1415813
+AMA-053,Sfarzo Rtee,Amapiano,True,press:The Yanos Mag,press,web:,https://theyanos.co.za/2023/08/5-things-you-probably-didnt-know-about-amapiano-star-sfarzo-rtee
+AMA-054,Sha Sha,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Sha Sha (singer) (mentions artist),
+AMA-054,Sha Sha,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-054,Sha Sha,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-055,Shakes,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: DBN Gogo (mentions artist),
+AMA-055,Shakes,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-055,Shakes,Amapiano,True,press:OkayAfrica,press,A07,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-056,Shaunmusiq,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-056,Shaunmusiq,Amapiano,True,press:The Yanos Mag,press,web:,https://theyanos.co.za/2025/02/shaunmusiq-myztro-unveil-tracklist-for-upcoming-ep-yini-ngathi
+AMA-057,Sho Madjozi,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Sho Madjozi (mentions artist),
+AMA-057,Sho Madjozi,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-058,Soweto's Finest,Amapiano,True,press:Afroconex,press,web:,https://www.afroconex.online/post/tom-london-of-soweto-s-finest-talks-isbhujwa-and-it-s-influence-on-amapiano
+AMA-058,Soweto's Finest,Amapiano,True,press:Music In Africa,press,A06,https://musicinafrica.net/node/111988
+AMA-058,Soweto's Finest,Amapiano,True,press:OkayAfrica,press,web:,https://www.okayafrica.com/the-10-best-amapiano-songs-of-2019/155496
+AMA-059,Stixx,Amapiano,True,press:OkayAfrica,press,web:,https://www.okayafrica.com/the-top-amapiano-songs-to-stream-right-now-october-2025-edition/1415813
+AMA-059,Stixx,Amapiano,True,press:The Yanos Mag,press,web:,https://theyanos.co.za/2024/03/stixx-sets-the-stage-2024-promises-monumental-success-for-the-rising-amapiano-sensation
+AMA-060,TeepeeMassoxs,Amapiano,True,press:Music In Africa,press,A09,https://www.musicinafrica.net/node/358112
+AMA-060,TeepeeMassoxs,Amapiano,True,press:OkayAfrica,press,web:,https://okayafrica.com/amp/amapiano-songs-music-best-2659749374
+AMA-061,TitoM,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Tshwala Bam (mentions artist),
+AMA-061,TitoM,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-062,TNK MusiQ,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: DBN Gogo (mentions artist),
+AMA-062,TNK MusiQ,Amapiano,True,press:Mail & Guardian,press,web:,https://www.pressreader.com/south-africa/mail-guardian/20220916/281908776995043
+AMA-062,TNK MusiQ,Amapiano,True,press:The Yanos Mag,press,web:,https://theyanos.co.za/2024/10/tnk-musiq-unveils-tracklist-for-upcoming-album-ask-receive-2
+AMA-063,Tyler ICU,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Mnike (mentions artist),
+AMA-063,Tyler ICU,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-063,Tyler ICU,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-063,Tyler ICU,Amapiano,True,press:OkayAfrica,press,A07,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-064,uLazi,Amapiano,True,press:IOL,press,web:,https://thepost.co.za/entertainment/music/local/2021-11-30-3-producers-and-djs-who-are-taking-amapiano-to-the-world
+AMA-064,uLazi,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-064,uLazi,Amapiano,True,press:The Yanos Mag,press,web:,https://theyanos.co.za/2023/08/ulazi-opens-up-about-hit-song-ulazi-by-jazziq-which-was-named-after-him
+AMA-065,Uncle Waffles,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Uncle Waffles,
+AMA-065,Uncle Waffles,Amapiano,True,Wikipedia,Wikipedia,es.wikipedia: Uncle Waffles,
+AMA-065,Uncle Waffles,Amapiano,True,Wikipedia,Wikipedia,fr.wikipedia: Uncle Waffles,
+AMA-065,Uncle Waffles,Amapiano,True,press:Music In Africa,press,A04,https://www.musicinafrica.net/node/259204
+AMA-065,Uncle Waffles,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-066,Vigro Deep,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Vigro Deep (mentions artist),
+AMA-066,Vigro Deep,Amapiano,True,press:OkayAfrica,press,web:,https://www.okayafrica.com/vigro-deeps-experimental-strain-of-amapiano-is-boundless/187628
+AMA-066,Vigro Deep,Amapiano,True,press:Pan African Music,press,web:,https://pan-african-music.com/en/vigro-deep-amapianos-big-picture/
+AMA-067,Young Stunna,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Young Stunna (mentions artist),
+AMA-067,Young Stunna,Amapiano,True,press:Gray Area,press,A03,https://grayarea.co/magazine/dive-into-amapiano-with-these-15-essential-tracks
+AMA-068,Zee Nxumalo,Amapiano,True,Wikipedia,Wikipedia,en.wikipedia: Dlala Thukzin (mentions artist),
+AMA-068,Zee Nxumalo,Amapiano,True,press:Music In Africa,press,A05,https://www.musicinafrica.net/node/312242
+AMA-068,Zee Nxumalo,Amapiano,True,press:Music In Africa,press,A09,https://www.musicinafrica.net/node/358112
+AMA-068,Zee Nxumalo,Amapiano,True,press:OkayAfrica,press,A07,https://www.okayafrica.com/amapiano-songs-2024-so-far/
+AMA-X02,DJ Stoks,Amapiano,False,press:Music In Africa,press,A09,https://www.musicinafrica.net/node/358112
+AMA-X06,SLY.,Amapiano,False,Wikipedia,Wikipedia,en.wikipedia: Honorebel (mentions artist),
+ASI-001,4 Hero,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: Nitin Sawhney (mentions artist),
+ASI-001,4 Hero,Asian Underground,True,label:Outcaste,label,U10,https://mail.45worlds.com/cdalbum/cd/caste32cd
+ASI-002,A. R. Rahman,Asian Underground,True,Anokha,Anokha,U01,https://uk.rarevinyl.com/fr/products/talvin-singh-soundz-of-the-asian-undergroun
+ASI-002,A. R. Rahman,Asian Underground,True,Wikipedia,Wikipedia,fr.wikipedia: Allah Rakha Rahman,
+ASI-002,A. R. Rahman,Asian Underground,True,label:Nasha,label,release on Nasha Records,
+ASI-002,A. R. Rahman,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-002,A. R. Rahman,Asian Underground,True,label:Outcaste,label,release on Outcaste Records Ltd.,
+ASI-003,Amar,Asian Underground,True,Anokha,Anokha,U01,https://uk.rarevinyl.com/fr/products/talvin-singh-soundz-of-the-asian-undergroun
+ASI-003,Amar,Asian Underground,True,Anokha,Anokha,release on Anokha,
+ASI-003,Amar,Asian Underground,True,Wikipedia,Wikipedia,ar.wikipedia: أمار,
+ASI-003,Amar,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: Amar (British singer),
+ASI-003,Amar,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-004,Ananda Shankar,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: State of Bengal (mentions artist),
+ASI-004,Ananda Shankar,Asian Underground,True,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-004,Ananda Shankar,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-004,Ananda Shankar,Asian Underground,True,label:Outcaste,label,release on Outcaste Records,
+ASI-005,Apache Indian,Asian Underground,True,Wikipedia,Wikipedia,U07,https://en.wikipedia.org/wiki/Asian_Underground
+ASI-005,Apache Indian,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-006,Asian Dub Foundation,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: Asian Dub Foundation,
+ASI-006,Asian Dub Foundation,Asian Underground,True,Wikipedia,Wikipedia,es.wikipedia: Asian Dub Foundation,
+ASI-006,Asian Dub Foundation,Asian Underground,True,Wikipedia,Wikipedia,fr.wikipedia: Asian Dub Foundation,
+ASI-006,Asian Dub Foundation,Asian Underground,True,Wikipedia,Wikipedia,ru.wikipedia: Asian Dub Foundation,
+ASI-006,Asian Dub Foundation,Asian Underground,True,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-006,Asian Dub Foundation,Asian Underground,True,label:Nation,label,release on Nation,
+ASI-006,Asian Dub Foundation,Asian Underground,True,label:Nation,label,release on Nation Records,
+ASI-007,Badmarsh,Asian Underground,True,Swaraj,Swaraj,U08,https://popmatters.com/various-swaraj-2496140479.html
+ASI-007,Badmarsh,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: Badmarsh & Shri,
+ASI-007,Badmarsh,Asian Underground,True,label:Outcaste,label,U10,https://mail.45worlds.com/cdalbum/cd/caste32cd
+ASI-007,Badmarsh,Asian Underground,True,label:Outcaste,label,U11,https://www.forcedexposure.com/CATALOG/CASTE.037CD.html
+ASI-007,Badmarsh,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-007,Badmarsh,Asian Underground,True,label:Outcaste,label,release on Outcaste Records,
+ASI-007,Badmarsh,Asian Underground,True,label:Outcaste,label,release on Outcaste Records Ltd.,
+ASI-007,Badmarsh,Asian Underground,True,label:Outcaste,label,"release on Outcaste Records, Tommy Boy",
+ASI-007,Badmarsh,Asian Underground,True,label:Outcaste,label,"release on Outcaste Records, [PIAS]",
+ASI-008,Bandish Projekt,Asian Underground,True,Wikipedia,Wikipedia,web:,https://en.wikipedia.org/wiki/Bandish_Projekt
+ASI-008,Bandish Projekt,Asian Underground,True,label:Bheja Fry,label,U09,https://bhejafryrecords.bandcamp.com/album/bandish-projekt-ab-na-jagao-feat-vidh
+ASI-008,Bandish Projekt,Asian Underground,True,label:Bheja Fry,label,release on Bheja Fry Records,
+ASI-008,Bandish Projekt,Asian Underground,True,label:Bheja Fry,label,release on Bheja Fry Records / Azadi Records,
+ASI-009,Black Star Liner,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: Black Star Liner,
+ASI-009,Black Star Liner,Asian Underground,True,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-009,Black Star Liner,Asian Underground,True,label:Outcaste,label,release on Outcaste Records,
+ASI-010,DJ Vix,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: UK Asian Music Awards (mentions artist),
+ASI-010,DJ Vix,Asian Underground,True,label:Outcaste,label,U10,https://mail.45worlds.com/cdalbum/cd/caste32cd
+ASI-010,DJ Vix,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-010,DJ Vix,Asian Underground,True,label:Outcaste,label,"release on Outcaste Records, Outcaste Records",
+ASI-011,Dum Dum Project,Asian Underground,True,Swaraj,Swaraj,U08,https://popmatters.com/various-swaraj-2496140479.html
+ASI-011,Dum Dum Project,Asian Underground,True,label:Outcaste,label,U10,https://mail.45worlds.com/cdalbum/cd/caste32cd
+ASI-011,Dum Dum Project,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-011,Dum Dum Project,Asian Underground,True,label:Outcaste,label,"release on Outcaste Records, Outcaste Records",
+ASI-012,Equal I,Asian Underground,True,Anokha,Anokha,U01,https://uk.rarevinyl.com/fr/products/talvin-singh-soundz-of-the-asian-undergroun
+ASI-012,Equal I,Asian Underground,True,Anokha,Anokha,release on Anokha,
+ASI-012,Equal I,Asian Underground,True,label:Nasha,label,release on Nasha Records,
+ASI-013,Fun-Da-Mental,Asian Underground,True,Swaraj,Swaraj,U08,https://popmatters.com/various-swaraj-2496140479.html
+ASI-013,Fun-Da-Mental,Asian Underground,True,Wikipedia,Wikipedia,de.wikipedia: Fun-Da-Mental,
+ASI-013,Fun-Da-Mental,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: Fun-Da-Mental,
+ASI-013,Fun-Da-Mental,Asian Underground,True,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-013,Fun-Da-Mental,Asian Underground,True,label:Nation,label,release on Nation,
+ASI-013,Fun-Da-Mental,Asian Underground,True,label:Nation,label,release on Nation Records,
+ASI-014,Future Soundz of India,Asian Underground,True,Anokha,Anokha,U01,https://uk.rarevinyl.com/fr/products/talvin-singh-soundz-of-the-asian-undergroun
+ASI-014,Future Soundz of India,Asian Underground,True,label:Omni,label,release on Omni Records,
+ASI-015,Jay Sean,Asian Underground,True,Wikipedia,Wikipedia,U07,https://en.wikipedia.org/wiki/Asian_Underground
+ASI-015,Jay Sean,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: Jay Sean,
+ASI-015,Jay Sean,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-015,Jay Sean,Asian Underground,True,label:Outcaste,label,"release on Outcaste Records, Outcaste Records",
+ASI-016,Joi,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: Joi (band),
+ASI-016,Joi,Asian Underground,True,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-016,Joi,Asian Underground,True,label:Nation,label,release on Nation Records,
+ASI-017,Juttla,Asian Underground,True,Swaraj,Swaraj,U08,https://popmatters.com/various-swaraj-2496140479.html
+ASI-017,Juttla,Asian Underground,True,Wikipedia,Wikipedia,web:,https://en.wikipedia.org/wiki/Asian_Underground
+ASI-017,Juttla,Asian Underground,True,label:Nation,label,release on Nation Records,
+ASI-018,Kingsuk Biswas,Asian Underground,True,Anokha,Anokha,U01,https://uk.rarevinyl.com/fr/products/talvin-singh-soundz-of-the-asian-undergroun
+ASI-018,Kingsuk Biswas,Asian Underground,True,Anokha,Anokha,release on Anokha,
+ASI-018,Kingsuk Biswas,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: Anokha – Soundz of the Asian Underground (mentions artist),
+ASI-019,M.I.A.,Asian Underground,True,Wikipedia,Wikipedia,U07,https://en.wikipedia.org/wiki/Asian_Underground
+ASI-019,M.I.A.,Asian Underground,True,press:Hyphen Magazine,press,web:,https://hyphenmagazine.com/node/58699
+ASI-020,Mo Magic,Asian Underground,True,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-020,Mo Magic,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-020,Mo Magic,Asian Underground,True,label:Outcaste,label,release on Outcaste Records,
+ASI-020,Mo Magic,Asian Underground,True,label:Outcaste,label,"release on Zanfonia, Outcaste Records",
+ASI-021,Nitin Sawhney,Asian Underground,True,Swaraj,Swaraj,U08,https://popmatters.com/various-swaraj-2496140479.html
+ASI-021,Nitin Sawhney,Asian Underground,True,Wikipedia,Wikipedia,de.wikipedia: Nitin Sawhney,
+ASI-021,Nitin Sawhney,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: Nitin Sawhney,
+ASI-021,Nitin Sawhney,Asian Underground,True,Wikipedia,Wikipedia,es.wikipedia: Nitin Sawhney,
+ASI-021,Nitin Sawhney,Asian Underground,True,Wikipedia,Wikipedia,fr.wikipedia: Nitin Sawhney,
+ASI-021,Nitin Sawhney,Asian Underground,True,label:Outcaste,label,U10,https://mail.45worlds.com/cdalbum/cd/caste32cd
+ASI-021,Nitin Sawhney,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-021,Nitin Sawhney,Asian Underground,True,label:Outcaste,label,release on Outcaste Records,
+ASI-021,Nitin Sawhney,Asian Underground,True,label:Outcaste,label,release on Outcaste Records Ltd.,
+ASI-021,Nitin Sawhney,Asian Underground,True,label:Outcaste,label,"release on Zanfonia, Outcaste Records",
+ASI-022,Osmani Soundz,Asian Underground,True,Anokha,Anokha,U01,https://uk.rarevinyl.com/fr/products/talvin-singh-soundz-of-the-asian-undergroun
+ASI-022,Osmani Soundz,Asian Underground,True,label:Hundred Colours,label,release on Hundred Colors Music,
+ASI-022,Osmani Soundz,Asian Underground,True,label:Nasha,label,release on Nasha Records,
+ASI-022,Osmani Soundz,Asian Underground,True,label:Omni,label,release on Omni Records,
+ASI-023,Panjabi MC,Asian Underground,True,Wikipedia,Wikipedia,U07,https://en.wikipedia.org/wiki/Asian_Underground
+ASI-023,Panjabi MC,Asian Underground,True,label:Outcaste,label,U10,https://mail.45worlds.com/cdalbum/cd/caste32cd
+ASI-023,Panjabi MC,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-023,Panjabi MC,Asian Underground,True,label:Outcaste,label,"release on Outcaste Records, Outcaste Records",
+ASI-024,Ravi Harris And The Prophets,Asian Underground,True,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-024,Ravi Harris And The Prophets,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-025,Rishi Rich,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: Rishi Rich (mentions artist),
+ASI-025,Rishi Rich,Asian Underground,True,Wikipedia,Wikipedia,web:,https://en.wikipedia.org/wiki/Rishi_Rich
+ASI-025,Rishi Rich,Asian Underground,True,label:Outcaste,label,U10,https://mail.45worlds.com/cdalbum/cd/caste32cd
+ASI-025,Rishi Rich,Asian Underground,True,label:Outcaste,label,U11,https://www.forcedexposure.com/CATALOG/CASTE.037CD.html
+ASI-025,Rishi Rich,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-026,State of Bengal,Asian Underground,True,Anokha,Anokha,U01,https://uk.rarevinyl.com/fr/products/talvin-singh-soundz-of-the-asian-undergroun
+ASI-026,State of Bengal,Asian Underground,True,Swaraj,Swaraj,U08,https://popmatters.com/various-swaraj-2496140479.html
+ASI-026,State of Bengal,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: State of Bengal,
+ASI-026,State of Bengal,Asian Underground,True,Wikipedia,Wikipedia,fr.wikipedia: State of Bengal,
+ASI-026,State of Bengal,Asian Underground,True,Wikipedia,Wikipedia,ru.wikipedia: State of Bengal,
+ASI-026,State of Bengal,Asian Underground,True,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-026,State of Bengal,Asian Underground,True,label:Omni,label,release on Omni Records,
+ASI-027,Swami,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: Swami (band),
+ASI-027,Swami,Asian Underground,True,label:Nation,label,release on Nation Records,
+ASI-028,Talvin Singh,Asian Underground,True,Anokha,Anokha,U01,https://uk.rarevinyl.com/fr/products/talvin-singh-soundz-of-the-asian-undergroun
+ASI-028,Talvin Singh,Asian Underground,True,Anokha,Anokha,release on Anokha,
+ASI-028,Talvin Singh,Asian Underground,True,Wikipedia,Wikipedia,de.wikipedia: Talvin Singh,
+ASI-028,Talvin Singh,Asian Underground,True,Wikipedia,Wikipedia,en.wikipedia: Talvin Singh,
+ASI-028,Talvin Singh,Asian Underground,True,Wikipedia,Wikipedia,fr.wikipedia: Talvin Singh,
+ASI-028,Talvin Singh,Asian Underground,True,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-028,Talvin Singh,Asian Underground,True,label:Nation,label,release on Nation Records,
+ASI-028,Talvin Singh,Asian Underground,True,label:Omni,label,release on Omni Records,
+ASI-028,Talvin Singh,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-029,TJ Rehmi,Asian Underground,True,Swaraj,Swaraj,U08,https://popmatters.com/various-swaraj-2496140479.html
+ASI-029,TJ Rehmi,Asian Underground,True,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-029,TJ Rehmi,Asian Underground,True,label:Nation,label,release on Nation,
+ASI-029,TJ Rehmi,Asian Underground,True,label:Nation,label,release on Nation Records,
+ASI-029,TJ Rehmi,Asian Underground,True,label:Outcaste,label,release on Outcaste,
+ASI-030,Uzma,Asian Underground,True,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-030,Uzma,Asian Underground,True,label:Nation,label,release on Nation Records,
+ASI-X01,Bhangra Knights,Asian Underground,False,label:Outcaste,label,U10,https://mail.45worlds.com/cdalbum/cd/caste32cd
+ASI-X02,Cornershop,Asian Underground,False,Wikipedia,Wikipedia,U07,https://en.wikipedia.org/wiki/Asian_Underground
+ASI-X02,Cornershop,Asian Underground,False,Wikipedia,Wikipedia,en.wikipedia: Cornershop,
+ASI-X03,James Asher,Asian Underground,False,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-X04,Kwanzaa Posse,Asian Underground,False,label:Outcaste,label,U10,https://mail.45worlds.com/cdalbum/cd/caste32cd
+ASI-X04,Kwanzaa Posse,Asian Underground,False,label:Outcaste,label,release on Outcaste,
+ASI-X05,Lelonek,Asian Underground,False,Anokha,Anokha,U01,https://uk.rarevinyl.com/fr/products/talvin-singh-soundz-of-the-asian-undergroun
+ASI-X06,Maad Ethics,Asian Underground,False,Swaraj,Swaraj,U08,https://popmatters.com/various-swaraj-2496140479.html
+ASI-X07,Marco Polo Cecere,Asian Underground,False,label:Outcaste,label,U10,https://mail.45worlds.com/cdalbum/cd/caste32cd
+ASI-X07,Marco Polo Cecere,Asian Underground,False,label:Outcaste,label,release on Outcaste,
+ASI-X08,Mykel Angel,Asian Underground,False,label:Outcaste,label,U10,https://mail.45worlds.com/cdalbum/cd/caste32cd
+ASI-X08,Mykel Angel,Asian Underground,False,label:Outcaste,label,release on Outcaste,
+ASI-X08,Mykel Angel,Asian Underground,False,label:Outcaste,label,"release on Outcaste Records, Outcaste Records",
+ASI-X09,Orchestral World Groove,Asian Underground,False,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-X10,Shazia Manzoor,Asian Underground,False,label:Outcaste,label,U10,https://mail.45worlds.com/cdalbum/cd/caste32cd
+ASI-X10,Shazia Manzoor,Asian Underground,False,label:Outcaste,label,release on Outcaste,
+ASI-X10,Shazia Manzoor,Asian Underground,False,label:Outcaste,label,"release on Outcaste Records, Outcaste Records",
+ASI-X11,ShivaNova,Asian Underground,False,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-X12,Sister India,Asian Underground,False,comp:Rough Guide to the Asian Underground,comp,U05,https://cs.uwaterloo.ca/~dtompkin/music/disc/ROUGHGDE_ASU.html
+ASI-X13,The Milky Bar Kid,Asian Underground,False,Anokha,Anokha,U01,https://uk.rarevinyl.com/fr/products/talvin-singh-soundz-of-the-asian-undergroun
+ASI-X14,Trellis,Asian Underground,False,label:Outcaste,label,U10,https://mail.45worlds.com/cdalbum/cd/caste32cd
+ASI-X14,Trellis,Asian Underground,False,label:Outcaste,label,release on Outcaste,
+ASI-X14,Trellis,Asian Underground,False,label:Outcaste,label,"release on Outcaste Records, Outcaste Records",
+ASI-X15,Viragi,Asian Underground,False,Swaraj,Swaraj,U08,https://popmatters.com/various-swaraj-2496140479.html
+ASI-X16,Zeb,Asian Underground,False,label:Outcaste,label,U10,https://mail.45worlds.com/cdalbum/cd/caste32cd
+ASI-X16,Zeb,Asian Underground,False,label:Outcaste,label,release on Outcaste,
+KYI-001,Andriy Kostyukov,Kyiv underground techno,True,"comp:From Ukraine, For Ukraine",comp,S02,https://ra.co/news/78155
+KYI-001,Andriy Kostyukov,Kyiv underground techno,True,label:Mystictrax,label,release on Mystictrax,
+KYI-001,Andriy Kostyukov,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-002,Biøs,Kyiv underground techno,True,comp:Together for Ukraine,comp,S01,https://ra.co/news/76909
+KYI-002,Biøs,Kyiv underground techno,True,label:Mystictrax,label,release on Mystictrax,
+KYI-002,Biøs,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-003,Bodro,Kyiv underground techno,True,Cxema,Cxema,S26,https://www.nts.live/mobile/shows/cxema/episodes/cxema-18th-may-2026
+KYI-003,Bodro,Kyiv underground techno,True,comp:Together for Ukraine,comp,S01,https://ra.co/news/76909
+KYI-003,Bodro,Kyiv underground techno,True,label:Mystictrax,label,S07,https://donttakefake.com/en/check-out-the-new-compilation-album-by-ukrainian-lab
+KYI-003,Bodro,Kyiv underground techno,True,label:Mystictrax,label,release on Mystictrax,
+KYI-003,Bodro,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-004,Borys,Kyiv underground techno,True,Cxema,Cxema,S25,https://www.nts.live/mobile/shows/cxema/episodes/cxema-23rd-february-2026
+KYI-004,Borys,Kyiv underground techno,True,Cxema,Cxema,line-up: Cxema (Vice),
+KYI-004,Borys,Kyiv underground techno,True,Strichka festival,Strichka festival,line-up: Strichka 2018 (partial),
+KYI-004,Borys,Kyiv underground techno,True,Strichka festival,Strichka festival,line-up: Strichka 2023 (partial),
+KYI-005,Chaosy,Kyiv underground techno,True,"comp:From Ukraine, For Ukraine",comp,S02,https://ra.co/news/78155
+KYI-005,Chaosy,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-006,D.Dan,Kyiv underground techno,True,comp:Together for Ukraine,comp,S01,https://ra.co/news/76909
+KYI-006,D.Dan,Kyiv underground techno,True,label:Mystictrax,label,release on Mystictrax,
+KYI-006,D.Dan,Kyiv underground techno,True,label:Mystictrax,label,"release on Standard-Deviation, Mystictrax",
+KYI-006,D.Dan,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-007,Demian Feriy,Kyiv underground techno,True,Cxema,Cxema,S20,https://www.nts.live/mobile/shows/cxema/episodes/cxema-15th-june-2026
+KYI-007,Demian Feriy,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema NTS show hosts, Nov 2025 - Oct 2026 (12 eps) + Bakunn Nov 2024, Bellis Sep 2025, Ujif Notfound Oct 2025",
+KYI-007,Demian Feriy,Kyiv underground techno,True,label:Mystictrax,label,release on Mystictrax,
+KYI-008,Distortion (UA),Kyiv underground techno,True,comp:Together for Ukraine,comp,S01,https://ra.co/news/76909
+KYI-008,Distortion (UA),Kyiv underground techno,True,label:Mystictrax,label,S07,https://donttakefake.com/en/check-out-the-new-compilation-album-by-ukrainian-lab
+KYI-008,Distortion (UA),Kyiv underground techno,True,label:Mystictrax,label,release on Mystictrax,
+KYI-008,Distortion (UA),Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-009,DJ Tool,Kyiv underground techno,True,comp:Together for Ukraine,comp,S01,https://ra.co/news/76909
+KYI-009,DJ Tool,Kyiv underground techno,True,label:Mystictrax,label,release on Mystictrax,
+KYI-009,DJ Tool,Kyiv underground techno,True,label:Standard Deviation,label,S04,https://standard-deviation.bandcamp.com/album/vertex
+KYI-009,DJ Tool,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-010,Ezy,Kyiv underground techno,True,comp:Together for Ukraine,comp,S01,https://ra.co/news/76909
+KYI-010,Ezy,Kyiv underground techno,True,label:Mystictrax,label,release on Mystictrax,
+KYI-010,Ezy,Kyiv underground techno,True,label:Mystictrax,label,"release on Standard-Deviation, Mystictrax",
+KYI-010,Ezy,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-011,Gael,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room: Streaming from Isolation with Cxema, 2020",
+KYI-011,Gael,Kyiv underground techno,True,comp:BITE Shedding Skin,comp,S14,https://www.deejay.de/nastya+vogan
+KYI-011,Gael,Kyiv underground techno,True,label:Standard Deviation,label,S04,https://standard-deviation.bandcamp.com/album/vertex
+KYI-011,Gael,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-012,Hanna Svirska,Kyiv underground techno,True,Cxema,Cxema,S28,https://www.nts.live/mobile/shows/cxema/episodes/cxema-3rd-november-2025
+KYI-012,Hanna Svirska,Kyiv underground techno,True,"comp:From Ukraine, For Ukraine",comp,S02,https://ra.co/news/78155
+KYI-012,Hanna Svirska,Kyiv underground techno,True,label:Mystictrax,label,release on Mystictrax,
+KYI-012,Hanna Svirska,Kyiv underground techno,True,label:Standard Deviation,label,S13,https://standard-deviation.bandcamp.com/track/son
+KYI-012,Hanna Svirska,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-013,Incorrect Waves,Kyiv underground techno,True,comp:Together for Ukraine,comp,S01,https://ra.co/news/76909
+KYI-013,Incorrect Waves,Kyiv underground techno,True,label:Mystictrax,label,release on Mystictrax,
+KYI-013,Incorrect Waves,Kyiv underground techno,True,label:NECHTO,label,release on NECHTO Records,
+KYI-013,Incorrect Waves,Kyiv underground techno,True,label:Pure Tool,label,S05,https://puretool.bandcamp.com/album/srez
+KYI-013,Incorrect Waves,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-014,John Object,Kyiv underground techno,True,Cxema,Cxema,S06,https://www.nts.live/shows/guests/episodes/cxema-13th-december-2019
+KYI-014,John Object,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room x Cxema, 13 Oct 2018 (Kyiv Post archive)",
+KYI-014,John Object,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room x Cxema, 13 Oct 2018, former Tetra Pak plant",
+KYI-014,John Object,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema x Boiler Room online festival, 26 Feb 2021",
+KYI-014,John Object,Kyiv underground techno,True,Cxema,Cxema,"line-up: Mixmag Cxema feature, 2019",
+KYI-014,John Object,Kyiv underground techno,True,Wikipedia,Wikipedia,uk.wikipedia: Хатнєграння (mentions artist),
+KYI-014,John Object,Kyiv underground techno,True,label:Standard Deviation,label,S03,https://mixmag.net/read/standard-deviation-v-a-compilation-intermission-news
+KYI-014,John Object,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-015,Julia Govor,Kyiv underground techno,True,comp:Together for Ukraine,comp,S01,https://ra.co/news/76909
+KYI-015,Julia Govor,Kyiv underground techno,True,label:Mystictrax,label,release on Mystictrax,
+KYI-015,Julia Govor,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-016,Katarina Gryvul,Kyiv underground techno,True,"comp:From Ukraine, For Ukraine",comp,S02,https://ra.co/news/78155
+KYI-016,Katarina Gryvul,Kyiv underground techno,True,label:Standard Deviation,label,S03,https://mixmag.net/read/standard-deviation-v-a-compilation-intermission-news
+KYI-016,Katarina Gryvul,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-017,Koloah,Kyiv underground techno,True,"comp:From Ukraine, For Ukraine",comp,S02,https://ra.co/news/78155
+KYI-017,Koloah,Kyiv underground techno,True,press:Don't Take Fake,press,web:,https://donttakefake.com/en/koloah-you-have-to-be-a-romantic-to-create-something-cool
+KYI-018,Lectromagnetique,Kyiv underground techno,True,label:Mystictrax,label,S07,https://donttakefake.com/en/check-out-the-new-compilation-album-by-ukrainian-lab
+KYI-018,Lectromagnetique,Kyiv underground techno,True,press:Calvert Journal,press,web:,https://www.new-east-archive.org/features/show/10606/whatsapp:/send
+KYI-018,Lectromagnetique,Kyiv underground techno,True,press:Igloo Magazine,press,web:,https://igloomag.com/tag/lectromagnetique
+KYI-019,Lostlojic,Kyiv underground techno,True,comp:Together for Ukraine,comp,S01,https://ra.co/news/76909
+KYI-019,Lostlojic,Kyiv underground techno,True,label:Mystictrax,label,S07,https://donttakefake.com/en/check-out-the-new-compilation-album-by-ukrainian-lab
+KYI-019,Lostlojic,Kyiv underground techno,True,label:Mystictrax,label,release on Mystictrax,
+KYI-019,Lostlojic,Kyiv underground techno,True,label:Mystictrax,label,"release on Standard-Deviation, Mystictrax",
+KYI-019,Lostlojic,Kyiv underground techno,True,label:Mystictrax,label,release on mystictrax,
+KYI-019,Lostlojic,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-020,Louwave,Kyiv underground techno,True,"comp:From Ukraine, For Ukraine",comp,S02,https://ra.co/news/78155
+KYI-020,Louwave,Kyiv underground techno,True,label:NECHTO,label,release on NECHTO,
+KYI-020,Louwave,Kyiv underground techno,True,label:NECHTO,label,release on NECHTO Records,
+KYI-020,Louwave,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-021,Maryana Klochko,Kyiv underground techno,True,Cxema,Cxema,S24,https://www.nts.live/mobile/shows/cxema/episodes/cxema-10th-august-2026
+KYI-021,Maryana Klochko,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema x Boiler Room online festival, 26 Feb 2021",
+KYI-021,Maryana Klochko,Kyiv underground techno,True,"comp:From Ukraine, For Ukraine",comp,S02,https://ra.co/news/78155
+KYI-021,Maryana Klochko,Kyiv underground techno,True,label:Standard Deviation,label,S03,https://mixmag.net/read/standard-deviation-v-a-compilation-intermission-news
+KYI-021,Maryana Klochko,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-022,Nastya Vogan,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema Backstage x MOVA, Amsterdam, 19 Sep 2026",
+KYI-022,Nastya Vogan,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema Backstage, Amsterdam, 19 Sep 2026",
+KYI-022,Nastya Vogan,Kyiv underground techno,True,comp:BITE Shedding Skin,comp,S14,https://www.deejay.de/nastya+vogan
+KYI-022,Nastya Vogan,Kyiv underground techno,True,label:Standard Deviation,label,S03,https://mixmag.net/read/standard-deviation-v-a-compilation-intermission-news
+KYI-022,Nastya Vogan,Kyiv underground techno,True,label:Standard Deviation,label,S04,https://standard-deviation.bandcamp.com/album/vertex
+KYI-022,Nastya Vogan,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-022,Nastya Vogan,Kyiv underground techno,True,press:Calvert Journal,press,"line-up: Calvert Journal: ten rising stars, 2016",
+KYI-023,Oleksii Podat,Kyiv underground techno,True,Cxema,Cxema,S24,https://www.nts.live/mobile/shows/cxema/episodes/cxema-10th-august-2026
+KYI-023,Oleksii Podat,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema NTS show hosts, Nov 2025 - Oct 2026 (12 eps) + Bakunn Nov 2024, Bellis Sep 2025, Ujif Notfound Oct 2025",
+KYI-023,Oleksii Podat,Kyiv underground techno,True,press:Don't Take Fake,press,web:,https://donttakefake.com/en/check-out-oleksii-podat-s-live-performance-in-druzhkivka
+KYI-024,Omon Breaker,Kyiv underground techno,True,comp:BITE Shedding Skin,comp,S14,https://www.deejay.de/nastya+vogan
+KYI-024,Omon Breaker,Kyiv underground techno,True,comp:Together for Ukraine,comp,S01,https://ra.co/news/76909
+KYI-024,Omon Breaker,Kyiv underground techno,True,label:Mystictrax,label,release on Mystictrax,
+KYI-024,Omon Breaker,Kyiv underground techno,True,label:Standard Deviation,label,S04,https://standard-deviation.bandcamp.com/album/vertex
+KYI-024,Omon Breaker,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-025,Poly Chain,Kyiv underground techno,True,Cxema,Cxema,S06,https://www.nts.live/shows/guests/episodes/cxema-13th-december-2019
+KYI-025,Poly Chain,Kyiv underground techno,True,Cxema,Cxema,line-up: Boiler Room Kyiv x Ballantine's 2019 (Cxema-adjacent),
+KYI-025,Poly Chain,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room: Streaming from Isolation with Cxema, 2020",
+KYI-025,Poly Chain,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema x PAN, 1 Jun 2019",
+KYI-025,Poly Chain,Kyiv underground techno,True,comp:Together for Ukraine,comp,S01,https://ra.co/news/76909
+KYI-025,Poly Chain,Kyiv underground techno,True,event:Boiler Room Kyiv 2019,event,line-up: Boiler Room Kyiv 2019 (Ukrainian-only lineup),
+KYI-025,Poly Chain,Kyiv underground techno,True,label:Mystictrax,label,S07,https://donttakefake.com/en/check-out-the-new-compilation-album-by-ukrainian-lab
+KYI-026,Potreba,Kyiv underground techno,True,Cxema,Cxema,S06,https://www.nts.live/shows/guests/episodes/cxema-13th-december-2019
+KYI-026,Potreba,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room x Cxema, 13 Oct 2018 (Kyiv Post archive)",
+KYI-026,Potreba,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room x Cxema, 13 Oct 2018, former Tetra Pak plant",
+KYI-026,Potreba,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema, 21 Apr (2018), Dovzhenko Film Studio",
+KYI-026,Potreba,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema, 21 Apr 2018, Dovzhenko Film Studio",
+KYI-026,Potreba,Kyiv underground techno,True,Cxema,Cxema,"line-up: Mixmag Cxema feature, 2019",
+KYI-026,Potreba,Kyiv underground techno,True,Strichka festival,Strichka festival,web:,https://de.ra.co/dj/potreba
+KYI-026,Potreba,Kyiv underground techno,True,press:Gray Area,press,web:,https://grayarea.co/academy/city-beats-kyiv
+KYI-027,Radiant Futur,Kyiv underground techno,True,Cxema,Cxema,S06,https://www.nts.live/shows/guests/episodes/cxema-13th-december-2019
+KYI-027,Radiant Futur,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema x PAN, 1 Jun 2019",
+KYI-027,Radiant Futur,Kyiv underground techno,True,label:Mystictrax,label,S07,https://donttakefake.com/en/check-out-the-new-compilation-album-by-ukrainian-lab
+KYI-028,Recid,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room x Cxema, 13 Oct 2018 (Kyiv Post archive)",
+KYI-028,Recid,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room x Cxema, 13 Oct 2018, former Tetra Pak plant",
+KYI-028,Recid,Kyiv underground techno,True,label:NECHTO,label,release on NECHTO,
+KYI-028,Recid,Kyiv underground techno,True,label:NECHTO,label,release on NECHTO Records,
+KYI-028,Recid,Kyiv underground techno,True,label:Standard Deviation,label,S03,https://mixmag.net/read/standard-deviation-v-a-compilation-intermission-news
+KYI-028,Recid,Kyiv underground techno,True,label:Standard Deviation,label,S04,https://standard-deviation.bandcamp.com/album/vertex
+KYI-028,Recid,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-029,Spekulant,Kyiv underground techno,True,Cxema,Cxema,S23 ;,https://www.nts.live/shows/cxema/episodes/cxema-4th-november-2024
+KYI-029,Spekulant,Kyiv underground techno,True,Cxema,Cxema,line-up: Boiler Room Kyiv x Ballantine's 2019 (Cxema-adjacent),
+KYI-029,Spekulant,Kyiv underground techno,True,event:Boiler Room Kyiv 2019,event,line-up: Boiler Room Kyiv 2019 (Ukrainian-only lineup),
+KYI-030,Stanislav Tolkachev,Kyiv underground techno,True,Cxema,Cxema,S06,https://www.nts.live/shows/guests/episodes/cxema-13th-december-2019
+KYI-030,Stanislav Tolkachev,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room x Cxema, 13 Oct 2018 (Kyiv Post archive)",
+KYI-030,Stanislav Tolkachev,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room x Cxema, 13 Oct 2018, former Tetra Pak plant",
+KYI-030,Stanislav Tolkachev,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room: Streaming from Isolation with Cxema, 2020",
+KYI-030,Stanislav Tolkachev,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema Backstage x MOVA, Amsterdam, 19 Sep 2026",
+KYI-030,Stanislav Tolkachev,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema Backstage, Amsterdam, 19 Sep 2026",
+KYI-030,Stanislav Tolkachev,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema, 21 Apr (2018), Dovzhenko Film Studio",
+KYI-030,Stanislav Tolkachev,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema, 21 Apr 2018, Dovzhenko Film Studio",
+KYI-030,Stanislav Tolkachev,Kyiv underground techno,True,label:NECHTO,label,release on NECHTO Records,
+KYI-031,Tofudj,Kyiv underground techno,True,Cxema,Cxema,S25,https://www.nts.live/mobile/shows/cxema/episodes/cxema-23rd-february-2026
+KYI-031,Tofudj,Kyiv underground techno,True,Cxema,Cxema,line-up: Boiler Room Kyiv x Ballantine's 2019 (Cxema-adjacent),
+KYI-031,Tofudj,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room x Cxema, 13 Oct 2018 (Kyiv Post archive)",
+KYI-031,Tofudj,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room x Cxema, 13 Oct 2018, former Tetra Pak plant",
+KYI-031,Tofudj,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room: Streaming from Isolation with Cxema, 2020",
+KYI-031,Tofudj,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema Daytime, 13 May 2023",
+KYI-031,Tofudj,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema Daytime, 30 Sep 2023, Collider",
+KYI-031,Tofudj,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema NTS show hosts, Nov 2025 - Oct 2026 (12 eps) + Bakunn Nov 2024, Bellis Sep 2025, Ujif Notfound Oct 2025",
+KYI-031,Tofudj,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema x PAN, 1 Jun 2019",
+KYI-031,Tofudj,Kyiv underground techno,True,event:Boiler Room Kyiv 2019,event,line-up: Boiler Room Kyiv 2019 (Ukrainian-only lineup),
+KYI-031,Tofudj,Kyiv underground techno,True,label:Standard Deviation,label,S03,https://mixmag.net/read/standard-deviation-v-a-compilation-intermission-news
+KYI-032,Ujif Notfound,Kyiv underground techno,True,Cxema,Cxema,S21,https://www.nts.live/mobile/shows/cxema/episodes/cxema-6th-october-2025
+KYI-032,Ujif Notfound,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema NTS show hosts, Nov 2025 - Oct 2026 (12 eps) + Bakunn Nov 2024, Bellis Sep 2025, Ujif Notfound Oct 2025",
+KYI-032,Ujif Notfound,Kyiv underground techno,True,Wikipedia,Wikipedia,uk.wikipedia: Потопальский Георгій Олександрович (mentions artist),
+KYI-033,Voin Oruwu,Kyiv underground techno,True,Cxema,Cxema,S06,https://www.nts.live/shows/guests/episodes/cxema-13th-december-2019
+KYI-033,Voin Oruwu,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room x Cxema, 13 Oct 2018 (Kyiv Post archive)",
+KYI-033,Voin Oruwu,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room x Cxema, 13 Oct 2018, former Tetra Pak plant",
+KYI-033,Voin Oruwu,Kyiv underground techno,True,Cxema,Cxema,line-up: CXEMA review (RA),
+KYI-033,Voin Oruwu,Kyiv underground techno,True,Cxema,Cxema,line-up: Cxema (Vice),
+KYI-033,Voin Oruwu,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema Backstage x Mannequin, Berghain",
+KYI-033,Voin Oruwu,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema Backstage, Berlin 2019",
+KYI-033,Voin Oruwu,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema x Boiler Room online festival, 26 Feb 2021",
+KYI-033,Voin Oruwu,Kyiv underground techno,True,Cxema,Cxema,"line-up: Cxema, 14 Jul 2018, Dovzhenko Film Studio",
+KYI-033,Voin Oruwu,Kyiv underground techno,True,Cxema,Cxema,"line-up: Mixmag Cxema feature, 2019",
+KYI-033,Voin Oruwu,Kyiv underground techno,True,label:NECHTO,label,S11,https://thepartae.com/kyiv-based-producer-cxema-resident-voin-oruwu-lands-nechto
+KYI-033,Voin Oruwu,Kyiv underground techno,True,label:NECHTO,label,release on NECHTO,
+KYI-033,Voin Oruwu,Kyiv underground techno,True,label:NECHTO,label,release on NECHTO Records,
+KYI-033,Voin Oruwu,Kyiv underground techno,True,label:Standard Deviation,label,S03,https://mixmag.net/read/standard-deviation-v-a-compilation-intermission-news
+KYI-033,Voin Oruwu,Kyiv underground techno,True,label:Standard Deviation,label,release on Standard Deviation,
+KYI-034,Wulffius,Kyiv underground techno,True,Cxema,Cxema,S06,https://www.nts.live/shows/guests/episodes/cxema-13th-december-2019
+KYI-034,Wulffius,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room x Cxema, 13 Oct 2018 (Kyiv Post archive)",
+KYI-034,Wulffius,Kyiv underground techno,True,Cxema,Cxema,"line-up: Boiler Room x Cxema, 13 Oct 2018, former Tetra Pak plant",
+KYI-034,Wulffius,Kyiv underground techno,True,Cxema,Cxema,line-up: Cxema (Vice),
+KYI-034,Wulffius,Kyiv underground techno,True,press:Calvert Journal,press,web:,https://new-east-archive.org/features/show/9345/new-east-100-wullfius-visual-art-music-yalta
+KYI-034,Wulffius,Kyiv underground techno,True,press:Gray Area,press,web:,https://grayarea.co/academy/city-beats-kyiv
+KYI-X01,Alex Schultz,Kyiv underground techno,False,label:Pure Tool,label,S05,https://puretool.bandcamp.com/album/srez
+KYI-X02,Bakunn,Kyiv underground techno,False,Cxema,Cxema,S23 ;,https://www.nts.live/shows/cxema/episodes/cxema-4th-november-2024
+KYI-X02,Bakunn,Kyiv underground techno,False,Cxema,Cxema,"line-up: Cxema NTS show hosts, Nov 2025 - Oct 2026 (12 eps) + Bakunn Nov 2024, Bellis Sep 2025, Ujif Notfound Oct 2025",
+KYI-X03,Danilenko,Kyiv underground techno,False,label:Pure Tool,label,S05,https://puretool.bandcamp.com/album/srez
+KYI-X04,E03,Kyiv underground techno,False,Cxema,Cxema,S27,https://www.nts.live/mobile/shows/cxema/episodes/cxema-20th-april-2026
+KYI-X04,E03,Kyiv underground techno,False,Cxema,Cxema,"line-up: Cxema NTS show hosts, Nov 2025 - Oct 2026 (12 eps) + Bakunn Nov 2024, Bellis Sep 2025, Ujif Notfound Oct 2025",
+KYI-X05,Genetica,Kyiv underground techno,False,label:Standard Deviation,label,S03,https://mixmag.net/read/standard-deviation-v-a-compilation-intermission-news
+KYI-X05,Genetica,Kyiv underground techno,False,label:Standard Deviation,label,release on Standard Deviation,
+KYI-X06,Gulaev,Kyiv underground techno,False,label:Pure Tool,label,S05,https://puretool.bandcamp.com/album/srez
+KYI-X07,Hatroneli (Mitya Ostudinov),Kyiv underground techno,False,Cxema,Cxema,S25,https://www.nts.live/mobile/shows/cxema/episodes/cxema-23rd-february-2026
+KYI-X08,Ostap Oleksyn,Kyiv underground techno,False,label:Pure Tool,label,S05,https://puretool.bandcamp.com/album/srez
+KYI-X09,Pogulyay,Kyiv underground techno,False,Cxema,Cxema,S22,https://www.nts.live/mobile/shows/cxema/episodes/cxema-5th-october-2026
+KYI-X09,Pogulyay,Kyiv underground techno,False,Cxema,Cxema,"line-up: Cxema NTS show hosts, Nov 2025 - Oct 2026 (12 eps) + Bakunn Nov 2024, Bellis Sep 2025, Ujif Notfound Oct 2025",
+KYI-X10,Raavel,Kyiv underground techno,False,label:Mystictrax,label,S07,https://donttakefake.com/en/check-out-the-new-compilation-album-by-ukrainian-lab
+KYI-X11,Sider,Kyiv underground techno,False,label:Mystictrax,label,S07,https://donttakefake.com/en/check-out-the-new-compilation-album-by-ukrainian-lab
+KYI-X12,Vitalii Shevchenko,Kyiv underground techno,False,label:Pure Tool,label,S05,https://puretool.bandcamp.com/album/srez
+KYI-X13,Алексей Быстрый,Kyiv underground techno,False,label:Pure Tool,label,S05,https://puretool.bandcamp.com/album/srez
+MAH-001,3enba,Mahraganat,True,Wikipedia,Wikipedia,M09,https://en.wikipedia.org/wiki/Mahraganat
+MAH-001,3enba,Mahraganat,True,press:CairoScene,press,web:,https://scenenoise.com/New-Music/Egypt-s-3enba-Lil-Baba-Collaborate-for-Surprise-Release-Bata
+MAH-002,Abyusif,Mahraganat,True,Wikipedia,Wikipedia,en.wikipedia: Egyptian hip-hop (mentions artist),
+MAH-002,Abyusif,Mahraganat,True,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-003,Amr Haha,Mahraganat,True,Wikipedia,Wikipedia,en.wikipedia: Wegz (mentions artist),
+MAH-003,Amr Haha,Mahraganat,True,label:100Copies,label,M03,https://last.fm/music/Various+Artists/100Copies+Mahraganaat+2015
+MAH-004,DJ Figo,Mahraganat,True,Wikipedia,Wikipedia,M09,https://en.wikipedia.org/wiki/Mahraganat
+MAH-004,DJ Figo,Mahraganat,True,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-004,DJ Figo,Mahraganat,True,film:Electro Chaabi,film,"line-up: Electro Chaabi (film, 2013) cast",
+MAH-004,DJ Figo,Mahraganat,True,label:100Copies,label,line-up: Cairo Calling / D-CAF 2014 (Rinse FM x 100Copies),
+MAH-004,DJ Figo,Mahraganat,True,press:Afropop Worldwide,press,web:,https://old.afropop.org/articles/mahraganat-the-establishment-of-a-genre
+MAH-004,DJ Figo,Mahraganat,True,press:Al Jazeera,press,M11 ; h,https://www.ajnet.me/politics/2018/9/30/انتصار-بطعم-الهزيمة-أغاني-المهرجانات
+MAH-004,DJ Figo,Mahraganat,True,press:The FADER,press,web:,https://www.thefader.com/2012/10/16/cairo-something-new
+MAH-005,DJ Totti,Mahraganat,True,Wikipedia,Wikipedia,en.wikipedia: Egyptian hip-hop (mentions artist),
+MAH-005,DJ Totti,Mahraganat,True,press:CairoScene,press,web:,https://m.scenenoise.com/New-Music/dina-el-wedidi-and-dj-totti-deliver-unexpected-hit-with-new-music-video-ya-badr
+MAH-006,El Dakhlaweya,Mahraganat,True,Wikipedia,Wikipedia,ar.wikipedia: مهرجانات شعبية مصرية (mentions artist),
+MAH-006,El Dakhlaweya,Mahraganat,True,dj:Mahraganat Podcast (wah6ah),dj,M02,https://www.set79.com/tracklist/soundcloud.com/wah6ah/mahraganat-podcast
+MAH-006,El Dakhlaweya,Mahraganat,True,label:100Copies,label,M03,https://last.fm/music/Various+Artists/100Copies+Mahraganaat+2015
+MAH-007,El Madfaagya,Mahraganat,True,Wikipedia,Wikipedia,M09,https://en.wikipedia.org/wiki/Mahraganat
+MAH-007,El Madfaagya,Mahraganat,True,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-007,El Madfaagya,Mahraganat,True,label:100Copies,label,M03,https://last.fm/music/Various+Artists/100Copies+Mahraganaat+2015
+MAH-007,El Madfaagya,Mahraganat,True,press:Mada Masr,press,web:,https://www.madamasr.com/en/?p=777
+MAH-008,El Sawareekh,Mahraganat,True,press:CairoScene,press,web:,https://cairoscene.com/Noise/Mahraganat-Stars-El-Sawareekh-Set-to-Join-Wegz-Tour-in-London
+MAH-008,El Sawareekh,Mahraganat,True,press:Forbes Middle East,press,web:,https://www.pressreader.com/uae/forbes-middle-east/20210401/282484301580171
+MAH-008,El Sawareekh,Mahraganat,True,press:Music In Africa,press,web:,https://www.musicinafrica.net/node/288623
+MAH-009,Filo,Mahraganat,True,Wikipedia,Wikipedia,en.wikipedia: Mahraganat (mentions artist),
+MAH-009,Filo,Mahraganat,True,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-010,Hamo Bika,Mahraganat,True,Wikipedia,Wikipedia,M05,https://cavac.at/cavacopedia/Mahraganat
+MAH-010,Hamo Bika,Mahraganat,True,press:Al Jazeera,press,M11 ; h,https://www.ajnet.me/politics/2018/9/30/انتصار-بطعم-الهزيمة-أغاني-المهرجانات
+MAH-011,Hassan Shakosh,Mahraganat,True,Wikipedia,Wikipedia,M05,https://cavac.at/cavacopedia/Mahraganat
+MAH-011,Hassan Shakosh,Mahraganat,True,press:Arab News,press,web:,https://www.arabnews.pk/node/1629396
+MAH-011,Hassan Shakosh,Mahraganat,True,press:Gulf News,press,web:,https://gulfnews.com/world/mena/egypt-cracks-down-on-new-mahraganat-trap-style-music-deeming-it-too-racy-1.1582025651571
+MAH-011,Hassan Shakosh,Mahraganat,True,press:PEN America,press,web:,https://pen.org/?p=182708
+MAH-012,Mohamed Ramadan,Mahraganat,True,Wikipedia,Wikipedia,M09,https://en.wikipedia.org/wiki/Mahraganat
+MAH-012,Mohamed Ramadan,Mahraganat,True,press:The National,press,web:,https://thenationalnews.com/arts-culture/music-stage/2023/01/03/why-mohamed-ramadans-music-videos-are-so-successful
+MAH-013,Oka,Mahraganat,True,Wikipedia,Wikipedia,en.wikipedia: Mahraganat (mentions artist),
+MAH-013,Oka,Mahraganat,True,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-013,Oka,Mahraganat,True,film:Electro Chaabi,film,"line-up: Electro Chaabi (film, 2013) cast",
+MAH-014,Oka W Ortega,Mahraganat,True,Wikipedia,Wikipedia,web:,https://en.wikipedia.org/wiki/Mahraganat
+MAH-014,Oka W Ortega,Mahraganat,True,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-014,Oka W Ortega,Mahraganat,True,film:Electro Chaabi,film,web:,https://www.kexp.org/read/2014/5/21/siff-2014-face
+MAH-015,Omar Kamal,Mahraganat,True,Wikipedia,Wikipedia,M05,https://cavac.at/cavacopedia/Mahraganat
+MAH-015,Omar Kamal,Mahraganat,True,press:CairoScene,press,web:,https://scenenow.com/buzz/mahraganat-singer-omar-kamal-suspended-by-musicians-syndicate
+MAH-015,Omar Kamal,Mahraganat,True,press:The New Arab,press,web:,https://www.newarab.com/news/milk-dates-singer-swaps-alcoholhash-lyric-saudi-gig
+MAH-016,Ortega,Mahraganat,True,Wikipedia,Wikipedia,en.wikipedia: Mahraganat (mentions artist),
+MAH-016,Ortega,Mahraganat,True,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-016,Ortega,Mahraganat,True,film:Electro Chaabi,film,"line-up: Electro Chaabi (film, 2013) cast",
+MAH-017,Rozzma,Mahraganat,True,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-017,Rozzma,Mahraganat,True,press:CairoScene,press,web:,https://scenenoise.com/Features/meet-pharoah-masked-mystery-rave-bass-producer-rozzma
+MAH-017,Rozzma,Mahraganat,True,press:Pan African Music,press,web:,https://pan-african-music.com/en/rozzma-hout/
+MAH-018,Sadat,Mahraganat,True,Wikipedia,Wikipedia,en.wikipedia: Mahraganat (mentions artist),
+MAH-018,Sadat,Mahraganat,True,dj:Cairo Liberation Front,dj,M08,https://dotheastralplane.com/2014/07/18/cairo-liberation-front-mix-for-the-astra
+MAH-018,Sadat,Mahraganat,True,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-018,Sadat,Mahraganat,True,event:Cairo Jazz Club electro-shaabi night,event,line-up: Cairo Jazz Club electro-shaabi night (2022),
+MAH-018,Sadat,Mahraganat,True,film:Electro Chaabi,film,"line-up: Electro Chaabi (film, 2013) cast",
+MAH-018,Sadat,Mahraganat,True,label:100Copies,label,line-up: Cairo Calling / D-CAF 2014 (Rinse FM x 100Copies),
+MAH-018,Sadat,Mahraganat,True,press:Al Jazeera,press,M11 ; h,https://www.ajnet.me/politics/2018/9/30/انتصار-بطعم-الهزيمة-أغاني-المهرجانات
+MAH-018,Sadat,Mahraganat,True,press:The Quietus,press,M07,https://thequietus.com/?p=13317
+MAH-019,Wegz,Mahraganat,True,Wikipedia,Wikipedia,en.wikipedia: Wegz (mentions artist),
+MAH-019,Wegz,Mahraganat,True,press:Slate,press,web:,https://www.slate.fr/story/238531/comment-wegz-redefini-musique-egypte-rap-rappeur-ahmed-ali-jeunesse-espoir
+MAH-X01,Abosahar,Mahraganat,False,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-X02,ABW ALshW8 - FRSKA - ASTRIW - KABW TWZI3 ABW ALshW8,Mahraganat,False,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-X03,Awad El Doukhy,Mahraganat,False,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-X04,Benzima,Mahraganat,False,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-X05,Bonbony,Mahraganat,False,curator:Amina Kaabi (Apple Music),curator,M12,https://music.apple.com/ae/playlist/mahraganat-selected-by-amina-kaabi/pl.3ad785
+MAH-X09,Hoda Nasser,Mahraganat,False,dj:Mahraganat Podcast (wah6ah),dj,M02,https://www.set79.com/tracklist/soundcloud.com/wah6ah/mahraganat-podcast
+MAH-X10,Khaled Maykal,Mahraganat,False,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-X11,Liqid,Mahraganat,False,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-X12,Mafia El Avatar02,Mahraganat,False,dj:Mahraganat Podcast (wah6ah),dj,M02,https://www.set79.com/tracklist/soundcloud.com/wah6ah/mahraganat-podcast
+MAH-X14,Muqata'a,Mahraganat,False,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-X15,Ngom,Mahraganat,False,dj:Cairo Liberation Front,dj,M08,https://dotheastralplane.com/2014/07/18/cairo-liberation-front-mix-for-the-astra
+MAH-X16,Org Osama El Soger,Mahraganat,False,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-X17,Ramy Blazin,Mahraganat,False,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-X18,Team Matbaa,Mahraganat,False,label:100Copies,label,M03,https://last.fm/music/Various+Artists/100Copies+Mahraganaat+2015
+MAH-X19,The Synaptik,Mahraganat,False,dj:Ma3azef (NTS show),dj,M01,https://www.nts.live/mobile/shows/ma3azef/episodes/ma3azef-1st-july2017
+MAH-X20,حسن البرنس,Mahraganat,False,dj:Mahraganat Podcast (wah6ah),dj,M02,https://www.set79.com/tracklist/soundcloud.com/wah6ah/mahraganat-podcast
+NEO-001,Arca,Neoperreo,True,Wikipedia,Wikipedia,N07,https://en.wikipedia.org/wiki/Neoperreo
+NEO-001,Arca,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Arca (cantante),
+NEO-001,Arca,Neoperreo,True,press:Hypebot/Chartmetric,press,web:,https://www.hypebot.com/neoperreo-deconstruction-the-future-of-latin-urban-music-beyond-reggaeton/
+NEO-002,Bad Gyal,Neoperreo,True,Neoperreo collective,Neoperreo collective,N13,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-tech-grl-
+NEO-002,Bad Gyal,Neoperreo,True,Wikipedia,Wikipedia,N07,https://en.wikipedia.org/wiki/Neoperreo
+NEO-002,Bad Gyal,Neoperreo,True,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-003,Bellakath,Neoperreo,True,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-003,Bellakath,Neoperreo,True,press:Hypebot/Chartmetric,press,web:,https://www.hypebot.com/neoperreo-deconstruction-the-future-of-latin-urban-music-beyond-reggaeton/
+NEO-003,Bellakath,Neoperreo,True,press:MDZ Online,press,web:,https://www.mdzol.com/tendencias/conoce-mas-bellakath-la-chica-hot-del-perreo-n1061523
+NEO-004,Charly Gynn,Neoperreo,True,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-004,Charly Gynn,Neoperreo,True,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-005,cherry chola,Neoperreo,True,Wikipedia,Wikipedia,web:,https://en.wikipedia.org/wiki/Neoperreo
+NEO-005,cherry chola,Neoperreo,True,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-005,cherry chola,Neoperreo,True,press:VICE,press,web:,https://www.vice.com/en/article/vice-spotlight-cherry-cholas-fantasy-world/
+NEO-006,Chico Sonido,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Ms Nina (mentions artist),
+NEO-006,Chico Sonido,Neoperreo,True,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-006,Chico Sonido,Neoperreo,True,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-007,Dinamarca,Neoperreo,True,Wikipedia,Wikipedia,en.wikipedia: Neoperreo (mentions artist),
+NEO-007,Dinamarca,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Neoperreo (mentions artist),
+NEO-007,Dinamarca,Neoperreo,True,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-007,Dinamarca,Neoperreo,True,press:Remezcla,press,N16,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-008,DJ Sustancia,Neoperreo,True,Neoperreo collective,Neoperreo collective,N13,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-tech-grl-
+NEO-008,DJ Sustancia,Neoperreo,True,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-008,DJ Sustancia,Neoperreo,True,Wikipedia,Wikipedia,en.wikipedia: Neoperreo (mentions artist),
+NEO-009,El Plvybxy,Neoperreo,True,Neoperreo collective,Neoperreo collective,N13,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-tech-grl-
+NEO-009,El Plvybxy,Neoperreo,True,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-009,El Plvybxy,Neoperreo,True,editorial:SoundCloud Stories,editorial,N12,https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-010,Florentino,Neoperreo,True,Wikipedia,Wikipedia,en.wikipedia: Neoperreo (mentions artist),
+NEO-010,Florentino,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Neoperreo (mentions artist),
+NEO-010,Florentino,Neoperreo,True,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-010,Florentino,Neoperreo,True,press:Remezcla,press,N16,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-011,Isabella Lovestory,Neoperreo,True,Wikipedia,Wikipedia,en.wikipedia: Isabella Lovestory,
+NEO-011,Isabella Lovestory,Neoperreo,True,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-011,Isabella Lovestory,Neoperreo,True,editorial:SoundCloud Stories,editorial,N12,https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-011,Isabella Lovestory,Neoperreo,True,press:Hypebot/Chartmetric,press,N08,https://hmc.chartmetric.com/neoperreo-underground-reggaeton-movement/
+NEO-012,Jace Kimura,Neoperreo,True,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-012,Jace Kimura,Neoperreo,True,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-013,Jamez Manuel,Neoperreo,True,Neoperreo collective,Neoperreo collective,N13,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-tech-grl-
+NEO-013,Jamez Manuel,Neoperreo,True,press:Bandcamp Daily,press,web:,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-013,Jamez Manuel,Neoperreo,True,press:Boiler Room,press,web:,https://boilerroom.tv/article/welcome-to-neoperreo-reggaetons-dark-twisted-fantasy
+NEO-013,Jamez Manuel,Neoperreo,True,press:The FADER,press,web:,https://www.thefader.com/2018/08/23/neoperreo-interview-tomasa-del-real-ms-nina-rip-txny-chaboi-el-licenciado
+NEO-014,Kelman Duran,Neoperreo,True,Neoperreo collective,Neoperreo collective,N13,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-tech-grl-
+NEO-014,Kelman Duran,Neoperreo,True,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-014,Kelman Duran,Neoperreo,True,Wikipedia,Wikipedia,en.wikipedia: Neoperreo (mentions artist),
+NEO-014,Kelman Duran,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Neoperreo (mentions artist),
+NEO-015,Khaled,Neoperreo,True,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-015,Khaled,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Yung Beef (mentions artist),
+NEO-016,King Doudou,Neoperreo,True,Neoperreo collective,Neoperreo collective,N13,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-tech-grl-
+NEO-016,King Doudou,Neoperreo,True,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-016,King Doudou,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Satisfire (mentions artist),
+NEO-016,King Doudou,Neoperreo,True,editorial:SoundCloud Stories,editorial,N12,https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-016,King Doudou,Neoperreo,True,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-017,La Favi,Neoperreo,True,Wikipedia,Wikipedia,en.wikipedia: La Favi (mentions artist),
+NEO-017,La Favi,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Ms Nina (mentions artist),
+NEO-017,La Favi,Neoperreo,True,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-017,La Favi,Neoperreo,True,editorial:SoundCloud Stories,editorial,N12,https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-017,La Favi,Neoperreo,True,label:Terror Negro,label,release on Terror Negro,
+NEO-017,La Favi,Neoperreo,True,label:Terror Negro,label,release on Terror Negro Records,
+NEO-017,La Favi,Neoperreo,True,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-018,La Goony Chonga,Neoperreo,True,Wikipedia,Wikipedia,en.wikipedia: La Goony Chonga,
+NEO-018,La Goony Chonga,Neoperreo,True,press:INTO,press,web:,https://www.intomore.com/culture/escandalo-brings-the-latinx-neoperreo-wave-to-los-angeles/
+NEO-019,La Zowi,Neoperreo,True,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-019,La Zowi,Neoperreo,True,Wikipedia,Wikipedia,en.wikipedia: Neoperreo (mentions artist),
+NEO-019,La Zowi,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: La Zowi (mentions artist),
+NEO-020,lila sky,Neoperreo,True,Wikipedia,Wikipedia,en.wikipedia: Neoperreo (mentions artist),
+NEO-020,lila sky,Neoperreo,True,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-021,Lizz,Neoperreo,True,Neoperreo collective,Neoperreo collective,"line-up: #NEOPERREO party, Brooklyn, 18 Aug (Remezcla)",
+NEO-021,Lizz,Neoperreo,True,Neoperreo collective,Neoperreo collective,"line-up: NEOPERREO party, 12 Jun 2026 (RA)",
+NEO-021,Lizz,Neoperreo,True,Wikipedia,Wikipedia,N07,https://en.wikipedia.org/wiki/Neoperreo
+NEO-021,Lizz,Neoperreo,True,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-022,MC Buzz,Neoperreo,True,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-022,MC Buzz,Neoperreo,True,press:Bandcamp Daily,press,web:,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-023,Ms Nina,Neoperreo,True,Neoperreo collective,Neoperreo collective,"line-up: Red Bull Music x Neoperreo, LA, 25 Aug 2018",
+NEO-023,Ms Nina,Neoperreo,True,Wikipedia,Wikipedia,en.wikipedia: Neoperreo (mentions artist),
+NEO-023,Ms Nina,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Neoperreo (mentions artist),
+NEO-023,Ms Nina,Neoperreo,True,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-023,Ms Nina,Neoperreo,True,label:Terror Negro,label,release on Terror Negro Records,
+NEO-023,Ms Nina,Neoperreo,True,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-023,Ms Nina,Neoperreo,True,press:Billboard,press,N04,https://www.billboard.com/?p=8494059
+NEO-023,Ms Nina,Neoperreo,True,press:Grammy.com,press,N10,https://www.grammy.com/news/ms-ninas-debut-mixtape-album-you-can-cry-dance/
+NEO-023,Ms Nina,Neoperreo,True,press:Hypebot/Chartmetric,press,N09,https://www.hypebot.com/neoperreo-deconstruction-the-future-of-latin-urban-music
+NEO-024,Paul Marmota,Neoperreo,True,Wikipedia,Wikipedia,en.wikipedia: Neoperreo (mentions artist),
+NEO-024,Paul Marmota,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Neoperreo (mentions artist),
+NEO-024,Paul Marmota,Neoperreo,True,editorial:SoundCloud Stories,editorial,N12,https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-024,Paul Marmota,Neoperreo,True,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-025,Rosa Perreo,Neoperreo,True,press:Remezcla,press,web:,https://remezcla.com/music/rosa-perreos-cabrona-virus-comp-brings-a-much-needed-energy/
+NEO-025,Rosa Perreo,Neoperreo,True,press:Time Out,press,web:,https://www.timeout.com/newyork/nightlife/rosa-perreo-pride-digital-dance-party
+NEO-026,Rosa Pistola,Neoperreo,True,Wikipedia,Wikipedia,N07,https://en.wikipedia.org/wiki/Neoperreo
+NEO-026,Rosa Pistola,Neoperreo,True,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-027,Sasha Sathya,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Sasha Sathya (mentions artist),
+NEO-027,Sasha Sathya,Neoperreo,True,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-028,Sassyggirl,Neoperreo,True,Neoperreo collective,Neoperreo collective,N13,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-tech-grl-
+NEO-028,Sassyggirl,Neoperreo,True,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-028,Sassyggirl,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Satisfire (mentions artist),
+NEO-028,Sassyggirl,Neoperreo,True,editorial:SoundCloud Stories,editorial,N12,https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-029,Six Sex,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Six Sex,
+NEO-029,Six Sex,Neoperreo,True,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-030,Somadamantina,Neoperreo,True,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-030,Somadamantina,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Los Santos (banda) (mentions artist),
+NEO-031,Taichu,Neoperreo,True,Wikipedia,Wikipedia,en.wikipedia: Isabella Lovestory (mentions artist),
+NEO-031,Taichu,Neoperreo,True,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-032,Talisto,Neoperreo,True,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-032,Talisto,Neoperreo,True,press:The FADER,press,web:,https://www.thefader.com/2016/08/16/tomasa-del-real-interview-tamos-redy-video
+NEO-033,TECH GRL,Neoperreo,True,Neoperreo collective,Neoperreo collective,N13,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-tech-grl-
+NEO-033,TECH GRL,Neoperreo,True,Wikipedia,Wikipedia,web:,https://en.wikipedia.org/wiki/Neoperreo
+NEO-033,TECH GRL,Neoperreo,True,press:Boiler Room,press,web:,https://boilerroom.tv/article/welcome-to-neoperreo-reggaetons-dark-twisted-fantasy
+NEO-034,Tomasa del Real,Neoperreo,True,Neoperreo collective,Neoperreo collective,N13,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-tech-grl-
+NEO-034,Tomasa del Real,Neoperreo,True,Neoperreo collective,Neoperreo collective,"line-up: #NEOPERREO party, Brooklyn, 18 Aug (Remezcla)",
+NEO-034,Tomasa del Real,Neoperreo,True,Neoperreo collective,Neoperreo collective,"line-up: NEOPERREO party, 12 Jun 2026 (RA)",
+NEO-034,Tomasa del Real,Neoperreo,True,Neoperreo collective,Neoperreo collective,"line-up: Red Bull Music x Neoperreo, LA, 25 Aug 2018",
+NEO-034,Tomasa del Real,Neoperreo,True,Wikipedia,Wikipedia,en.wikipedia: Tomasa del Real,
+NEO-034,Tomasa del Real,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Tomasa del Real,
+NEO-034,Tomasa del Real,Neoperreo,True,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-034,Tomasa del Real,Neoperreo,True,editorial:SoundCloud Stories,editorial,N12,https://soundcloud.com/stories/post/neoperreo-playlist
+NEO-034,Tomasa del Real,Neoperreo,True,label:Terror Negro,label,release on Terror Negro Records,
+NEO-034,Tomasa del Real,Neoperreo,True,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-034,Tomasa del Real,Neoperreo,True,press:Remezcla,press,N16,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-035,Ynfynyt Scroll,Neoperreo,True,Neoperreo collective,Neoperreo collective,N13,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-tech-grl-
+NEO-035,Ynfynyt Scroll,Neoperreo,True,press:Remezcla,press,N16,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-036,Yung Beef,Neoperreo,True,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-036,Yung Beef,Neoperreo,True,Wikipedia,Wikipedia,en.wikipedia: La Favi (mentions artist),
+NEO-036,Yung Beef,Neoperreo,True,Wikipedia,Wikipedia,es.wikipedia: Yung Beef (mentions artist),
+NEO-X01,Babydoll,Neoperreo,False,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-X02,Bruno LC,Neoperreo,False,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-X04,Cloroformo,Neoperreo,False,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-X05,Coral Casino,Neoperreo,False,press:Remezcla,press,N16,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-X08,El Jordan 23,Neoperreo,False,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-X09,Esa Mi Pau,Neoperreo,False,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-X11,Future Angel,Neoperreo,False,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-X12,Jhon Tara,Neoperreo,False,Neoperreo collective,Neoperreo collective,N13,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-tech-grl-
+NEO-X13,Jossie A,Neoperreo,False,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-X14,K.HOLE KARDASHIAN PACK,Neoperreo,False,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-X15,Kelvin T,Neoperreo,False,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-X16,Kinder Malo,Neoperreo,False,Wikipedia,Wikipedia,es.wikipedia: Los Santos (banda) (mentions artist),
+NEO-X17,La Albany,Neoperreo,False,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-X18,La Cebolla,Neoperreo,False,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-X19,Las Sucias,Neoperreo,False,press:Remezcla,press,N16,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-X21,Maldy,Neoperreo,False,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-X22,NATTI NATASHA,Neoperreo,False,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-X23,Pieri,Neoperreo,False,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-X24,RASTRI,Neoperreo,False,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-X25,Rattlesnakke,Neoperreo,False,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-X26,Santa Muerte,Neoperreo,False,press:Remezcla,press,N16,https://remezcla.com/lists/music/15-neo-perreo-artists/
+NEO-X27,Sara Hebe,Neoperreo,False,Wikipedia,Wikipedia,es.wikipedia: Sasha Sathya (mentions artist),
+NEO-X28,Standly,Neoperreo,False,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1
+NEO-X29,Stripclab,Neoperreo,False,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-X30,Sylvia,Neoperreo,False,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-X31,Sückie,Neoperreo,False,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-X32,Tengo Flow,Neoperreo,False,Neoperreo collective,Neoperreo collective,N14,https://www.nts.live/mobile/shows/neoperreo-radio/episodes/neoperreo-w-dj-sustan
+NEO-X33,York Delhampa,Neoperreo,False,press:Bandcamp Daily,press,N05,https://daily.bandcamp.com/lists/neoperreo-list
+NEO-X34,Young Miko,Neoperreo,False,dj:Serato 'neoperreo vol 1',dj,N01,https://serato.com/playlists/id:12267595/neoperreo-vol-1

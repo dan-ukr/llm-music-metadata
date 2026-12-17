@@ -1,0 +1,373 @@
+source,mode,case,labels,size,n_artists,mean_set_size,n_pairs,mean_jaccard
+claude-sonnet-5.5,a,Amapiano (control),raw,top3,37,2.891891891891892,666,0.2186936936936937
+claude-sonnet-5.5,a,Amapiano (control),raw,gold_size,37,1.837837837837838,666,0.15745745745745746
+claude-sonnet-5.5,a,Amapiano (control),canonical,top3,37,2.891891891891892,666,0.31036036036036035
+claude-sonnet-5.5,a,Amapiano (control),canonical,gold_size,37,1.837837837837838,666,0.30783283283283286
+claude-sonnet-5.5,a,Amapiano (control),contained,top3,37,2.7027027027027026,666,0.3386136136136136
+claude-sonnet-5.5,a,Amapiano (control),contained,gold_size,37,1.8108108108108107,666,0.3181931931931932
+claude-sonnet-5.5,a,Asian Underground,raw,top3,15,3.0,105,0.08285714285714285
+claude-sonnet-5.5,a,Asian Underground,raw,gold_size,15,2.7333333333333334,105,0.08285714285714285
+claude-sonnet-5.5,a,Asian Underground,canonical,top3,15,3.0,105,0.08285714285714285
+claude-sonnet-5.5,a,Asian Underground,canonical,gold_size,15,2.7333333333333334,105,0.08285714285714285
+claude-sonnet-5.5,a,Asian Underground,contained,top3,15,2.933333333333333,105,0.13015873015873014
+claude-sonnet-5.5,a,Asian Underground,contained,gold_size,15,2.6666666666666665,105,0.13015873015873014
+claude-sonnet-5.5,a,Mahraganat,raw,top3,4,3.0,6,0.06666666666666667
+claude-sonnet-5.5,a,Mahraganat,raw,gold_size,4,2.0,6,0.03333333333333333
+claude-sonnet-5.5,a,Mahraganat,canonical,top3,4,2.5,6,0.25555555555555554
+claude-sonnet-5.5,a,Mahraganat,canonical,gold_size,4,2.0,6,0.4222222222222222
+claude-sonnet-5.5,a,Mahraganat,contained,top3,4,2.5,6,0.25555555555555554
+claude-sonnet-5.5,a,Mahraganat,contained,gold_size,4,2.0,6,0.4222222222222222
+claude-sonnet-5.5,a,Neoperreo,raw,top3,8,3.0,28,0.08571428571428573
+claude-sonnet-5.5,a,Neoperreo,raw,gold_size,8,2.5,28,0.06369047619047619
+claude-sonnet-5.5,a,Neoperreo,canonical,top3,8,3.0,28,0.09285714285714287
+claude-sonnet-5.5,a,Neoperreo,canonical,gold_size,8,2.5,28,0.07083333333333333
+claude-sonnet-5.5,a,Neoperreo,contained,top3,8,3.0,28,0.09285714285714287
+claude-sonnet-5.5,a,Neoperreo,contained,gold_size,8,2.5,28,0.07083333333333333
+claude-sonnet-5.5,a,ALL (mean of scenes),raw,top3,64,2.9375,805,0.11348294723294725
+claude-sonnet-5.5,a,ALL (mean of scenes),raw,gold_size,64,2.140625,805,0.08433460245960246
+claude-sonnet-5.5,a,ALL (mean of scenes),canonical,top3,64,2.90625,805,0.1854075504075504
+claude-sonnet-5.5,a,ALL (mean of scenes),canonical,gold_size,64,2.140625,805,0.2209363828113828
+claude-sonnet-5.5,a,ALL (mean of scenes),contained,top3,64,2.78125,805,0.20429626054626052
+claude-sonnet-5.5,a,ALL (mean of scenes),contained,gold_size,64,2.109375,805,0.23535186972686972
+claude-sonnet-5.5,a,ALL (pooled pairs),raw,top3,64,2.9375,805,0.19521739130434784
+claude-sonnet-5.5,a,ALL (pooled pairs),raw,gold_size,64,2.140625,805,0.14354037267080744
+claude-sonnet-5.5,a,ALL (pooled pairs),canonical,top3,64,2.90625,805,0.27271221532091094
+claude-sonnet-5.5,a,ALL (pooled pairs),canonical,gold_size,64,2.140625,805,0.2710973084886128
+claude-sonnet-5.5,a,ALL (pooled pairs),contained,top3,64,2.78125,805,0.3022567287784679
+claude-sonnet-5.5,a,ALL (pooled pairs),contained,gold_size,64,2.109375,805,0.2858385093167702
+claude-sonnet-5.5,c,Amapiano (control),raw,top3,67,2.985074626865672,2211,0.12805668626564148
+claude-sonnet-5.5,c,Amapiano (control),raw,gold_size,67,1.5970149253731343,2211,0.12513945424393186
+claude-sonnet-5.5,c,Amapiano (control),canonical,top3,67,2.955223880597015,2211,0.2516206844565053
+claude-sonnet-5.5,c,Amapiano (control),canonical,gold_size,67,1.5820895522388059,2211,0.3850746268656717
+claude-sonnet-5.5,c,Amapiano (control),contained,top3,67,2.8358208955223883,2211,0.27912709181365897
+claude-sonnet-5.5,c,Amapiano (control),contained,gold_size,67,1.5671641791044777,2211,0.4662068445650535
+claude-sonnet-5.5,c,Asian Underground,raw,top3,24,3.0,276,0.09710144927536231
+claude-sonnet-5.5,c,Asian Underground,raw,gold_size,24,2.375,276,0.10138888888888889
+claude-sonnet-5.5,c,Asian Underground,canonical,top3,24,3.0,276,0.09891304347826085
+claude-sonnet-5.5,c,Asian Underground,canonical,gold_size,24,2.375,276,0.10247584541062803
+claude-sonnet-5.5,c,Asian Underground,contained,top3,24,2.9166666666666665,276,0.11811594202898548
+claude-sonnet-5.5,c,Asian Underground,contained,gold_size,24,2.3333333333333335,276,0.1179951690821256
+claude-sonnet-5.5,c,Kyiv techno/rave (Ukrainian artists only),raw,top3,14,3.0,91,0.07692307692307693
+claude-sonnet-5.5,c,Kyiv techno/rave (Ukrainian artists only),raw,gold_size,14,2.2857142857142856,91,0.0315018315018315
+claude-sonnet-5.5,c,Kyiv techno/rave (Ukrainian artists only),canonical,top3,14,3.0,91,0.08351648351648353
+claude-sonnet-5.5,c,Kyiv techno/rave (Ukrainian artists only),canonical,gold_size,14,2.2857142857142856,91,0.035164835164835165
+claude-sonnet-5.5,c,Kyiv techno/rave (Ukrainian artists only),contained,top3,14,2.5714285714285716,91,0.1120879120879121
+claude-sonnet-5.5,c,Kyiv techno/rave (Ukrainian artists only),contained,gold_size,14,2.0,91,0.06794871794871794
+claude-sonnet-5.5,c,Mahraganat,raw,top3,17,2.9411764705882355,136,0.054411764705882354
+claude-sonnet-5.5,c,Mahraganat,raw,gold_size,17,1.7058823529411764,136,0.030514705882352937
+claude-sonnet-5.5,c,Mahraganat,canonical,top3,17,2.4705882352941178,136,0.15367647058823528
+claude-sonnet-5.5,c,Mahraganat,canonical,gold_size,17,1.7058823529411764,136,0.19718137254901957
+claude-sonnet-5.5,c,Mahraganat,contained,top3,17,2.235294117647059,136,0.20808823529411763
+claude-sonnet-5.5,c,Mahraganat,contained,gold_size,17,1.6470588235294117,136,0.2569852941176471
+claude-sonnet-5.5,c,Neoperreo,raw,top3,36,3.0,630,0.1546031746031746
+claude-sonnet-5.5,c,Neoperreo,raw,gold_size,36,2.2777777777777777,630,0.10944444444444446
+claude-sonnet-5.5,c,Neoperreo,canonical,top3,36,2.9444444444444446,630,0.17867724867724868
+claude-sonnet-5.5,c,Neoperreo,canonical,gold_size,36,2.2222222222222223,630,0.12896825396825395
+claude-sonnet-5.5,c,Neoperreo,contained,top3,36,2.7222222222222223,630,0.20261904761904762
+claude-sonnet-5.5,c,Neoperreo,contained,gold_size,36,2.0833333333333335,630,0.15195767195767193
+claude-sonnet-5.5,c,ALL (mean of scenes),raw,top3,158,2.9873417721518987,3344,0.10221923035462754
+claude-sonnet-5.5,c,ALL (mean of scenes),raw,gold_size,158,1.9430379746835442,3344,0.07959786499228994
+claude-sonnet-5.5,c,ALL (mean of scenes),canonical,top3,158,2.911392405063291,3344,0.15328078614334673
+claude-sonnet-5.5,c,ALL (mean of scenes),canonical,gold_size,158,1.9240506329113924,3344,0.16977298679168168
+claude-sonnet-5.5,c,ALL (mean of scenes),contained,top3,158,2.7341772151898733,3344,0.18400764576874434
+claude-sonnet-5.5,c,ALL (mean of scenes),contained,gold_size,158,1.8481012658227849,3344,0.2122187395342432
+claude-sonnet-5.5,c,ALL (pooled pairs),raw,top3,158,2.9873417721518987,3344,0.1261164274322169
+claude-sonnet-5.5,c,ALL (pooled pairs),raw,gold_size,158,1.9430379746835442,3344,0.11382575757575758
+claude-sonnet-5.5,c,ALL (pooled pairs),canonical,top3,158,2.911392405063291,3344,0.21671650717703347
+claude-sonnet-5.5,c,ALL (pooled pairs),canonical,gold_size,158,1.9240506329113924,3344,0.2963367224880383
+claude-sonnet-5.5,c,ALL (pooled pairs),contained,top3,158,2.7341772151898733,3344,0.24398923444976076
+claude-sonnet-5.5,c,ALL (pooled pairs),contained,gold_size,158,1.8481012658227849,3344,0.35891646730462523
+gemini-3.8-flash,a,Amapiano (control),raw,top3,65,3.0,2080,0.36360576923076926
+gemini-3.8-flash,a,Amapiano (control),raw,gold_size,65,1.6153846153846154,2080,0.34569711538461534
+gemini-3.8-flash,a,Amapiano (control),canonical,top3,65,2.9846153846153847,2080,0.3871875
+gemini-3.8-flash,a,Amapiano (control),canonical,gold_size,65,1.6153846153846154,2080,0.34569711538461534
+gemini-3.8-flash,a,Amapiano (control),contained,top3,65,2.2,2080,0.3885416666666667
+gemini-3.8-flash,a,Amapiano (control),contained,gold_size,65,1.4923076923076923,2080,0.46073717948717957
+gemini-3.8-flash,a,Asian Underground,raw,top3,21,3.0,210,0.12999999999999998
+gemini-3.8-flash,a,Asian Underground,raw,gold_size,21,2.5714285714285716,210,0.13626984126984126
+gemini-3.8-flash,a,Asian Underground,canonical,top3,21,3.0,210,0.13285714285714284
+gemini-3.8-flash,a,Asian Underground,canonical,gold_size,21,2.5714285714285716,210,0.1376984126984127
+gemini-3.8-flash,a,Asian Underground,contained,top3,21,2.9047619047619047,210,0.13396825396825396
+gemini-3.8-flash,a,Asian Underground,contained,gold_size,21,2.5238095238095237,210,0.14674603174603174
+gemini-3.8-flash,a,Kyiv techno/rave (Ukrainian artists only),raw,top3,9,2.888888888888889,36,0.07268518518518519
+gemini-3.8-flash,a,Kyiv techno/rave (Ukrainian artists only),raw,gold_size,9,2.4444444444444446,36,0.04675925925925925
+gemini-3.8-flash,a,Kyiv techno/rave (Ukrainian artists only),canonical,top3,9,2.7777777777777777,36,0.0763888888888889
+gemini-3.8-flash,a,Kyiv techno/rave (Ukrainian artists only),canonical,gold_size,9,2.4444444444444446,36,0.04675925925925925
+gemini-3.8-flash,a,Kyiv techno/rave (Ukrainian artists only),contained,top3,9,2.6666666666666665,36,0.1476851851851852
+gemini-3.8-flash,a,Kyiv techno/rave (Ukrainian artists only),contained,gold_size,9,2.3333333333333335,36,0.10185185185185185
+gemini-3.8-flash,a,Mahraganat,raw,top3,16,3.0,120,0.21250000000000002
+gemini-3.8-flash,a,Mahraganat,raw,gold_size,16,1.75,120,0.15291666666666667
+gemini-3.8-flash,a,Mahraganat,canonical,top3,16,2.375,120,0.24083333333333332
+gemini-3.8-flash,a,Mahraganat,canonical,gold_size,16,1.6875,120,0.1613888888888889
+gemini-3.8-flash,a,Mahraganat,contained,top3,16,2.0625,120,0.30472222222222217
+gemini-3.8-flash,a,Mahraganat,contained,gold_size,16,1.5625,120,0.3363888888888889
+gemini-3.8-flash,a,Neoperreo,raw,top3,27,2.925925925925926,351,0.16073124406457742
+gemini-3.8-flash,a,Neoperreo,raw,gold_size,27,2.3703703703703702,351,0.13812915479582144
+gemini-3.8-flash,a,Neoperreo,canonical,top3,27,2.888888888888889,351,0.17293447293447295
+gemini-3.8-flash,a,Neoperreo,canonical,gold_size,27,2.3333333333333335,351,0.14715099715099714
+gemini-3.8-flash,a,Neoperreo,contained,top3,27,2.8518518518518516,351,0.1891263057929725
+gemini-3.8-flash,a,Neoperreo,contained,gold_size,27,2.3333333333333335,351,0.1564102564102564
+gemini-3.8-flash,a,ALL (mean of scenes),raw,top3,138,2.9782608695652173,2797,0.18790443969610637
+gemini-3.8-flash,a,ALL (mean of scenes),raw,gold_size,138,1.9782608695652173,2797,0.1639544074752408
+gemini-3.8-flash,a,ALL (mean of scenes),canonical,top3,138,2.8840579710144927,2797,0.20204026760276758
+gemini-3.8-flash,a,ALL (mean of scenes),canonical,gold_size,138,1.963768115942029,2797,0.16773893467643466
+gemini-3.8-flash,a,ALL (mean of scenes),contained,top3,138,2.449275362318841,2797,0.23280872676706008
+gemini-3.8-flash,a,ALL (mean of scenes),contained,gold_size,138,1.8768115942028984,2797,0.24042684167684172
+gemini-3.8-flash,a,ALL (pooled pairs),raw,top3,138,2.9782608695652173,2797,0.31038016922893574
+gemini-3.8-flash,a,ALL (pooled pairs),raw,gold_size,138,1.9782608695652173,2797,0.2918066976522464
+gemini-3.8-flash,a,ALL (pooled pairs),canonical,top3,138,2.8840579710144927,2797,0.33092599213442975
+gemini-3.8-flash,a,ALL (pooled pairs),canonical,gold_size,138,1.963768115942029,2797,0.29340960552973416
+gemini-3.8-flash,a,ALL (pooled pairs),contained,top3,138,2.449275362318841,2797,0.3377070670956978
+gemini-3.8-flash,a,ALL (pooled pairs),contained,gold_size,138,1.8768115942028984,2797,0.3890179954713384
+gemini-3.8-flash,c,Amapiano (control),raw,top3,67,2.8955223880597014,2211,0.21168400422131764
+gemini-3.8-flash,c,Amapiano (control),raw,gold_size,67,1.5820895522388059,2211,0.20838986883763003
+gemini-3.8-flash,c,Amapiano (control),canonical,top3,67,2.8805970149253732,2211,0.21505352027740082
+gemini-3.8-flash,c,Amapiano (control),canonical,gold_size,67,1.5671641791044777,2211,0.21086235489220564
+gemini-3.8-flash,c,Amapiano (control),contained,top3,67,2.4328358208955225,2211,0.2812829790441731
+gemini-3.8-flash,c,Amapiano (control),contained,gold_size,67,1.4776119402985075,2211,0.4486356098296397
+gemini-3.8-flash,c,Asian Underground,raw,top3,23,3.0,253,0.12292490118577076
+gemini-3.8-flash,c,Asian Underground,raw,gold_size,23,2.4347826086956523,253,0.12845849802371542
+gemini-3.8-flash,c,Asian Underground,canonical,top3,23,3.0,253,0.12411067193675888
+gemini-3.8-flash,c,Asian Underground,canonical,gold_size,23,2.4347826086956523,253,0.12964426877470359
+gemini-3.8-flash,c,Asian Underground,contained,top3,23,2.869565217391304,253,0.13873517786561262
+gemini-3.8-flash,c,Asian Underground,contained,gold_size,23,2.4347826086956523,253,0.14466403162055336
+gemini-3.8-flash,c,Kyiv techno/rave (Ukrainian artists only),raw,top3,14,3.0,91,0.08241758241758242
+gemini-3.8-flash,c,Kyiv techno/rave (Ukrainian artists only),raw,gold_size,14,2.2857142857142856,91,0.029120879120879125
+gemini-3.8-flash,c,Kyiv techno/rave (Ukrainian artists only),canonical,top3,14,3.0,91,0.08241758241758242
+gemini-3.8-flash,c,Kyiv techno/rave (Ukrainian artists only),canonical,gold_size,14,2.2857142857142856,91,0.029120879120879125
+gemini-3.8-flash,c,Kyiv techno/rave (Ukrainian artists only),contained,top3,14,2.857142857142857,91,0.10879120879120875
+gemini-3.8-flash,c,Kyiv techno/rave (Ukrainian artists only),contained,gold_size,14,2.2142857142857144,91,0.06483516483516485
+gemini-3.8-flash,c,Mahraganat,raw,top3,17,3.0,136,0.12867647058823528
+gemini-3.8-flash,c,Mahraganat,raw,gold_size,17,1.7058823529411764,136,0.08198529411764705
+gemini-3.8-flash,c,Mahraganat,canonical,top3,17,2.5294117647058822,136,0.17267156862745098
+gemini-3.8-flash,c,Mahraganat,canonical,gold_size,17,1.7058823529411764,136,0.13431372549019607
+gemini-3.8-flash,c,Mahraganat,contained,top3,17,2.2941176470588234,136,0.23124999999999998
+gemini-3.8-flash,c,Mahraganat,contained,gold_size,17,1.7058823529411764,136,0.27769607843137256
+gemini-3.8-flash,c,Neoperreo,raw,top3,36,2.9722222222222223,630,0.1388888888888889
+gemini-3.8-flash,c,Neoperreo,raw,gold_size,36,2.25,630,0.09820105820105819
+gemini-3.8-flash,c,Neoperreo,canonical,top3,36,2.9166666666666665,630,0.14198412698412696
+gemini-3.8-flash,c,Neoperreo,canonical,gold_size,36,2.1944444444444446,630,0.10087301587301586
+gemini-3.8-flash,c,Neoperreo,contained,top3,36,2.7777777777777777,630,0.17404761904761906
+gemini-3.8-flash,c,Neoperreo,contained,gold_size,36,2.1666666666666665,630,0.13129629629629627
+gemini-3.8-flash,c,ALL (mean of scenes),raw,top3,157,2.949044585987261,3321,0.13691836946035899
+gemini-3.8-flash,c,ALL (mean of scenes),raw,gold_size,157,1.9363057324840764,3321,0.10923111966018598
+gemini-3.8-flash,c,ALL (mean of scenes),canonical,top3,157,2.878980891719745,3321,0.14724749404866402
+gemini-3.8-flash,c,ALL (mean of scenes),canonical,gold_size,157,1.9171974522292994,3321,0.12096284883020006
+gemini-3.8-flash,c,ALL (mean of scenes),contained,top3,157,2.5987261146496814,3321,0.1868213969497227
+gemini-3.8-flash,c,ALL (mean of scenes),contained,gold_size,157,1.8662420382165605,3321,0.21342543620260535
+gemini-3.8-flash,c,ALL (pooled pairs),raw,top3,157,2.949044585987261,3321,0.18417143430693567
+gemini-3.8-flash,c,ALL (pooled pairs),raw,gold_size,157,1.9363057324840764,3321,0.1713088427180568
+gemini-3.8-flash,c,ALL (pooled pairs),canonical,top3,157,2.878980891719745,3321,0.18889390745759307
+gemini-3.8-flash,c,ALL (pooled pairs),canonical,gold_size,157,1.9171974522292994,3321,0.17569507176553248
+gemini-3.8-flash,c,ALL (pooled pairs),contained,top3,157,2.5987261146496814,3321,0.2433052293485898
+gemini-3.8-flash,c,ALL (pooled pairs),contained,gold_size,157,1.8662420382165605,3321,0.34776171835792435
+gold-B,-,Amapiano (control),raw,top3,67,1.5970149253731343,2211,0.5948515000753807
+gold-B,-,Amapiano (control),raw,gold_size,67,1.5970149253731343,2211,0.5948515000753807
+gold-B,-,Amapiano (control),canonical,top3,67,1.5970149253731343,2211,0.5948515000753807
+gold-B,-,Amapiano (control),canonical,gold_size,67,1.5970149253731343,2211,0.5948515000753807
+gold-B,-,Amapiano (control),contained,top3,67,1.5970149253731343,2211,0.5948515000753807
+gold-B,-,Amapiano (control),contained,gold_size,67,1.5970149253731343,2211,0.5948515000753807
+gold-B,-,Asian Underground,raw,top3,24,2.375,276,0.26050724637681155
+gold-B,-,Asian Underground,raw,gold_size,24,2.375,276,0.26050724637681155
+gold-B,-,Asian Underground,canonical,top3,24,2.375,276,0.26050724637681155
+gold-B,-,Asian Underground,canonical,gold_size,24,2.375,276,0.26050724637681155
+gold-B,-,Asian Underground,contained,top3,24,2.375,276,0.26050724637681155
+gold-B,-,Asian Underground,contained,gold_size,24,2.375,276,0.26050724637681155
+gold-B,-,Kyiv techno/rave (Ukrainian artists only),raw,top3,14,2.2857142857142856,91,0.10970695970695969
+gold-B,-,Kyiv techno/rave (Ukrainian artists only),raw,gold_size,14,2.2857142857142856,91,0.10970695970695969
+gold-B,-,Kyiv techno/rave (Ukrainian artists only),canonical,top3,14,2.2857142857142856,91,0.10970695970695969
+gold-B,-,Kyiv techno/rave (Ukrainian artists only),canonical,gold_size,14,2.2857142857142856,91,0.10970695970695969
+gold-B,-,Kyiv techno/rave (Ukrainian artists only),contained,top3,14,2.2857142857142856,91,0.10970695970695969
+gold-B,-,Kyiv techno/rave (Ukrainian artists only),contained,gold_size,14,2.2857142857142856,91,0.10970695970695969
+gold-B,-,Mahraganat,raw,top3,18,1.6666666666666667,153,0.5638344226579519
+gold-B,-,Mahraganat,raw,gold_size,18,1.6666666666666667,153,0.5638344226579519
+gold-B,-,Mahraganat,canonical,top3,18,1.6666666666666667,153,0.5638344226579519
+gold-B,-,Mahraganat,canonical,gold_size,18,1.6666666666666667,153,0.5638344226579519
+gold-B,-,Mahraganat,contained,top3,18,1.6666666666666667,153,0.5638344226579519
+gold-B,-,Mahraganat,contained,gold_size,18,1.6666666666666667,153,0.5638344226579519
+gold-B,-,Neoperreo,raw,top3,36,2.2777777777777777,630,0.29023809523809524
+gold-B,-,Neoperreo,raw,gold_size,36,2.2777777777777777,630,0.29023809523809524
+gold-B,-,Neoperreo,canonical,top3,36,2.2777777777777777,630,0.29023809523809524
+gold-B,-,Neoperreo,canonical,gold_size,36,2.2777777777777777,630,0.29023809523809524
+gold-B,-,Neoperreo,contained,top3,36,2.2777777777777777,630,0.29023809523809524
+gold-B,-,Neoperreo,contained,gold_size,36,2.2777777777777777,630,0.29023809523809524
+gold-B,-,ALL (mean of scenes),raw,top3,159,1.9371069182389937,3361,0.3638276448110398
+gold-B,-,ALL (mean of scenes),raw,gold_size,159,1.9371069182389937,3361,0.3638276448110398
+gold-B,-,ALL (mean of scenes),canonical,top3,159,1.9371069182389937,3361,0.3638276448110398
+gold-B,-,ALL (mean of scenes),canonical,gold_size,159,1.9371069182389937,3361,0.3638276448110398
+gold-B,-,ALL (mean of scenes),contained,top3,159,1.9371069182389937,3361,0.3638276448110398
+gold-B,-,ALL (mean of scenes),contained,gold_size,159,1.9371069182389937,3361,0.3638276448110398
+gold-B,-,ALL (pooled pairs),raw,top3,159,1.9371069182389937,3361,0.4957502727362888
+gold-B,-,ALL (pooled pairs),raw,gold_size,159,1.9371069182389937,3361,0.4957502727362888
+gold-B,-,ALL (pooled pairs),canonical,top3,159,1.9371069182389937,3361,0.4957502727362888
+gold-B,-,ALL (pooled pairs),canonical,gold_size,159,1.9371069182389937,3361,0.4957502727362888
+gold-B,-,ALL (pooled pairs),contained,top3,159,1.9371069182389937,3361,0.4957502727362888
+gold-B,-,ALL (pooled pairs),contained,gold_size,159,1.9371069182389937,3361,0.4957502727362888
+gpt-5.4-mini,a,Amapiano (control),raw,top3,57,2.6315789473684212,1596,0.29583333333333334
+gpt-5.4-mini,a,Amapiano (control),raw,gold_size,57,1.5964912280701755,1596,0.2561821219715957
+gpt-5.4-mini,a,Amapiano (control),canonical,top3,57,2.6315789473684212,1596,0.2974310776942356
+gpt-5.4-mini,a,Amapiano (control),canonical,gold_size,57,1.5964912280701755,1596,0.2561821219715957
+gpt-5.4-mini,a,Amapiano (control),contained,top3,57,2.1578947368421053,1596,0.4260233918128655
+gpt-5.4-mini,a,Amapiano (control),contained,gold_size,57,1.4736842105263157,1596,0.4733813700918964
+gpt-5.4-mini,a,Asian Underground,raw,top3,15,2.8666666666666667,105,0.07333333333333332
+gpt-5.4-mini,a,Asian Underground,raw,gold_size,15,2.6,105,0.08222222222222222
+gpt-5.4-mini,a,Asian Underground,canonical,top3,15,2.8666666666666667,105,0.08761904761904761
+gpt-5.4-mini,a,Asian Underground,canonical,gold_size,15,2.6,105,0.0965079365079365
+gpt-5.4-mini,a,Asian Underground,contained,top3,15,2.8666666666666667,105,0.10285714285714287
+gpt-5.4-mini,a,Asian Underground,contained,gold_size,15,2.6,105,0.11174603174603172
+gpt-5.4-mini,a,Kyiv techno/rave (Ukrainian artists only),raw,top3,1,1.0,0,
+gpt-5.4-mini,a,Kyiv techno/rave (Ukrainian artists only),raw,gold_size,1,1.0,0,
+gpt-5.4-mini,a,Kyiv techno/rave (Ukrainian artists only),canonical,top3,1,1.0,0,
+gpt-5.4-mini,a,Kyiv techno/rave (Ukrainian artists only),canonical,gold_size,1,1.0,0,
+gpt-5.4-mini,a,Kyiv techno/rave (Ukrainian artists only),contained,top3,1,1.0,0,
+gpt-5.4-mini,a,Kyiv techno/rave (Ukrainian artists only),contained,gold_size,1,1.0,0,
+gpt-5.4-mini,a,Mahraganat,raw,top3,9,3.0,36,0.11944444444444444
+gpt-5.4-mini,a,Mahraganat,raw,gold_size,9,1.8888888888888888,36,0.09212962962962962
+gpt-5.4-mini,a,Mahraganat,canonical,top3,9,3.0,36,0.11944444444444444
+gpt-5.4-mini,a,Mahraganat,canonical,gold_size,9,1.8888888888888888,36,0.09212962962962962
+gpt-5.4-mini,a,Mahraganat,contained,top3,9,2.5555555555555554,36,0.1435185185185185
+gpt-5.4-mini,a,Mahraganat,contained,gold_size,9,1.7777777777777777,36,0.13518518518518516
+gpt-5.4-mini,a,Neoperreo,raw,top3,20,2.8,190,0.1402631578947368
+gpt-5.4-mini,a,Neoperreo,raw,gold_size,20,2.4,190,0.08105263157894735
+gpt-5.4-mini,a,Neoperreo,canonical,top3,20,2.8,190,0.1402631578947368
+gpt-5.4-mini,a,Neoperreo,canonical,gold_size,20,2.4,190,0.08105263157894735
+gpt-5.4-mini,a,Neoperreo,contained,top3,20,2.75,190,0.16859649122807016
+gpt-5.4-mini,a,Neoperreo,contained,gold_size,20,2.35,190,0.10368421052631577
+gpt-5.4-mini,a,ALL (mean of scenes),raw,top3,102,2.715686274509804,1927,0.157218567251462
+gpt-5.4-mini,a,ALL (mean of scenes),raw,gold_size,102,1.9215686274509804,1927,0.12789665135059872
+gpt-5.4-mini,a,ALL (mean of scenes),canonical,top3,102,2.715686274509804,1927,0.16118943191311613
+gpt-5.4-mini,a,ALL (mean of scenes),canonical,gold_size,102,1.9215686274509804,1927,0.13146807992202728
+gpt-5.4-mini,a,ALL (mean of scenes),contained,top3,102,2.4019607843137254,1927,0.21024888610414927
+gpt-5.4-mini,a,ALL (mean of scenes),contained,gold_size,102,1.8333333333333333,1927,0.20599919938735728
+gpt-5.4-mini,a,ALL (pooled pairs),raw,top3,102,2.715686274509804,1927,0.2650752464971458
+gpt-5.4-mini,a,ALL (pooled pairs),raw,gold_size,102,1.9215686274509804,1927,0.22637087009167964
+gpt-5.4-mini,a,ALL (pooled pairs),canonical,top3,102,2.715686274509804,1927,0.2671769590036326
+gpt-5.4-mini,a,ALL (pooled pairs),canonical,gold_size,102,1.9215686274509804,1927,0.22714928213111918
+gpt-5.4-mini,a,ALL (pooled pairs),contained,top3,102,2.4019607843137254,1927,0.3777547137173499
+gpt-5.4-mini,a,ALL (pooled pairs),contained,gold_size,102,1.8333333333333333,1927,0.41090641757481405
+gpt-5.4-mini,c,Amapiano (control),raw,top3,67,2.8358208955223883,2211,0.2006407357153626
+gpt-5.4-mini,c,Amapiano (control),raw,gold_size,67,1.5671641791044777,2211,0.17969244685662594
+gpt-5.4-mini,c,Amapiano (control),canonical,top3,67,2.8358208955223883,2211,0.20364088647670736
+gpt-5.4-mini,c,Amapiano (control),canonical,gold_size,67,1.5671641791044777,2211,0.18018242122719735
+gpt-5.4-mini,c,Amapiano (control),contained,top3,67,2.208955223880597,2211,0.2865973164480627
+gpt-5.4-mini,c,Amapiano (control),contained,gold_size,67,1.492537313432836,2211,0.4862053369516056
+gpt-5.4-mini,c,Asian Underground,raw,top3,24,3.0,276,0.06050724637681159
+gpt-5.4-mini,c,Asian Underground,raw,gold_size,24,2.375,276,0.04541062801932366
+gpt-5.4-mini,c,Asian Underground,canonical,top3,24,3.0,276,0.0641304347826087
+gpt-5.4-mini,c,Asian Underground,canonical,gold_size,24,2.375,276,0.04794685990338165
+gpt-5.4-mini,c,Asian Underground,contained,top3,24,2.7916666666666665,276,0.08707729468599033
+gpt-5.4-mini,c,Asian Underground,contained,gold_size,24,2.2916666666666665,276,0.07071256038647343
+gpt-5.4-mini,c,Kyiv techno/rave (Ukrainian artists only),raw,top3,14,3.0,91,0.05384615384615385
+gpt-5.4-mini,c,Kyiv techno/rave (Ukrainian artists only),raw,gold_size,14,2.2857142857142856,91,0.03754578754578755
+gpt-5.4-mini,c,Kyiv techno/rave (Ukrainian artists only),canonical,top3,14,3.0,91,0.05384615384615385
+gpt-5.4-mini,c,Kyiv techno/rave (Ukrainian artists only),canonical,gold_size,14,2.2857142857142856,91,0.03754578754578755
+gpt-5.4-mini,c,Kyiv techno/rave (Ukrainian artists only),contained,top3,14,2.642857142857143,91,0.09853479853479852
+gpt-5.4-mini,c,Kyiv techno/rave (Ukrainian artists only),contained,gold_size,14,2.0714285714285716,91,0.0706959706959707
+gpt-5.4-mini,c,Mahraganat,raw,top3,18,2.9444444444444446,153,0.07026143790849673
+gpt-5.4-mini,c,Mahraganat,raw,gold_size,18,1.6666666666666667,153,0.04084967320261438
+gpt-5.4-mini,c,Mahraganat,canonical,top3,18,2.5,153,0.115359477124183
+gpt-5.4-mini,c,Mahraganat,canonical,gold_size,18,1.6666666666666667,153,0.06971677559912853
+gpt-5.4-mini,c,Mahraganat,contained,top3,18,2.0555555555555554,153,0.1881263616557734
+gpt-5.4-mini,c,Mahraganat,contained,gold_size,18,1.6111111111111112,153,0.21481481481481482
+gpt-5.4-mini,c,Neoperreo,raw,top3,36,2.9722222222222223,630,0.10306878306878307
+gpt-5.4-mini,c,Neoperreo,raw,gold_size,36,2.2777777777777777,630,0.0835185185185185
+gpt-5.4-mini,c,Neoperreo,canonical,top3,36,2.861111111111111,630,0.12484126984126985
+gpt-5.4-mini,c,Neoperreo,canonical,gold_size,36,2.2222222222222223,630,0.10050264550264551
+gpt-5.4-mini,c,Neoperreo,contained,top3,36,2.5555555555555554,630,0.16825396825396827
+gpt-5.4-mini,c,Neoperreo,contained,gold_size,36,2.0,630,0.13981481481481484
+gpt-5.4-mini,c,ALL (mean of scenes),raw,top3,159,2.9182389937106916,3361,0.09766487138312156
+gpt-5.4-mini,c,ALL (mean of scenes),raw,gold_size,159,1.9245283018867925,3361,0.077403410828574
+gpt-5.4-mini,c,ALL (mean of scenes),canonical,top3,159,2.842767295597484,3361,0.11236364441418453
+gpt-5.4-mini,c,ALL (mean of scenes),canonical,gold_size,159,1.9119496855345912,3361,0.08717889795562812
+gpt-5.4-mini,c,ALL (mean of scenes),contained,top3,159,2.3962264150943398,3361,0.16571794791571864
+gpt-5.4-mini,c,ALL (mean of scenes),contained,gold_size,159,1.7924528301886793,3361,0.19644869953273586
+gpt-5.4-mini,c,ALL (pooled pairs),raw,top3,159,2.9182389937106916,3361,0.16093424576019041
+gpt-5.4-mini,c,ALL (pooled pairs),raw,gold_size,159,1.9245283018867925,3361,0.14046910641674104
+gpt-5.4-mini,c,ALL (pooled pairs),canonical,top3,159,2.842767295597484,3361,0.16933948229693543
+gpt-5.4-mini,c,ALL (pooled pairs),canonical,gold_size,159,1.9119496855345912,3361,0.1454973718139443
+gpt-5.4-mini,c,ALL (pooled pairs),contained,top3,159,2.3962264150943398,3361,0.2384558167212139
+gpt-5.4-mini,c,ALL (pooled pairs),contained,gold_size,159,1.7924528301886793,3361,0.36355251413269857
+mistral-large-4-0,a,Amapiano (control),raw,top3,49,2.7142857142857144,1176,0.07912414965986395
+mistral-large-4-0,a,Amapiano (control),raw,gold_size,49,1.653061224489796,1176,0.046754535147392286
+mistral-large-4-0,a,Amapiano (control),canonical,top3,49,2.510204081632653,1176,0.0915532879818594
+mistral-large-4-0,a,Amapiano (control),canonical,gold_size,49,1.6122448979591837,1176,0.050099206349206345
+mistral-large-4-0,a,Amapiano (control),contained,top3,49,2.142857142857143,1176,0.11889172335600906
+mistral-large-4-0,a,Amapiano (control),contained,gold_size,49,1.530612244897959,1176,0.08503401360544217
+mistral-large-4-0,a,Asian Underground,raw,top3,20,2.8,190,0.02
+mistral-large-4-0,a,Asian Underground,raw,gold_size,20,2.35,190,0.01824561403508772
+mistral-large-4-0,a,Asian Underground,canonical,top3,20,2.7,190,0.02368421052631579
+mistral-large-4-0,a,Asian Underground,canonical,gold_size,20,2.25,190,0.021666666666666664
+mistral-large-4-0,a,Asian Underground,contained,top3,20,2.2,190,0.036052631578947364
+mistral-large-4-0,a,Asian Underground,contained,gold_size,20,1.9,190,0.040964912280701746
+mistral-large-4-0,a,Kyiv techno/rave (Ukrainian artists only),raw,top3,5,2.4,10,0.03333333333333333
+mistral-large-4-0,a,Kyiv techno/rave (Ukrainian artists only),raw,gold_size,5,2.2,10,0.0
+mistral-large-4-0,a,Kyiv techno/rave (Ukrainian artists only),canonical,top3,5,2.4,10,0.03333333333333333
+mistral-large-4-0,a,Kyiv techno/rave (Ukrainian artists only),canonical,gold_size,5,2.2,10,0.0
+mistral-large-4-0,a,Kyiv techno/rave (Ukrainian artists only),contained,top3,5,2.4,10,0.03333333333333333
+mistral-large-4-0,a,Kyiv techno/rave (Ukrainian artists only),contained,gold_size,5,2.2,10,0.0
+mistral-large-4-0,a,Mahraganat,raw,top3,11,2.909090909090909,55,0.0793939393939394
+mistral-large-4-0,a,Mahraganat,raw,gold_size,11,1.8181818181818181,55,0.05575757575757576
+mistral-large-4-0,a,Mahraganat,canonical,top3,11,2.6363636363636362,55,0.09696969696969698
+mistral-large-4-0,a,Mahraganat,canonical,gold_size,11,1.7272727272727273,55,0.0693939393939394
+mistral-large-4-0,a,Mahraganat,contained,top3,11,2.1818181818181817,55,0.13242424242424242
+mistral-large-4-0,a,Mahraganat,contained,gold_size,11,1.5454545454545454,55,0.09303030303030302
+mistral-large-4-0,a,Neoperreo,raw,top3,21,2.9047619047619047,210,0.0230952380952381
+mistral-large-4-0,a,Neoperreo,raw,gold_size,21,2.4761904761904763,210,0.023333333333333334
+mistral-large-4-0,a,Neoperreo,canonical,top3,21,2.857142857142857,210,0.03214285714285714
+mistral-large-4-0,a,Neoperreo,canonical,gold_size,21,2.4285714285714284,210,0.03238095238095238
+mistral-large-4-0,a,Neoperreo,contained,top3,21,2.619047619047619,210,0.0392063492063492
+mistral-large-4-0,a,Neoperreo,contained,gold_size,21,2.2857142857142856,210,0.039047619047619046
+mistral-large-4-0,a,ALL (mean of scenes),raw,top3,106,2.7735849056603774,1641,0.046989332096474955
+mistral-large-4-0,a,ALL (mean of scenes),raw,gold_size,106,1.990566037735849,1641,0.028818211654677822
+mistral-large-4-0,a,ALL (mean of scenes),canonical,top3,106,2.6226415094339623,1641,0.055536677190812525
+mistral-large-4-0,a,ALL (mean of scenes),canonical,gold_size,106,1.9339622641509433,1641,0.03470815295815295
+mistral-large-4-0,a,ALL (mean of scenes),contained,top3,106,2.2641509433962264,1641,0.07198165597977627
+mistral-large-4-0,a,ALL (mean of scenes),contained,gold_size,106,1.7830188679245282,1641,0.051615369592813196
+mistral-large-4-0,a,ALL (pooled pairs),raw,top3,106,2.7735849056603774,1641,0.0648385131017672
+mistral-large-4-0,a,ALL (pooled pairs),raw,gold_size,106,1.990566037735849,1641,0.04047328864513508
+mistral-large-4-0,a,ALL (pooled pairs),canonical,top3,106,2.6226415094339623,1641,0.07591915498679666
+mistral-large-4-0,a,ALL (pooled pairs),canonical,gold_size,106,1.9339622641509433,1641,0.04488117001828153
+mistral-large-4-0,a,ALL (pooled pairs),contained,top3,106,2.2641509433962264,1641,0.09903514117408084
+mistral-large-4-0,a,ALL (pooled pairs),contained,gold_size,106,1.7830188679245282,1641,0.07379646556977452
+mistral-large-4-0,c,Amapiano (control),raw,top3,67,2.8507462686567164,2211,0.22320970903060455
+mistral-large-4-0,c,Amapiano (control),raw,gold_size,67,1.5970149253731343,2211,0.14605759083371023
+mistral-large-4-0,c,Amapiano (control),canonical,top3,67,2.8358208955223883,2211,0.23494647972259913
+mistral-large-4-0,c,Amapiano (control),canonical,gold_size,67,1.5820895522388059,2211,0.15684456505352026
+mistral-large-4-0,c,Amapiano (control),contained,top3,67,2.283582089552239,2211,0.2827302879541685
+mistral-large-4-0,c,Amapiano (control),contained,gold_size,67,1.507462686567164,2211,0.35315845017337555
+mistral-large-4-0,c,Asian Underground,raw,top3,22,3.0,231,0.03463203463203464
+mistral-large-4-0,c,Asian Underground,raw,gold_size,22,2.409090909090909,231,0.0272005772005772
+mistral-large-4-0,c,Asian Underground,canonical,top3,22,3.0,231,0.04112554112554113
+mistral-large-4-0,c,Asian Underground,canonical,gold_size,22,2.409090909090909,231,0.03946608946608947
+mistral-large-4-0,c,Asian Underground,contained,top3,22,2.8181818181818183,231,0.06363636363636363
+mistral-large-4-0,c,Asian Underground,contained,gold_size,22,2.409090909090909,231,0.06089466089466089
+mistral-large-4-0,c,Kyiv techno/rave (Ukrainian artists only),raw,top3,14,2.9285714285714284,91,0.046153846153846156
+mistral-large-4-0,c,Kyiv techno/rave (Ukrainian artists only),raw,gold_size,14,2.2857142857142856,91,0.023626373626373626
+mistral-large-4-0,c,Kyiv techno/rave (Ukrainian artists only),canonical,top3,14,2.9285714285714284,91,0.046153846153846156
+mistral-large-4-0,c,Kyiv techno/rave (Ukrainian artists only),canonical,gold_size,14,2.2857142857142856,91,0.023626373626373626
+mistral-large-4-0,c,Kyiv techno/rave (Ukrainian artists only),contained,top3,14,2.7857142857142856,91,0.07765567765567766
+mistral-large-4-0,c,Kyiv techno/rave (Ukrainian artists only),contained,gold_size,14,2.2142857142857144,91,0.05586080586080586
+mistral-large-4-0,c,Mahraganat,raw,top3,17,3.0,136,0.0963235294117647
+mistral-large-4-0,c,Mahraganat,raw,gold_size,17,1.7058823529411764,136,0.0633578431372549
+mistral-large-4-0,c,Mahraganat,canonical,top3,17,2.7058823529411766,136,0.13762254901960785
+mistral-large-4-0,c,Mahraganat,canonical,gold_size,17,1.7058823529411764,136,0.11360294117647059
+mistral-large-4-0,c,Mahraganat,contained,top3,17,2.176470588235294,136,0.21899509803921569
+mistral-large-4-0,c,Mahraganat,contained,gold_size,17,1.588235294117647,136,0.26531862745098034
+mistral-large-4-0,c,Neoperreo,raw,top3,35,2.9714285714285715,595,0.11182072829131652
+mistral-large-4-0,c,Neoperreo,raw,gold_size,35,2.257142857142857,595,0.06644257703081233
+mistral-large-4-0,c,Neoperreo,canonical,top3,35,2.9714285714285715,595,0.13991596638655462
+mistral-large-4-0,c,Neoperreo,canonical,gold_size,35,2.257142857142857,595,0.08165266106442576
+mistral-large-4-0,c,Neoperreo,contained,top3,35,2.8,595,0.17918767507002803
+mistral-large-4-0,c,Neoperreo,contained,gold_size,35,2.1714285714285713,595,0.12408963585434173
+mistral-large-4-0,c,ALL (mean of scenes),raw,top3,155,2.92258064516129,3264,0.10242796950391331
+mistral-large-4-0,c,ALL (mean of scenes),raw,gold_size,155,1.935483870967742,3264,0.06533699236574567
+mistral-large-4-0,c,ALL (mean of scenes),canonical,top3,155,2.8838709677419354,3264,0.11995287648162978
+mistral-large-4-0,c,ALL (mean of scenes),canonical,gold_size,155,1.929032258064516,3264,0.08303852607737594
+mistral-large-4-0,c,ALL (mean of scenes),contained,top3,155,2.509677419354839,3264,0.16444102047109072
+mistral-large-4-0,c,ALL (mean of scenes),contained,gold_size,155,1.8580645161290323,3264,0.17186443604683288
+mistral-large-4-0,c,ALL (pooled pairs),raw,top3,155,2.92258064516129,3264,0.1793351715686274
+mistral-large-4-0,c,ALL (pooled pairs),raw,gold_size,155,1.935483870967742,3264,0.11627348856209149
+mistral-large-4-0,c,ALL (pooled pairs),canonical,top3,155,2.8838709677419354,3264,0.19458741830065363
+mistral-large-4-0,c,ALL (pooled pairs),canonical,gold_size,155,1.929032258064516,3264,0.12931474673202611
+mistral-large-4-0,c,ALL (pooled pairs),contained,top3,155,2.509677419354839,3264,0.2399765114379085
+mistral-large-4-0,c,ALL (pooled pairs),contained,gold_size,155,1.8580645161290323,3264,0.2787683823529412

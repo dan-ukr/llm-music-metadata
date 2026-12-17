@@ -1,0 +1,6 @@
+indicator,before,after,n
+MBID,4.0,8,19
+Deezer page,8.0,15,19
+>=1 MB tag (new MBIDs),,1,19
+>=1 MB genre (new MBIDs),,1,19
+Wikidata (new MBIDs),,1,19

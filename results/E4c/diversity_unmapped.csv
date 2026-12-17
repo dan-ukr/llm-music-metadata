@@ -1,0 +1,665 @@
+model,mode,label,count
+gemini-3.8-flash,a,south african amapiano,42
+mistral-large-4-0,c,south african amapiano scene,26
+gpt-5.4-mini,a,south african amapiano scene,18
+gemini-3.8-flash,c,south african house,14
+gemini-3.8-flash,c,south african amapiano,14
+gpt-5.4-mini,c,south african amapiano,13
+gpt-5.4-mini,c,south african amapiano scene,11
+gpt-5.4-mini,a,south african house,10
+gpt-5.4-mini,c,south african house,9
+claude-sonnet-5.5,a,south african house,6
+gemini-3.8-flash,c,south african amapiano scene,6
+gemini-3.8-flash,c,latin club,6
+gemini-3.8-flash,a,private school amapiano,4
+gemini-3.8-flash,c,soulful amapiano,4
+gemini-3.8-flash,a,south african house,4
+mistral-large-4-0,a,south african amapiano,4
+mistral-large-4-0,a,indie pop,4
+gpt-5.4-mini,c,south african dance,4
+gemini-3.8-flash,a,sgija,4
+gemini-3.8-flash,a,egyptian mahraganat,4
+gemini-3.8-flash,a,latin club,4
+gpt-5.4-mini,a,south african amapiano,3
+claude-sonnet-5.5,c,private school amapiano,3
+gpt-5.4-mini,c,soulful amapiano,3
+mistral-large-4-0,a,south african amapiano scene,3
+mistral-large-4-0,a,durban gqom scene,3
+claude-sonnet-5.5,a,private school amapiano,3
+mistral-large-4-0,a,uk drill,3
+gemini-3.8-flash,c,sgija,3
+gpt-5.4-mini,c,sgija,3
+gemini-3.8-flash,a,idm,3
+gemini-3.8-flash,c,idm,3
+gpt-5.4-mini,c,idm,3
+mistral-large-4-0,c,egyptian mahraganat scene,3
+claude-sonnet-5.5,c,latin electronic,3
+claude-sonnet-5.5,c,latin club,3
+gemini-3.8-flash,a,soulful amapiano,2
+gemini-3.8-flash,c,private school amapiano,2
+gpt-5.4-mini,c,private school amapiano,2
+mistral-large-4-0,c,private school amapiano,2
+claude-sonnet-5.5,c,soulful amapiano,2
+mistral-large-4-0,c,soulful amapiano,2
+gpt-5.4-mini,c,amapiano scene,2
+mistral-large-4-0,a,hard techno,2
+mistral-large-4-0,c,lekompo,2
+claude-sonnet-5.5,c,south african house,2
+mistral-large-4-0,c,pretoria amapiano scene,2
+claude-sonnet-5.5,c,quantum sound,2
+gemini-3.8-flash,c,quantum sound,2
+gpt-5.4-mini,c,quantum sound,2
+mistral-large-4-0,a,uk hip hop,2
+claude-sonnet-5.5,c,kwapi,2
+gemini-3.8-flash,c,kwapi,2
+gpt-5.4-mini,c,kwapi,2
+mistral-large-4-0,c,kwapi,2
+claude-sonnet-5.5,c,sgija,2
+gemini-3.8-flash,a,uk bhangra,2
+mistral-large-4-0,a,french touch,2
+mistral-large-4-0,a,conscious hip hop,2
+mistral-large-4-0,a,uk bhangra scene,2
+gpt-5.4-mini,c,latin pop,2
+gemini-3.8-flash,c,avant pop,2
+mistral-large-4-0,c,avant pop,2
+claude-sonnet-5.5,c,ukrainian techno scene,2
+gemini-3.8-flash,a,kyiv underground electronic scene,2
+gemini-3.8-flash,a,ukrainian experimental electronic scene,2
+mistral-large-4-0,c,idm,2
+gemini-3.8-flash,c,egyptian mahraganat,2
+claude-sonnet-5.5,c,egyptian shaabi,2
+gpt-5.4-mini,c,egyptian shaabi,2
+mistral-large-4-0,c,egyptian shaabi,2
+gpt-5.4-mini,c,egyptian mahraganat,2
+claude-sonnet-5.5,c,arabic pop,2
+gemini-3.8-flash,a,arabic pop,2
+gpt-5.4-mini,a,arabic pop,2
+gemini-3.8-flash,c,latin urban,2
+gemini-3.8-flash,a,tribal guarachero,2
+gemini-3.8-flash,a,global bass,2
+gpt-5.4-mini,c,guaracha,2
+gpt-5.4-mini,c,latin club,2
+gemini-3.8-flash,a,hyperpop,2
+mistral-large-4-0,a,hyperpop,2
+mistral-large-4-0,a,experimental pop,2
+mistral-large-4-0,a,french rap,2
+gpt-5.4-mini,a,latin club,2
+gemini-3.8-flash,a,cloud rap,2
+mistral-large-4-0,c,spanish trap scene,2
+mistral-large-4-0,c,afro yano,1
+gpt-5.4-mini,a,private school amapiano,1
+claude-sonnet-5.5,c,afro soul,1
+mistral-large-4-0,a,childrens,1
+gpt-5.4-mini,c,new amapiano scene,1
+mistral-large-4-0,a,j pop,1
+mistral-large-4-0,c,new amapiano scene,1
+mistral-large-4-0,a,bedroom pop,1
+gpt-5.4-mini,c,techno tinged amapiano,1
+mistral-large-4-0,a,funk 150 bpm,1
+mistral-large-4-0,a,brazilian bass,1
+mistral-large-4-0,c,sgidongo,1
+mistral-large-4-0,c,amapiano scene,1
+gpt-5.4-mini,c,afrosounds,1
+mistral-large-4-0,a,cape town drill scene,1
+claude-sonnet-5.5,a,pitori rap,1
+gemini-3.8-flash,a,barcadi,1
+mistral-large-4-0,c,pina tsa ko kasi,1
+claude-sonnet-5.5,a,south african house music scene,1
+claude-sonnet-5.5,c,gospel house,1
+gpt-5.4-mini,c,early amapiano movement,1
+mistral-large-4-0,c,early south african amapiano movement,1
+gpt-5.4-mini,c,afro inspired dance,1
+mistral-large-4-0,a,italian hard techno scene,1
+mistral-large-4-0,c,southern african amapiano scene,1
+claude-sonnet-5.5,a,uk afrobeats afroswing,1
+claude-sonnet-5.5,a,afroswing,1
+claude-sonnet-5.5,c,british ghanaian afrobeats afroswing scene,1
+claude-sonnet-5.5,c,afroswing,1
+gemini-3.8-flash,a,uk afrobeats,1
+gemini-3.8-flash,c,alté,1
+gemini-3.8-flash,c,highlife,1
+gpt-5.4-mini,c,alté,1
+gpt-5.4-mini,c,afroswing,1
+mistral-large-4-0,a,highlife,1
+mistral-large-4-0,c,global ghanaian music scene,1
+mistral-large-4-0,c,afroswing,1
+mistral-large-4-0,a,afro soul,1
+claude-sonnet-5.5,c,south african amapiano,1
+claude-sonnet-5.5,a,sepedi house,1
+claude-sonnet-5.5,c,lekompo,1
+claude-sonnet-5.5,c,bolobedu house,1
+gemini-3.8-flash,a,bolobedu house,1
+gemini-3.8-flash,c,lekompo,1
+gemini-3.8-flash,c,bolobedu house,1
+gpt-5.4-mini,c,bolobedu house lekompo scene,1
+gpt-5.4-mini,c,khelobedu house,1
+gpt-5.4-mini,c,bolobedu house,1
+mistral-large-4-0,a,south african gqom,1
+mistral-large-4-0,c,khelobedu house,1
+gpt-5.4-mini,c,the amapiano scene,1
+claude-sonnet-5.5,c,dance electronic,1
+gemini-3.8-flash,c,dance electronic,1
+gemini-3.8-flash,c,johannesburg amapiano scene,1
+gpt-5.4-mini,c,dance electronic,1
+mistral-large-4-0,a,puerto rican reggaeton scene,1
+mistral-large-4-0,c,johannesburg amapiano scene,1
+mistral-large-4-0,c,qgom,1
+mistral-large-4-0,a,swedish indie pop,1
+claude-sonnet-5.5,c,south african amapiano scene,1
+gpt-5.4-mini,a,uk drum and bass scene,1
+gpt-5.4-mini,a,jump up drum and bass,1
+claude-sonnet-5.5,a,french touch,1
+claude-sonnet-5.5,c,lo fi vocal vocaloid inspired chillhop scene,1
+claude-sonnet-5.5,c,lo fi hip hop,1
+claude-sonnet-5.5,c,chillhop,1
+gemini-3.8-flash,a,french touch,1
+gemini-3.8-flash,a,french pop,1
+gemini-3.8-flash,c,lo fi hip hop,1
+gemini-3.8-flash,c,chillhop,1
+gpt-5.4-mini,c,japanese lofi vocal chillhop scene,1
+gpt-5.4-mini,c,lofi hip hop,1
+gpt-5.4-mini,c,chill,1
+mistral-large-4-0,c,chillhop,1
+mistral-large-4-0,c,lofi hip hop,1
+gemini-3.8-flash,c,afropiano,1
+gpt-5.4-mini,c,afropiano,1
+claude-sonnet-5.5,a,afro trap,1
+mistral-large-4-0,c,quantum sound,1
+claude-sonnet-5.5,a,lesotho hip hop,1
+claude-sonnet-5.5,a,sesotho hip hop,1
+claude-sonnet-5.5,c,sesotho hip hop,1
+claude-sonnet-5.5,c,famo,1
+gemini-3.8-flash,a,sesotho hip hop,1
+gemini-3.8-flash,a,african hip hop,1
+gemini-3.8-flash,a,motswako,1
+gemini-3.8-flash,c,sesotho hip hop,1
+gemini-3.8-flash,c,famo,1
+gpt-5.4-mini,a,southern african hip hop,1
+gpt-5.4-mini,c,sesotho hip hop,1
+mistral-large-4-0,c,sesotho fashioneng,1
+mistral-large-4-0,c,sesotho hip hop,1
+gemini-3.8-flash,a,south african deep house,1
+gpt-5.4-mini,c,south african deep house,1
+mistral-large-4-0,a,soweto kwaito scene,1
+mistral-large-4-0,c,afrotech music scene,1
+gemini-3.8-flash,c,south african dance music scene,1
+gpt-5.4-mini,a,south african kwaito scene,1
+gpt-5.4-mini,c,south african dance music scene,1
+gemini-3.8-flash,a,quantum sound,1
+gemini-3.8-flash,c,harvard amapiano,1
+mistral-large-4-0,c,harvard amapiano,1
+gpt-5.4-mini,c,south african amapiano movement,1
+claude-sonnet-5.5,a,afro soul,1
+claude-sonnet-5.5,c,south african a cappella and amapiano scene,1
+gemini-3.8-flash,a,afro soul,1
+gpt-5.4-mini,c,south african acapella,1
+mistral-large-4-0,a,london drill,1
+gemini-3.8-flash,c,sgija movement,1
+gpt-5.4-mini,c,sgija movement within amapiano,1
+mistral-large-4-0,a,melodic trap,1
+mistral-large-4-0,c,sgija movement within south african amapiano,1
+mistral-large-4-0,c,sgija,1
+gpt-5.4-mini,a,indie pop,1
+gemini-3.8-flash,a,tsonga electro,1
+gpt-5.4-mini,a,tsonga rap,1
+gpt-5.4-mini,a,south african township dance,1
+gpt-5.4-mini,c,south african gqom,1
+gpt-5.4-mini,c,private school piano amapiano,1
+mistral-large-4-0,c,private school piano amapiano,1
+mistral-large-4-0,a,french trap,1
+claude-sonnet-5.5,c,mguzuguzu,1
+gemini-3.8-flash,c,mguzuguzu,1
+mistral-large-4-0,a,south african hip hop scene,1
+mistral-large-4-0,c,mguzuguzu,1
+gpt-5.4-mini,a,amapiano scene,1
+mistral-large-4-0,a,brazilian phonk scene,1
+mistral-large-4-0,a,brazilian phonk,1
+mistral-large-4-0,a,phonk,1
+gpt-5.4-mini,c,new age amapiano scene,1
+gpt-5.4-mini,c,south african pop,1
+mistral-large-4-0,c,new age amapiano scene,1
+gpt-5.4-mini,c,punjabi english fusion,1
+claude-sonnet-5.5,a,indian psychedelic raga rock fusion of the late 1960s 70s,1
+claude-sonnet-5.5,c,indian fusion,1
+claude-sonnet-5.5,c,jazz funk,1
+gemini-3.8-flash,a,indo western fusion,1
+gemini-3.8-flash,c,jazz funk,1
+gpt-5.4-mini,a,indian classical fusion,1
+gpt-5.4-mini,c,jazz funk,1
+mistral-large-4-0,a,1970s calcutta indo jazz fusion scene,1
+mistral-large-4-0,a,indo jazz fusion,1
+mistral-large-4-0,c,70s psychedelic underground scene,1
+mistral-large-4-0,c,jazz funk,1
+claude-sonnet-5.5,a,bhangramuffin,1
+claude-sonnet-5.5,a,reggae fusion,1
+claude-sonnet-5.5,c,bhangramuffin,1
+claude-sonnet-5.5,c,reggae fusion,1
+gemini-3.8-flash,a,reggae fusion,1
+gemini-3.8-flash,c,bhangramuffin,1
+gpt-5.4-mini,c,bhangramuffin,1
+gpt-5.4-mini,c,reggae fusion,1
+mistral-large-4-0,c,bhangramuffin,1
+mistral-large-4-0,c,reggae fusion,1
+mistral-large-4-0,c,eurodance,1
+claude-sonnet-5.5,a,electronic rock,1
+gpt-5.4-mini,a,uk asian underground,1
+gpt-5.4-mini,c,british asian underground,1
+mistral-large-4-0,c,outcaste records,1
+claude-sonnet-5.5,a,indian classical fusion,1
+gemini-3.8-flash,c,indian electronic music movement,1
+gpt-5.4-mini,a,indian electronic fusion,1
+gpt-5.4-mini,c,indian electronic music movement,1
+mistral-large-4-0,c,indias electronic music movement,1
+claude-sonnet-5.5,c,ambient dub,1
+gemini-3.8-flash,a,big beat,1
+gemini-3.8-flash,c,ambient dub,1
+gpt-5.4-mini,c,ambient dub,1
+mistral-large-4-0,a,american post rock,1
+mistral-large-4-0,a,post rock,1
+mistral-large-4-0,a,experimental rock,1
+mistral-large-4-0,c,ambient dub,1
+claude-sonnet-5.5,c,british asian bhangra scene,1
+claude-sonnet-5.5,c,dhol n bass,1
+gemini-3.8-flash,a,desi,1
+gemini-3.8-flash,c,uk bhangra,1
+gemini-3.8-flash,c,desi,1
+gpt-5.4-mini,c,desi remix,1
+mistral-large-4-0,c,uk bhangra scene,1
+mistral-large-4-0,c,uk bhangra,1
+claude-sonnet-5.5,c,bhangra movement,1
+gemini-3.8-flash,c,bhangra movement,1
+gpt-5.4-mini,c,the bhangra movement,1
+mistral-large-4-0,a,french house,1
+mistral-large-4-0,c,bhangra movement,1
+claude-sonnet-5.5,c,british hip hop,1
+gemini-3.8-flash,c,british hip hop,1
+gpt-5.4-mini,a,alternative hip hop,1
+gpt-5.4-mini,c,asian world dance,1
+mistral-large-4-0,a,alternative hip hop,1
+mistral-large-4-0,c,british rap,1
+claude-sonnet-5.5,a,british asian urban scene,1
+claude-sonnet-5.5,c,pop rap,1
+gemini-3.8-flash,a,dance pop,1
+gpt-5.4-mini,c,british asian mainstream crossover,1
+mistral-large-4-0,a,uk r&b,1
+claude-sonnet-5.5,c,dungeon family,1
+gemini-3.8-flash,a,dungeon family,1
+gemini-3.8-flash,a,psychedelic soul,1
+gemini-3.8-flash,c,dungeon family,1
+gpt-5.4-mini,a,alternative r&b,1
+mistral-large-4-0,c,dungeon family collective,1
+mistral-large-4-0,a,swedish hip hop scene,1
+mistral-large-4-0,a,swedish hip hop,1
+mistral-large-4-0,c,asian electronic music scene,1
+claude-sonnet-5.5,c,intelligent dance,1
+gemini-3.8-flash,c,post rave,1
+gpt-5.4-mini,c,post rave underground electronic scene,1
+mistral-large-4-0,c,experimental techno,1
+claude-sonnet-5.5,c,asian breakbeat,1
+gemini-3.8-flash,c,asian breakbeat,1
+gpt-5.4-mini,c,asian breakbeat,1
+mistral-large-4-0,a,new orleans hip hop,1
+mistral-large-4-0,a,southern hip hop,1
+mistral-large-4-0,a,cash money records,1
+mistral-large-4-0,c,asian breakbeat,1
+mistral-large-4-0,c,british electronic and fusion music scene,1
+mistral-large-4-0,c,jazz house,1
+claude-sonnet-5.5,a,british asian underground,1
+claude-sonnet-5.5,a,desi hip hop,1
+claude-sonnet-5.5,c,bhangra fusion,1
+gemini-3.8-flash,a,desi hip hop,1
+gpt-5.4-mini,c,desi hip hop,1
+mistral-large-4-0,a,uk bhangra,1
+claude-sonnet-5.5,c,instrumental funk,1
+claude-sonnet-5.5,c,soul jazz,1
+gemini-3.8-flash,c,deep funk revival,1
+gemini-3.8-flash,c,deep funk,1
+gpt-5.4-mini,c,james brown meters inspired funk,1
+gpt-5.4-mini,c,instrumental funk,1
+mistral-large-4-0,c,free funk,1
+claude-sonnet-5.5,a,british asian urban uk asian underground,1
+claude-sonnet-5.5,a,uk asian underground,1
+claude-sonnet-5.5,c,british asian underground,1
+gemini-3.8-flash,c,asian r&b,1
+gpt-5.4-mini,c,asian r&b,1
+mistral-large-4-0,c,asian r&b,1
+gpt-5.4-mini,c,british asian electronic,1
+claude-sonnet-5.5,a,garage punk,1
+claude-sonnet-5.5,a,post hardcore,1
+gemini-3.8-flash,a,desi rock,1
+mistral-large-4-0,a,indian rock,1
+mistral-large-4-0,a,soft rock,1
+mistral-large-4-0,c,desi rock,1
+gemini-3.8-flash,a,ambient dub,1
+gemini-3.8-flash,c,indo jazz fusion,1
+gpt-5.4-mini,c,indo jazz fusion,1
+mistral-large-4-0,c,indo jazz fusion,1
+gpt-5.4-mini,c,kashmiri singer songwriter scene,1
+gpt-5.4-mini,c,kashmiri folk,1
+claude-sonnet-5.5,c,kyiv underground electronic scene,1
+claude-sonnet-5.5,c,dungeon synth,1
+gemini-3.8-flash,c,kyiv underground electronic scene,1
+gemini-3.8-flash,c,dungeon synth,1
+gemini-3.8-flash,c,dreampunk,1
+gpt-5.4-mini,c,kyiv underground electronic scene,1
+gpt-5.4-mini,c,minimalism,1
+mistral-large-4-0,c,dungeon synth,1
+mistral-large-4-0,c,dream punk,1
+mistral-large-4-0,c,neoclassical,1
+claude-sonnet-5.5,c,chilean pop,1
+claude-sonnet-5.5,c,latin pop,1
+gemini-3.8-flash,c,pop romántico latino,1
+gemini-3.8-flash,c,soft pop,1
+gemini-3.8-flash,c,latin pop,1
+gpt-5.4-mini,c,soft pop,1
+gpt-5.4-mini,c,pop romántico latino,1
+mistral-large-4-0,c,soft pop,1
+mistral-large-4-0,c,indie pop,1
+claude-sonnet-5.5,c,ukrainian ambient and experimental scene,1
+gemini-3.8-flash,c,ukrainian ambient and experimental scene,1
+gpt-5.4-mini,c,ukrainian ambient and experimental scene,1
+gpt-5.4-mini,c,new age,1
+mistral-large-4-0,c,ukrainian ambient and experimental scene,1
+gpt-5.4-mini,c,dub techno,1
+claude-sonnet-5.5,c,breakcore,1
+gemini-3.8-flash,c,breakcore,1
+gpt-5.4-mini,c,fractured electronic,1
+gpt-5.4-mini,c,breakcore,1
+mistral-large-4-0,c,kyiv experimental electronic scene,1
+mistral-large-4-0,c,breakcore,1
+mistral-large-4-0,c,flashcore,1
+claude-sonnet-5.5,c,kyiv underground electronic rave scene,1
+gemini-3.8-flash,a,leftfield bass,1
+gpt-5.4-mini,c,kyiv underground electronic rave scene,1
+gpt-5.4-mini,c,forward thinking electronic,1
+mistral-large-4-0,c,kyiv underground rave scene,1
+gemini-3.8-flash,c,glitch,1
+gpt-5.4-mini,c,underground electro acid scene,1
+gemini-3.8-flash,c,kyiv electronic music scene,1
+mistral-large-4-0,a,darkwave,1
+mistral-large-4-0,c,berlin techno scene,1
+claude-sonnet-5.5,c,ukrainian experimental music scene,1
+gemini-3.8-flash,c,ukrainian experimental music scene,1
+gpt-5.4-mini,c,ukraines experimental scene,1
+gpt-5.4-mini,c,avant garde,1
+mistral-large-4-0,c,ukraines experimental scene,1
+mistral-large-4-0,c,avant garde,1
+gemini-3.8-flash,a,hard techno,1
+mistral-large-4-0,a,breakcore,1
+mistral-large-4-0,a,digital hardcore,1
+mistral-large-4-0,c,new wave of ukrainian techno producers,1
+claude-sonnet-5.5,c,ukrainian underground techno scene,1
+claude-sonnet-5.5,c,detroit techno,1
+gemini-3.8-flash,c,ukrainian techno scene,1
+gpt-5.4-mini,c,detroit techno,1
+mistral-large-4-0,c,hard techno,1
+claude-sonnet-5.5,c,kyiv experimental electronic scene,1
+gemini-3.8-flash,c,ukrainian experimental scene,1
+gpt-5.4-mini,c,ukrainian experimental scene,1
+mistral-large-4-0,a,blog house,1
+mistral-large-4-0,a,electro house,1
+mistral-large-4-0,c,pep gaffe collective,1
+claude-sonnet-5.5,c,ukrainian experimental electronic media art scene,1
+claude-sonnet-5.5,c,idm,1
+gemini-3.8-flash,a,algorithmic,1
+gemini-3.8-flash,a,sound art,1
+mistral-large-4-0,c,ukrainian experimental electronic music scene,1
+gemini-3.8-flash,a,dark techno,1
+mistral-large-4-0,a,alternative r&b,1
+mistral-large-4-0,c,second generation egyptian mahraganat scene,1
+claude-sonnet-5.5,c,egyptian hip hop scene,1
+gemini-3.8-flash,a,arabic trap,1
+gpt-5.4-mini,a,egyptian rap scene,1
+gpt-5.4-mini,c,modern egyptian hip hop scene,1
+mistral-large-4-0,c,modern egyptian hip hop scene,1
+claude-sonnet-5.5,c,mahraganat scene of salam city cairo,1
+mistral-large-4-0,a,egyptian hip hop scene,1
+gemini-3.8-flash,a,cairo mahraganat scene,1
+gpt-5.4-mini,c,egyptian mahragan,1
+gpt-5.4-mini,c,egyptian mahraganat electro shaabi,1
+gemini-3.8-flash,c,egyptian shaabi,1
+claude-sonnet-5.5,c,egyptian pop,1
+gemini-3.8-flash,c,egyptian pop,1
+gpt-5.4-mini,a,egyptian shaabi mahraganat scene,1
+mistral-large-4-0,a,cairo alternative rock scene,1
+mistral-large-4-0,a,liquid funk,1
+mistral-large-4-0,a,neurofunk,1
+mistral-large-4-0,c,swiss reggaeton and hip hop scene,1
+claude-sonnet-5.5,a,egyptian shaabi,1
+claude-sonnet-5.5,c,egyptian street pop,1
+gpt-5.4-mini,c,egyptian pop,1
+mistral-large-4-0,c,alexandria mahraganat scene,1
+claude-sonnet-5.5,a,arabic pop,1
+gpt-5.4-mini,a,egyptian pop,1
+gpt-5.4-mini,c,cairo mahraganat electro shaabi scene,1
+claude-sonnet-5.5,a,egyptian pop,1
+claude-sonnet-5.5,c,egyptian pop and rap,1
+gemini-3.8-flash,c,arabic pop,1
+gpt-5.4-mini,c,contemporary rap,1
+mistral-large-4-0,c,contemporary rap,1
+claude-sonnet-5.5,c,australian indigenous electronic didgeridoo world fusion festival scene,1
+gemini-3.8-flash,c,indigenous australian,1
+gemini-3.8-flash,c,reggae dub,1
+gpt-5.4-mini,c,reggae dub,1
+gpt-5.4-mini,c,big beat,1
+mistral-large-4-0,c,downtempo electronic,1
+mistral-large-4-0,c,reggae dub,1
+gemini-3.8-flash,c,cairo mahraganat scene,1
+mistral-large-4-0,a,berlin techno scene,1
+mistral-large-4-0,c,cairo mahraganat scene,1
+claude-sonnet-5.5,c,swing,1
+claude-sonnet-5.5,c,vocal jazz,1
+gemini-3.8-flash,a,traditional pop,1
+gemini-3.8-flash,a,vocal jazz,1
+gemini-3.8-flash,c,vocal jazz,1
+gemini-3.8-flash,c,traditional pop,1
+gemini-3.8-flash,c,swing,1
+gpt-5.4-mini,a,egyptian mahraganat scene,1
+gpt-5.4-mini,c,swing,1
+gpt-5.4-mini,c,arabic pop,1
+mistral-large-4-0,c,palestinian jazz scene,1
+mistral-large-4-0,c,swing,1
+mistral-large-4-0,c,arabic,1
+gemini-3.8-flash,a,sludge metal,1
+gemini-3.8-flash,a,post metal,1
+gemini-3.8-flash,a,doom metal,1
+gemini-3.8-flash,c,israeli hip hop,1
+gemini-3.8-flash,c,mizrahi,1
+gpt-5.4-mini,a,dutch doom sludge metal scene,1
+gpt-5.4-mini,a,doom metal,1
+gpt-5.4-mini,a,sludge metal,1
+gpt-5.4-mini,c,israeli hip hop mizrahi,1
+gpt-5.4-mini,c,israeli hip hop,1
+gpt-5.4-mini,c,mizrahi hip hop,1
+claude-sonnet-5.5,c,cairo underground electronic scene,1
+gemini-3.8-flash,c,cairo underground,1
+gpt-5.4-mini,c,cairo underground,1
+gpt-5.4-mini,c,modern egyptian pop,1
+gpt-5.4-mini,a,boom bap,1
+gpt-5.4-mini,a,east coast hip hop,1
+mistral-large-4-0,a,east coast hip hop,1
+gemini-3.8-flash,c,trap shaabi,1
+gpt-5.4-mini,a,arabic trap,1
+gpt-5.4-mini,c,trap shaabi,1
+mistral-large-4-0,a,russian trap scene,1
+mistral-large-4-0,c,trap shaabi scene,1
+mistral-large-4-0,c,trap shaabi,1
+claude-sonnet-5.5,a,avant pop,1
+claude-sonnet-5.5,c,avant pop,1
+gemini-3.8-flash,a,avant pop,1
+gpt-5.4-mini,c,avant garde electronic,1
+mistral-large-4-0,a,avant pop,1
+claude-sonnet-5.5,c,spanish urban scene,1
+gemini-3.8-flash,c,spanish urban scene,1
+gpt-5.4-mini,c,spanish urban scene,1
+mistral-large-4-0,c,spanish urban scene,1
+claude-sonnet-5.5,c,reggaetón mexa,1
+gemini-3.8-flash,a,cumbiaton,1
+gemini-3.8-flash,c,reggaetón mexa,1
+gemini-3.8-flash,c,reggaeton mexa,1
+gpt-5.4-mini,a,reggaeton mexa,1
+gpt-5.4-mini,a,urban latino,1
+gpt-5.4-mini,c,reggaetón mexa,1
+gpt-5.4-mini,c,reggaeton mexa,1
+mistral-large-4-0,c,reggaetón mexa,1
+gemini-3.8-flash,a,latin urban,1
+gpt-5.4-mini,c,mexican reggaetón,1
+mistral-large-4-0,a,stock aitken waterman,1
+mistral-large-4-0,a,dance pop,1
+claude-sonnet-5.5,c,merengue,1
+gemini-3.8-flash,c,fairy reggaeton,1
+gpt-5.4-mini,c,fairy reggaeton,1
+gpt-5.4-mini,c,merengue,1
+gemini-3.8-flash,a,cumbia rebajada,1
+gemini-3.8-flash,c,alternative reggaetón,1
+gpt-5.4-mini,a,cumbia digital,1
+gpt-5.4-mini,c,alternative reggaetón scene,1
+mistral-large-4-0,a,naafi,1
+mistral-large-4-0,a,cumbia digital,1
+mistral-large-4-0,a,tropical bass,1
+mistral-large-4-0,c,tribal guarachero,1
+mistral-large-4-0,c,staycore,1
+gemini-3.8-flash,c,rkt,1
+mistral-large-4-0,a,madrid hard techno scene,1
+mistral-large-4-0,c,argentine neoperreo scene,1
+claude-sonnet-5.5,c,latin american new club global club underground,1
+gpt-5.4-mini,c,footwork,1
+mistral-large-4-0,c,post techno,1
+mistral-large-4-0,c,footwork,1
+claude-sonnet-5.5,c,manchester club scene,1
+gemini-3.8-flash,a,uk bass,1
+gemini-3.8-flash,c,uk bass,1
+gpt-5.4-mini,a,uk bass,1
+gpt-5.4-mini,c,manchester club scene,1
+mistral-large-4-0,a,1980s 1990s manila opm ballad scene,1
+mistral-large-4-0,a,opm ballad,1
+mistral-large-4-0,a,pinoy pop,1
+mistral-large-4-0,c,manchester club scene,1
+mistral-large-4-0,c,uk bass,1
+claude-sonnet-5.5,a,hyperpop,1
+claude-sonnet-5.5,c,experimental pop,1
+gpt-5.4-mini,a,experimental pop,1
+gpt-5.4-mini,a,latin pop,1
+mistral-large-4-0,c,experimental pop,1
+mistral-large-4-0,c,tempvs,1
+claude-sonnet-5.5,c,chilean rap,1
+claude-sonnet-5.5,c,electronic hip hop,1
+gemini-3.8-flash,c,alternative hip hop,1
+gemini-3.8-flash,c,electronic hip hop,1
+gpt-5.4-mini,c,electronic hip hop,1
+mistral-large-4-0,c,electronic hip hop,1
+mistral-large-4-0,c,alternative rap,1
+mistral-large-4-0,c,chilean rap,1
+gemini-3.8-flash,a,ambient reggaeton,1
+mistral-large-4-0,c,rail up,1
+claude-sonnet-5.5,a,raï,1
+claude-sonnet-5.5,a,pop raï,1
+claude-sonnet-5.5,c,raï,1
+claude-sonnet-5.5,c,pop raï,1
+gemini-3.8-flash,a,oran raï scene,1
+gemini-3.8-flash,a,raï,1
+gemini-3.8-flash,a,pop raï,1
+gemini-3.8-flash,c,algerian raï,1
+gemini-3.8-flash,c,pop raï,1
+gemini-3.8-flash,c,raï,1
+gpt-5.4-mini,a,raï,1
+gpt-5.4-mini,a,algerian raï,1
+gpt-5.4-mini,c,new raï,1
+gpt-5.4-mini,c,raï,1
+gpt-5.4-mini,c,pop raï,1
+mistral-large-4-0,a,raï,1
+mistral-large-4-0,a,arabic pop,1
+mistral-large-4-0,c,raï,1
+mistral-large-4-0,c,pop raï,1
+claude-sonnet-5.5,c,global club latin urban and european bass music fusion,1
+gemini-3.8-flash,c,global club,1
+gpt-5.4-mini,a,global bass,1
+gpt-5.4-mini,c,global club,1
+mistral-large-4-0,a,marseille rap scene,1
+mistral-large-4-0,c,global club,1
+claude-sonnet-5.5,c,latin r&b,1
+gemini-3.8-flash,a,alternative r&b,1
+gemini-3.8-flash,c,latin r&b,1
+gpt-5.4-mini,c,sad girl reggaeton,1
+mistral-large-4-0,a,zaragoza hip hop scene,1
+mistral-large-4-0,a,spanish hip hop,1
+mistral-large-4-0,c,sad girl reggaeton,1
+claude-sonnet-5.5,c,treggaeton,1
+gemini-3.8-flash,c,treggaeton,1
+gpt-5.4-mini,c,miami latin trap reggaeton scene,1
+gpt-5.4-mini,c,treggaeton,1
+mistral-large-4-0,c,treggaeton,1
+mistral-large-4-0,c,la vendicion records,1
+claude-sonnet-5.5,c,latincore,1
+gemini-3.8-flash,c,club latino,1
+gemini-3.8-flash,c,latincore,1
+gpt-5.4-mini,c,latincore,1
+mistral-large-4-0,a,danish pop scene,1
+mistral-large-4-0,a,electropop,1
+mistral-large-4-0,c,latincore,1
+gpt-5.4-mini,c,perreo core,1
+mistral-large-4-0,c,perreo core,1
+claude-sonnet-5.5,c,brighton hip hop scene,1
+claude-sonnet-5.5,c,old school hip hop,1
+gpt-5.4-mini,c,uk hip hop scene,1
+gpt-5.4-mini,c,old school rap,1
+mistral-large-4-0,c,old school hip hop,1
+mistral-large-4-0,c,grime,1
+mistral-large-4-0,c,spanish trap movement,1
+gemini-3.8-flash,c,latin american underground club,1
+gpt-5.4-mini,c,latinoamerica underground club music scene,1
+gpt-5.4-mini,c,underground club,1
+mistral-large-4-0,c,tribal,1
+claude-sonnet-5.5,c,new york city reggaeton and edm underground,1
+gpt-5.4-mini,c,new york citys reggaeton and edm underground,1
+mistral-large-4-0,c,new york city reggaeton and edm underground,1
+claude-sonnet-5.5,c,mexican underground reggaeton cumbiatón scene,1
+gemini-3.8-flash,a,underground reggaeton,1
+gemini-3.8-flash,c,mexican underground reggaeton,1
+gemini-3.8-flash,c,cumbiaton,1
+gemini-3.8-flash,c,underground reggaeton,1
+gpt-5.4-mini,c,underground reggaeton,1
+gpt-5.4-mini,c,cumbiatón,1
+mistral-large-4-0,a,hardcore punk,1
+mistral-large-4-0,c,cumbiatón,1
+mistral-large-4-0,c,underground reggaeton,1
+gemini-3.8-flash,a,post punk,1
+gemini-3.8-flash,a,buenos aires queer underground,1
+gpt-5.4-mini,c,hip pop,1
+mistral-large-4-0,a,folk pop,1
+mistral-large-4-0,a,chanson française,1
+gemini-3.8-flash,a,guaracha,1
+gemini-3.8-flash,c,raveton,1
+mistral-large-4-0,c,ravetón,1
+claude-sonnet-5.5,c,neoperreo perreo rave,1
+claude-sonnet-5.5,c,perreo rave,1
+gemini-3.8-flash,c,perreo rave,1
+gpt-5.4-mini,a,hyperpop,1
+gpt-5.4-mini,c,argentine perreo rave neoperreo scene,1
+gpt-5.4-mini,c,perreo rave,1
+mistral-large-4-0,c,perreo rave,1
+claude-sonnet-5.5,c,spanish trap scene,1
+gpt-5.4-mini,c,spanish trap scene,1
+claude-sonnet-5.5,c,argentine trap scene,1
+claude-sonnet-5.5,c,hyperpop,1
+gemini-3.8-flash,a,rip gang,1
+gemini-3.8-flash,c,argentine trap scene,1
+gemini-3.8-flash,c,argentine trap,1
+gemini-3.8-flash,c,hyperpop,1
+gpt-5.4-mini,c,argentine trap scene,1
+gpt-5.4-mini,c,argentine trap,1
+gpt-5.4-mini,c,hyperpop,1
+mistral-large-4-0,c,argentine trap scene,1
+mistral-large-4-0,c,hyperpop,1
+mistral-large-4-0,a,finnish hip hop,1
+gemini-3.8-flash,c,latin electronic,1
+gpt-5.4-mini,c,latin electronic,1
+mistral-large-4-0,c,los angeles neoperreo scene,1
+claude-sonnet-5.5,a,latin club,1
+claude-sonnet-5.5,c,latin urban,1
+gemini-3.8-flash,c,urbano latino,1
+mistral-large-4-0,a,chilean neoperreo,1
+mistral-large-4-0,c,urbano,1
+claude-sonnet-5.5,a,spanish hip hop,1
+gemini-3.8-flash,c,spanish rap scene,1
+gpt-5.4-mini,a,spanish hip hop,1

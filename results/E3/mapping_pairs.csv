@@ -1,0 +1,1071 @@
+artist_id,case,gold,source_key,target,gold_keys,identity_pair,hit@1,hit@5,hit@10
+KYI-022,Kyiv techno/rave (Ukrainian artists only),any,en:techno,cs,cs:techno,True,True,True,True
+KYI-022,Kyiv techno/rave (Ukrainian artists only),any,en:techno,es,es:música industrial | es:techno,True,True,True,True
+KYI-022,Kyiv techno/rave (Ukrainian artists only),any,en:techno,fr,fr:musique industrielle | fr:techno,True,True,True,True
+KYI-022,Kyiv techno/rave (Ukrainian artists only),any,en:techno,ja,ja:インダストリアル | ja:テクノ,False,True,True,True
+KYI-022,Kyiv techno/rave (Ukrainian artists only),any,en:techno,nl,nl:industrial | nl:techno,True,True,True,True
+KYI-022,Kyiv techno/rave (Ukrainian artists only),relevant,en:techno,es,es:música industrial,False,False,False,False
+KYI-022,Kyiv techno/rave (Ukrainian artists only),relevant,en:techno,fr,fr:musique industrielle,False,False,False,False
+KYI-022,Kyiv techno/rave (Ukrainian artists only),relevant,en:techno,ja,ja:インダストリアル,False,False,False,True
+KYI-022,Kyiv techno/rave (Ukrainian artists only),relevant,en:techno,nl,nl:industrial,False,False,False,True
+KYI-028,Kyiv techno/rave (Ukrainian artists only),any,en:techno,cs,cs:techno,True,True,True,True
+KYI-028,Kyiv techno/rave (Ukrainian artists only),any,en:techno,es,es:techno,True,True,True,True
+KYI-028,Kyiv techno/rave (Ukrainian artists only),any,en:techno,fr,fr:techno,True,True,True,True
+KYI-028,Kyiv techno/rave (Ukrainian artists only),any,en:techno,ja,ja:テクノ,False,True,True,True
+KYI-028,Kyiv techno/rave (Ukrainian artists only),any,en:techno,nl,nl:techno,True,True,True,True
+KYI-009,Kyiv techno/rave (Ukrainian artists only),any,en:techno,cs,cs:electro | cs:techno | cs:trance,True,True,True,True
+KYI-009,Kyiv techno/rave (Ukrainian artists only),any,en:techno,es,es:acid house | es:electro | es:tech house | es:techno | es:trance,True,True,True,True
+KYI-009,Kyiv techno/rave (Ukrainian artists only),any,en:techno,fr,fr:acid house | fr:tech house | fr:techno | fr:trance,True,True,True,True
+KYI-009,Kyiv techno/rave (Ukrainian artists only),any,en:techno,ja,ja:エレクトロ | ja:テクノ | ja:トランス,False,True,True,True
+KYI-009,Kyiv techno/rave (Ukrainian artists only),any,en:techno,nl,nl:electro | nl:techno | nl:trance,True,True,True,True
+KYI-009,Kyiv techno/rave (Ukrainian artists only),relevant,en:techno,cs,cs:electro,False,False,True,True
+KYI-009,Kyiv techno/rave (Ukrainian artists only),relevant,en:techno,es,es:acid house | es:electro,False,False,True,True
+KYI-009,Kyiv techno/rave (Ukrainian artists only),relevant,en:techno,fr,fr:acid house,False,False,False,True
+KYI-009,Kyiv techno/rave (Ukrainian artists only),relevant,en:techno,ja,ja:エレクトロ,False,False,True,True
+KYI-009,Kyiv techno/rave (Ukrainian artists only),relevant,en:techno,nl,nl:electro,False,False,True,True
+AMA-015,Amapiano (control),any,cs:house music,en,en:house music,True,True,True,True
+AMA-015,Amapiano (control),any,cs:house music,es,es:música house,False,False,True,True
+AMA-015,Amapiano (control),any,cs:house music,fr,fr:house,False,True,True,True
+AMA-015,Amapiano (control),any,en:house music,cs,cs:house music,True,True,True,True
+AMA-015,Amapiano (control),any,en:house music,es,es:música house,False,False,True,True
+AMA-015,Amapiano (control),any,en:house music,fr,fr:house,False,True,True,True
+AMA-015,Amapiano (control),any,es:música house,cs,cs:house music,False,True,True,True
+AMA-015,Amapiano (control),any,es:música house,en,en:house music,False,True,True,True
+AMA-015,Amapiano (control),any,es:música house,fr,fr:house,False,True,True,True
+AMA-015,Amapiano (control),any,fr:house,cs,cs:house music,False,True,True,True
+AMA-015,Amapiano (control),any,fr:house,en,en:house music,False,True,True,True
+AMA-015,Amapiano (control),any,fr:house,es,es:música house,False,False,True,True
+NEO-003,Neoperreo,any,en:reggaeton,es,es:reguetón,False,True,True,True
+NEO-003,Neoperreo,any,en:reggaeton,fr,fr:reggaeton,True,False,True,True
+NEO-003,Neoperreo,any,es:reguetón,en,en:reggaeton,False,True,True,True
+NEO-003,Neoperreo,any,es:reguetón,fr,fr:reggaeton,False,False,True,True
+NEO-003,Neoperreo,any,fr:reggaeton,en,en:reggaeton,True,True,True,True
+NEO-003,Neoperreo,any,fr:reggaeton,es,es:reguetón,False,True,True,True
+NEO-023,Neoperreo,any,en:reggaeton,es,es:cumbia | es:reguetón | es:trap,False,True,True,True
+NEO-023,Neoperreo,any,en:reggaeton,fr,fr:reggaeton,True,False,True,True
+NEO-023,Neoperreo,any,en:reggaeton,nl,nl:trap,False,False,False,False
+NEO-023,Neoperreo,relevant,en:reggaeton,es,es:cumbia,False,False,False,True
+NEO-011,Neoperreo,any,cs:latin pop,en,en:pop | en:pop music | en:reggaeton,False,False,False,True
+NEO-011,Neoperreo,any,cs:latin pop,es,es:pop | es:reguetón,False,False,False,False
+NEO-011,Neoperreo,any,cs:latin pop,fr,fr:pop | fr:reggaeton,False,False,False,True
+NEO-011,Neoperreo,any,cs:latin pop,nl,nl:popmuziek,False,False,False,False
+NEO-011,Neoperreo,any,en:electropop,cs,cs:pop music,False,False,True,True
+NEO-011,Neoperreo,any,en:electropop,es,es:pop | es:reguetón,False,False,False,True
+NEO-011,Neoperreo,any,en:electropop,fr,fr:pop | fr:reggaeton,False,False,False,True
+NEO-011,Neoperreo,any,en:electropop,nl,nl:popmuziek,False,False,False,False
+NEO-011,Neoperreo,any,en:latin pop,cs,cs:pop music,False,False,True,True
+NEO-011,Neoperreo,any,en:latin pop,es,es:pop | es:reguetón,False,False,False,False
+NEO-011,Neoperreo,any,en:latin pop,fr,fr:pop | fr:reggaeton,False,False,False,True
+NEO-011,Neoperreo,any,en:latin pop,nl,nl:popmuziek,False,False,False,False
+NEO-011,Neoperreo,any,en:pop rap,cs,cs:pop music,False,True,True,True
+NEO-011,Neoperreo,any,en:pop rap,es,es:pop | es:reguetón,False,False,True,True
+NEO-011,Neoperreo,any,en:pop rap,fr,fr:pop | fr:reggaeton,False,False,True,True
+NEO-011,Neoperreo,any,en:pop rap,nl,nl:popmuziek,False,False,False,True
+NEO-011,Neoperreo,any,en:reggaeton,cs,cs:pop music,False,False,False,False
+NEO-011,Neoperreo,any,en:reggaeton,es,es:pop | es:reguetón,False,True,True,True
+NEO-011,Neoperreo,any,en:reggaeton,fr,fr:pop | fr:reggaeton,True,False,True,True
+NEO-011,Neoperreo,any,en:reggaeton,nl,nl:popmuziek,False,False,False,False
+NEO-011,Neoperreo,any,es:electropop,cs,cs:pop music,False,False,True,True
+NEO-011,Neoperreo,any,es:electropop,en,en:pop | en:pop music | en:reggaeton,False,False,False,False
+NEO-011,Neoperreo,any,es:electropop,fr,fr:pop | fr:reggaeton,False,False,False,True
+NEO-011,Neoperreo,any,es:electropop,nl,nl:popmuziek,False,False,False,False
+NEO-011,Neoperreo,any,es:pop latino,cs,cs:pop music,False,False,True,True
+NEO-011,Neoperreo,any,es:pop latino,en,en:pop | en:pop music | en:reggaeton,False,False,False,True
+NEO-011,Neoperreo,any,es:pop latino,fr,fr:pop | fr:reggaeton,False,False,False,True
+NEO-011,Neoperreo,any,es:pop latino,nl,nl:popmuziek,False,False,False,True
+NEO-011,Neoperreo,any,es:pop rap,cs,cs:pop music,False,True,True,True
+NEO-011,Neoperreo,any,es:pop rap,en,en:pop | en:pop music | en:reggaeton,False,False,False,True
+NEO-011,Neoperreo,any,es:pop rap,fr,fr:pop | fr:reggaeton,False,False,True,True
+NEO-011,Neoperreo,any,es:pop rap,nl,nl:popmuziek,False,False,False,True
+NEO-011,Neoperreo,any,es:reguetón,cs,cs:pop music,False,False,False,False
+NEO-011,Neoperreo,any,es:reguetón,en,en:pop | en:pop music | en:reggaeton,False,True,True,True
+NEO-011,Neoperreo,any,es:reguetón,fr,fr:pop | fr:reggaeton,False,False,True,True
+NEO-011,Neoperreo,any,es:reguetón,nl,nl:popmuziek,False,False,False,False
+NEO-011,Neoperreo,any,fr:electropop,cs,cs:pop music,False,False,True,True
+NEO-011,Neoperreo,any,fr:electropop,en,en:pop | en:pop music | en:reggaeton,False,False,False,False
+NEO-011,Neoperreo,any,fr:electropop,es,es:pop | es:reguetón,False,False,False,False
+NEO-011,Neoperreo,any,fr:electropop,nl,nl:popmuziek,False,False,False,False
+NEO-011,Neoperreo,any,fr:pop latino,cs,cs:pop music,False,False,True,True
+NEO-011,Neoperreo,any,fr:pop latino,en,en:pop | en:pop music | en:reggaeton,False,False,False,True
+NEO-011,Neoperreo,any,fr:pop latino,es,es:pop | es:reguetón,False,False,False,False
+NEO-011,Neoperreo,any,fr:pop latino,nl,nl:popmuziek,False,False,False,False
+NEO-011,Neoperreo,any,fr:pop rap,cs,cs:pop music,False,True,True,True
+NEO-011,Neoperreo,any,fr:pop rap,en,en:pop | en:pop music | en:reggaeton,False,False,False,True
+NEO-011,Neoperreo,any,fr:pop rap,es,es:pop | es:reguetón,False,False,True,True
+NEO-011,Neoperreo,any,fr:pop rap,nl,nl:popmuziek,False,False,False,True
+NEO-011,Neoperreo,any,fr:reggaeton,cs,cs:pop music,False,False,False,False
+NEO-011,Neoperreo,any,fr:reggaeton,en,en:pop | en:pop music | en:reggaeton,True,True,True,True
+NEO-011,Neoperreo,any,fr:reggaeton,es,es:pop | es:reguetón,False,True,True,True
+NEO-011,Neoperreo,any,fr:reggaeton,nl,nl:popmuziek,False,False,False,False
+NEO-011,Neoperreo,any,ja:エレクトロポップ,cs,cs:pop music,False,False,False,True
+NEO-011,Neoperreo,any,ja:エレクトロポップ,en,en:pop | en:pop music | en:reggaeton,False,False,False,False
+NEO-011,Neoperreo,any,ja:エレクトロポップ,es,es:pop | es:reguetón,False,False,False,False
+NEO-011,Neoperreo,any,ja:エレクトロポップ,fr,fr:pop | fr:reggaeton,False,False,False,False
+NEO-011,Neoperreo,any,ja:エレクトロポップ,nl,nl:popmuziek,False,False,False,False
+NEO-011,Neoperreo,any,nl:electropop,cs,cs:pop music,False,False,True,True
+NEO-011,Neoperreo,any,nl:electropop,en,en:pop | en:pop music | en:reggaeton,False,False,False,False
+NEO-011,Neoperreo,any,nl:electropop,es,es:pop | es:reguetón,False,False,False,False
+NEO-011,Neoperreo,any,nl:electropop,fr,fr:pop | fr:reggaeton,False,False,False,False
+NEO-011,Neoperreo,any,nl:latin pop,cs,cs:pop music,False,False,True,True
+NEO-011,Neoperreo,any,nl:latin pop,en,en:pop | en:pop music | en:reggaeton,False,False,False,True
+NEO-011,Neoperreo,any,nl:latin pop,es,es:pop | es:reguetón,False,False,False,False
+NEO-011,Neoperreo,any,nl:latin pop,fr,fr:pop | fr:reggaeton,False,False,False,True
+NEO-034,Neoperreo,any,en:hip hop,es,es:reguetón,False,False,False,False
+NEO-034,Neoperreo,any,en:hip hop,fr,fr:reggaeton,False,False,False,False
+NEO-034,Neoperreo,any,en:pop,es,es:reguetón,False,False,False,False
+NEO-034,Neoperreo,any,en:pop,fr,fr:reggaeton,False,False,False,False
+NEO-034,Neoperreo,any,en:reggaeton,es,es:reguetón,False,True,True,True
+NEO-034,Neoperreo,any,en:reggaeton,fr,fr:reggaeton,True,False,True,True
+NEO-034,Neoperreo,any,en:tropical music,es,es:reguetón,False,False,False,False
+NEO-034,Neoperreo,any,en:tropical music,fr,fr:reggaeton,False,False,False,False
+NEO-029,Neoperreo,any,en:electronic music,cs,cs:techno | cs:trance,False,False,False,True
+NEO-029,Neoperreo,any,en:electronic music,es,es:europop | es:techno | es:trance,False,False,False,False
+NEO-029,Neoperreo,any,en:electronic music,fr,fr:europop | fr:techno | fr:trance,False,False,False,False
+NEO-029,Neoperreo,any,en:electronic music,ja,ja:テクノ | ja:トランス,False,False,False,False
+NEO-029,Neoperreo,any,en:electronic music,nl,nl:europop | nl:techno | nl:trance,False,False,False,True
+NEO-029,Neoperreo,any,en:latin music,cs,cs:techno | cs:trance,False,False,False,False
+NEO-029,Neoperreo,any,en:latin music,es,es:europop | es:techno | es:trance,False,False,False,False
+NEO-029,Neoperreo,any,en:latin music,fr,fr:europop | fr:techno | fr:trance,False,False,False,False
+NEO-029,Neoperreo,any,en:latin music,ja,ja:テクノ | ja:トランス,False,False,False,False
+NEO-029,Neoperreo,any,en:latin music,nl,nl:europop | nl:techno | nl:trance,False,False,False,False
+NEO-029,Neoperreo,relevant,en:electronic music,es,es:europop,False,False,False,False
+NEO-029,Neoperreo,relevant,en:electronic music,fr,fr:europop,False,False,False,False
+NEO-029,Neoperreo,relevant,en:electronic music,nl,nl:europop,False,False,False,False
+NEO-029,Neoperreo,relevant,en:latin music,es,es:europop,False,False,False,False
+NEO-029,Neoperreo,relevant,en:latin music,fr,fr:europop,False,False,False,False
+NEO-029,Neoperreo,relevant,en:latin music,nl,nl:europop,False,False,False,False
+NEO-031,Neoperreo,any,en:electronica,cs,cs:pop music,False,False,False,False
+NEO-031,Neoperreo,any,en:electronica,es,es:pop,False,False,False,False
+NEO-031,Neoperreo,any,en:electronica,fr,fr:pop,False,False,False,False
+NEO-031,Neoperreo,any,en:electronica,nl,nl:popmuziek,False,False,False,False
+NEO-031,Neoperreo,any,en:electropop,cs,cs:pop music,False,False,True,True
+NEO-031,Neoperreo,any,en:electropop,es,es:pop,False,False,False,True
+NEO-031,Neoperreo,any,en:electropop,fr,fr:pop,False,False,False,True
+NEO-031,Neoperreo,any,en:electropop,nl,nl:popmuziek,False,False,False,False
+NEO-031,Neoperreo,any,en:grime music,cs,cs:pop music,False,False,False,False
+NEO-031,Neoperreo,any,en:grime music,es,es:pop,False,False,False,False
+NEO-031,Neoperreo,any,en:grime music,fr,fr:pop,False,False,False,False
+NEO-031,Neoperreo,any,en:grime music,nl,nl:popmuziek,False,False,False,False
+NEO-031,Neoperreo,any,en:hip hop,cs,cs:pop music,False,False,False,False
+NEO-031,Neoperreo,any,en:hip hop,es,es:pop,False,False,False,False
+NEO-031,Neoperreo,any,en:hip hop,fr,fr:pop,False,False,False,False
+NEO-031,Neoperreo,any,en:hip hop,nl,nl:popmuziek,False,False,False,False
+NEO-031,Neoperreo,any,en:house music,cs,cs:pop music,False,False,False,False
+NEO-031,Neoperreo,any,en:house music,es,es:pop,False,False,False,False
+NEO-031,Neoperreo,any,en:house music,fr,fr:pop,False,False,False,False
+NEO-031,Neoperreo,any,en:house music,nl,nl:popmuziek,False,False,False,False
+NEO-031,Neoperreo,any,en:latin music,cs,cs:pop music,False,False,False,False
+NEO-031,Neoperreo,any,en:latin music,es,es:pop,False,False,False,False
+NEO-031,Neoperreo,any,en:latin music,fr,fr:pop,False,False,False,False
+NEO-031,Neoperreo,any,en:latin music,nl,nl:popmuziek,False,False,False,False
+NEO-031,Neoperreo,any,en:pop rap,cs,cs:pop music,False,True,True,True
+NEO-031,Neoperreo,any,en:pop rap,es,es:pop,False,False,True,True
+NEO-031,Neoperreo,any,en:pop rap,fr,fr:pop,False,False,True,True
+NEO-031,Neoperreo,any,en:pop rap,nl,nl:popmuziek,False,False,False,True
+NEO-031,Neoperreo,any,en:techno,cs,cs:pop music,False,False,False,False
+NEO-031,Neoperreo,any,en:techno,es,es:pop,False,False,False,False
+NEO-031,Neoperreo,any,en:techno,fr,fr:pop,False,False,False,False
+NEO-031,Neoperreo,any,en:techno,nl,nl:popmuziek,False,False,False,False
+NEO-031,Neoperreo,any,en:trap music,cs,cs:pop music,False,False,False,False
+NEO-031,Neoperreo,any,en:trap music,es,es:pop,False,False,False,False
+NEO-031,Neoperreo,any,en:trap music,fr,fr:pop,False,False,False,False
+NEO-031,Neoperreo,any,en:trap music,nl,nl:popmuziek,False,False,False,False
+NEO-017,Neoperreo,any,en:alternative pop,es,es:reguetón,False,False,False,False
+NEO-017,Neoperreo,any,en:alternative pop,fr,fr:reggaeton,False,False,False,False
+NEO-017,Neoperreo,any,en:alternative r&b,es,es:reguetón,False,False,False,False
+NEO-017,Neoperreo,any,en:alternative r&b,fr,fr:reggaeton,False,False,False,False
+NEO-017,Neoperreo,any,en:contemporary r&b,es,es:reguetón,False,False,False,False
+NEO-017,Neoperreo,any,en:contemporary r&b,fr,fr:reggaeton,False,False,False,False
+NEO-017,Neoperreo,any,en:dancehall,es,es:reguetón,False,False,False,True
+NEO-017,Neoperreo,any,en:dancehall,fr,fr:reggaeton,False,False,False,True
+NEO-017,Neoperreo,any,en:dark wave,es,es:reguetón,False,False,False,False
+NEO-017,Neoperreo,any,en:dark wave,fr,fr:reggaeton,False,False,False,False
+NEO-017,Neoperreo,any,en:electronic music,es,es:reguetón,False,False,False,False
+NEO-017,Neoperreo,any,en:electronic music,fr,fr:reggaeton,False,False,False,False
+NEO-017,Neoperreo,any,en:latin pop,es,es:reguetón,False,False,False,False
+NEO-017,Neoperreo,any,en:latin pop,fr,fr:reggaeton,False,False,False,True
+NEO-017,Neoperreo,any,en:r&b,es,es:reguetón,False,False,False,False
+NEO-017,Neoperreo,any,en:r&b,fr,fr:reggaeton,False,False,False,False
+NEO-017,Neoperreo,any,en:reggaeton,es,es:reguetón,False,True,True,True
+NEO-017,Neoperreo,any,en:reggaeton,fr,fr:reggaeton,True,False,True,True
+NEO-018,Neoperreo,any,cs:hip hop,en,en:hip hop | en:reggaeton,True,False,True,True
+NEO-018,Neoperreo,any,cs:hip hop,es,es:reguetón,False,False,False,False
+NEO-018,Neoperreo,any,cs:hip hop,fr,fr:reggaeton,False,False,False,False
+NEO-018,Neoperreo,any,cs:hip hop,nl,nl:hiphop,False,True,True,True
+NEO-018,Neoperreo,any,en:reggaeton,cs,cs:hip hop,False,False,True,True
+NEO-018,Neoperreo,any,en:reggaeton,es,es:reguetón,False,True,True,True
+NEO-018,Neoperreo,any,en:reggaeton,fr,fr:reggaeton,True,False,True,True
+NEO-018,Neoperreo,any,en:reggaeton,nl,nl:hiphop,False,False,True,True
+NEO-018,Neoperreo,any,en:trap music,cs,cs:hip hop,False,False,True,True
+NEO-018,Neoperreo,any,en:trap music,es,es:reguetón,False,False,False,False
+NEO-018,Neoperreo,any,en:trap music,fr,fr:reggaeton,False,False,False,False
+NEO-018,Neoperreo,any,en:trap music,nl,nl:hiphop,False,False,False,False
+NEO-018,Neoperreo,any,es:reguetón,cs,cs:hip hop,False,False,True,True
+NEO-018,Neoperreo,any,es:reguetón,en,en:hip hop | en:reggaeton,False,True,True,True
+NEO-018,Neoperreo,any,es:reguetón,fr,fr:reggaeton,False,False,True,True
+NEO-018,Neoperreo,any,es:reguetón,nl,nl:hiphop,False,False,False,True
+NEO-018,Neoperreo,any,es:trap,cs,cs:hip hop,False,False,False,False
+NEO-018,Neoperreo,any,es:trap,en,en:hip hop | en:reggaeton,False,False,False,False
+NEO-018,Neoperreo,any,es:trap,fr,fr:reggaeton,False,False,False,False
+NEO-018,Neoperreo,any,es:trap,nl,nl:hiphop,False,False,False,False
+NEO-018,Neoperreo,any,fr:reggaeton,cs,cs:hip hop,False,False,True,True
+NEO-018,Neoperreo,any,fr:reggaeton,en,en:hip hop | en:reggaeton,True,True,True,True
+NEO-018,Neoperreo,any,fr:reggaeton,es,es:reguetón,False,True,True,True
+NEO-018,Neoperreo,any,fr:reggaeton,nl,nl:hiphop,False,False,False,True
+NEO-018,Neoperreo,any,nl:hiphop,cs,cs:hip hop,False,True,True,True
+NEO-018,Neoperreo,any,nl:hiphop,en,en:hip hop | en:reggaeton,False,False,True,True
+NEO-018,Neoperreo,any,nl:hiphop,es,es:reguetón,False,False,False,False
+NEO-018,Neoperreo,any,nl:hiphop,fr,fr:reggaeton,False,False,False,False
+NEO-018,Neoperreo,any,nl:trap,cs,cs:hip hop,False,False,True,True
+NEO-018,Neoperreo,any,nl:trap,en,en:hip hop | en:reggaeton,False,False,False,False
+NEO-018,Neoperreo,any,nl:trap,es,es:reguetón,False,False,False,False
+NEO-018,Neoperreo,any,nl:trap,fr,fr:reggaeton,False,False,False,False
+NEO-001,Neoperreo,any,cs:experimentální hudba,en,en:electronic music | en:experimental music | en:industrial music | en:noise music,False,True,True,True
+NEO-001,Neoperreo,any,cs:experimentální hudba,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,True,True,True
+NEO-001,Neoperreo,any,cs:experimentální hudba,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,True,True,True
+NEO-001,Neoperreo,any,cs:experimentální hudba,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,any,cs:experimentální hudba,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,True,True,True
+NEO-001,Neoperreo,any,en:ambient music,cs,cs:elektronická hudba | cs:experimentální hudba,False,False,True,True
+NEO-001,Neoperreo,any,en:ambient music,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,False,True,True
+NEO-001,Neoperreo,any,en:ambient music,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,False,True,True
+NEO-001,Neoperreo,any,en:ambient music,ja,ja:インダストリアル,False,False,False,True
+NEO-001,Neoperreo,any,en:ambient music,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,False,False,True
+NEO-001,Neoperreo,any,en:dance music,cs,cs:elektronická hudba | cs:experimentální hudba,False,False,False,False
+NEO-001,Neoperreo,any,en:dance music,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,any,en:dance music,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,False,False,False
+NEO-001,Neoperreo,any,en:dance music,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,any,en:dance music,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,False,False,False
+NEO-001,Neoperreo,any,en:electronic music,cs,cs:elektronická hudba | cs:experimentální hudba,False,True,True,True
+NEO-001,Neoperreo,any,en:electronic music,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,False,True,True
+NEO-001,Neoperreo,any,en:electronic music,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,True,True,True
+NEO-001,Neoperreo,any,en:electronic music,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,any,en:electronic music,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,True,True,True
+NEO-001,Neoperreo,any,en:electronica,cs,cs:elektronická hudba | cs:experimentální hudba,False,False,True,True
+NEO-001,Neoperreo,any,en:electronica,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,False,False,True
+NEO-001,Neoperreo,any,en:electronica,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,False,True,True
+NEO-001,Neoperreo,any,en:electronica,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,any,en:electronica,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,False,True,True
+NEO-001,Neoperreo,any,en:experimental music,cs,cs:elektronická hudba | cs:experimentální hudba,False,True,True,True
+NEO-001,Neoperreo,any,en:experimental music,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,True,True,True
+NEO-001,Neoperreo,any,en:experimental music,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,True,True,True
+NEO-001,Neoperreo,any,en:experimental music,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,any,en:experimental music,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,True,True,True
+NEO-001,Neoperreo,any,en:hip hop,cs,cs:elektronická hudba | cs:experimentální hudba,False,False,False,False
+NEO-001,Neoperreo,any,en:hip hop,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,any,en:hip hop,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,False,False,False
+NEO-001,Neoperreo,any,en:hip hop,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,any,en:hip hop,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,False,False,False
+NEO-001,Neoperreo,any,en:house music,cs,cs:elektronická hudba | cs:experimentální hudba,False,False,False,False
+NEO-001,Neoperreo,any,en:house music,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,any,en:house music,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,False,False,False
+NEO-001,Neoperreo,any,en:house music,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,any,en:house music,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,False,False,False
+NEO-001,Neoperreo,any,en:industrial music,cs,cs:elektronická hudba | cs:experimentální hudba,False,False,True,True
+NEO-001,Neoperreo,any,en:industrial music,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,True,True,True
+NEO-001,Neoperreo,any,en:industrial music,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,True,True,True
+NEO-001,Neoperreo,any,en:industrial music,ja,ja:インダストリアル,False,True,True,True
+NEO-001,Neoperreo,any,en:industrial music,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,True,True,True
+NEO-001,Neoperreo,any,en:pop,cs,cs:elektronická hudba | cs:experimentální hudba,False,False,False,False
+NEO-001,Neoperreo,any,en:pop,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,any,en:pop,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,False,False,False
+NEO-001,Neoperreo,any,en:pop,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,any,en:pop,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,False,False,False
+NEO-001,Neoperreo,any,en:popular music,cs,cs:elektronická hudba | cs:experimentální hudba,False,False,True,True
+NEO-001,Neoperreo,any,en:popular music,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,any,en:popular music,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,False,False,False
+NEO-001,Neoperreo,any,en:popular music,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,any,en:popular music,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,False,False,True
+NEO-001,Neoperreo,any,en:trap music,cs,cs:elektronická hudba | cs:experimentální hudba,False,False,False,False
+NEO-001,Neoperreo,any,en:trap music,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,any,en:trap music,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,False,False,False
+NEO-001,Neoperreo,any,en:trap music,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,any,en:trap music,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,False,False,False
+NEO-001,Neoperreo,any,en:underground hip hop,cs,cs:elektronická hudba | cs:experimentální hudba,False,False,False,False
+NEO-001,Neoperreo,any,en:underground hip hop,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,any,en:underground hip hop,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,False,False,False
+NEO-001,Neoperreo,any,en:underground hip hop,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,any,en:underground hip hop,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,False,False,False
+NEO-001,Neoperreo,any,es:música experimental,cs,cs:elektronická hudba | cs:experimentální hudba,False,True,True,True
+NEO-001,Neoperreo,any,es:música experimental,en,en:electronic music | en:experimental music | en:industrial music | en:noise music,False,True,True,True
+NEO-001,Neoperreo,any,es:música experimental,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,True,True,True
+NEO-001,Neoperreo,any,es:música experimental,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,any,es:música experimental,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,True,True,True
+NEO-001,Neoperreo,any,fr:musique expérimentale,cs,cs:elektronická hudba | cs:experimentální hudba,False,True,True,True
+NEO-001,Neoperreo,any,fr:musique expérimentale,en,en:electronic music | en:experimental music | en:industrial music | en:noise music,False,True,True,True
+NEO-001,Neoperreo,any,fr:musique expérimentale,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,True,True,True
+NEO-001,Neoperreo,any,fr:musique expérimentale,ja,ja:インダストリアル,False,False,False,True
+NEO-001,Neoperreo,any,fr:musique expérimentale,nl,nl:elektronische muziek | nl:experimentele muziek | nl:industrial,False,True,True,True
+NEO-001,Neoperreo,any,nl:experimentele muziek,cs,cs:elektronická hudba | cs:experimentální hudba,False,True,True,True
+NEO-001,Neoperreo,any,nl:experimentele muziek,en,en:electronic music | en:experimental music | en:industrial music | en:noise music,False,True,True,True
+NEO-001,Neoperreo,any,nl:experimentele muziek,es,es:música electrónica | es:música experimental | es:música industrial | es:noise,False,True,True,True
+NEO-001,Neoperreo,any,nl:experimentele muziek,fr,fr:musique bruitiste | fr:musique expérimentale | fr:musique industrielle | fr:musique électronique,False,True,True,True
+NEO-001,Neoperreo,any,nl:experimentele muziek,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,relevant,cs:experimentální hudba,en,en:industrial music | en:noise music,False,False,False,False
+NEO-001,Neoperreo,relevant,cs:experimentální hudba,es,es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,relevant,cs:experimentální hudba,fr,fr:musique bruitiste | fr:musique industrielle,False,False,False,False
+NEO-001,Neoperreo,relevant,cs:experimentální hudba,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,relevant,cs:experimentální hudba,nl,nl:industrial,False,False,False,True
+NEO-001,Neoperreo,relevant,en:ambient music,es,es:música industrial | es:noise,False,False,True,True
+NEO-001,Neoperreo,relevant,en:ambient music,fr,fr:musique bruitiste | fr:musique industrielle,False,False,True,True
+NEO-001,Neoperreo,relevant,en:ambient music,ja,ja:インダストリアル,False,False,False,True
+NEO-001,Neoperreo,relevant,en:ambient music,nl,nl:industrial,False,False,False,False
+NEO-001,Neoperreo,relevant,en:dance music,es,es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,relevant,en:dance music,fr,fr:musique bruitiste | fr:musique industrielle,False,False,False,False
+NEO-001,Neoperreo,relevant,en:dance music,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,relevant,en:dance music,nl,nl:industrial,False,False,False,False
+NEO-001,Neoperreo,relevant,en:electronic music,es,es:música industrial | es:noise,False,False,False,True
+NEO-001,Neoperreo,relevant,en:electronic music,fr,fr:musique bruitiste | fr:musique industrielle,False,False,False,False
+NEO-001,Neoperreo,relevant,en:electronic music,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,relevant,en:electronic music,nl,nl:industrial,False,False,False,False
+NEO-001,Neoperreo,relevant,en:electronica,es,es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,relevant,en:electronica,fr,fr:musique bruitiste | fr:musique industrielle,False,False,False,False
+NEO-001,Neoperreo,relevant,en:electronica,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,relevant,en:electronica,nl,nl:industrial,False,False,False,False
+NEO-001,Neoperreo,relevant,en:experimental music,es,es:música industrial | es:noise,False,False,False,True
+NEO-001,Neoperreo,relevant,en:experimental music,fr,fr:musique bruitiste | fr:musique industrielle,False,False,False,False
+NEO-001,Neoperreo,relevant,en:experimental music,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,relevant,en:experimental music,nl,nl:industrial,False,False,False,True
+NEO-001,Neoperreo,relevant,en:hip hop,es,es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,relevant,en:hip hop,fr,fr:musique bruitiste | fr:musique industrielle,False,False,False,False
+NEO-001,Neoperreo,relevant,en:hip hop,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,relevant,en:hip hop,nl,nl:industrial,False,False,False,False
+NEO-001,Neoperreo,relevant,en:house music,es,es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,relevant,en:house music,fr,fr:musique bruitiste | fr:musique industrielle,False,False,False,False
+NEO-001,Neoperreo,relevant,en:house music,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,relevant,en:house music,nl,nl:industrial,False,False,False,False
+NEO-001,Neoperreo,relevant,en:industrial music,es,es:música industrial | es:noise,False,True,True,True
+NEO-001,Neoperreo,relevant,en:industrial music,fr,fr:musique bruitiste | fr:musique industrielle,False,True,True,True
+NEO-001,Neoperreo,relevant,en:industrial music,ja,ja:インダストリアル,False,True,True,True
+NEO-001,Neoperreo,relevant,en:industrial music,nl,nl:industrial,False,True,True,True
+NEO-001,Neoperreo,relevant,en:pop,es,es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,relevant,en:pop,fr,fr:musique bruitiste | fr:musique industrielle,False,False,False,False
+NEO-001,Neoperreo,relevant,en:pop,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,relevant,en:pop,nl,nl:industrial,False,False,False,False
+NEO-001,Neoperreo,relevant,en:popular music,es,es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,relevant,en:popular music,fr,fr:musique bruitiste | fr:musique industrielle,False,False,False,False
+NEO-001,Neoperreo,relevant,en:popular music,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,relevant,en:popular music,nl,nl:industrial,False,False,False,False
+NEO-001,Neoperreo,relevant,en:trap music,es,es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,relevant,en:trap music,fr,fr:musique bruitiste | fr:musique industrielle,False,False,False,False
+NEO-001,Neoperreo,relevant,en:trap music,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,relevant,en:trap music,nl,nl:industrial,False,False,False,False
+NEO-001,Neoperreo,relevant,en:underground hip hop,es,es:música industrial | es:noise,False,False,False,False
+NEO-001,Neoperreo,relevant,en:underground hip hop,fr,fr:musique bruitiste | fr:musique industrielle,False,False,False,False
+NEO-001,Neoperreo,relevant,en:underground hip hop,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,relevant,en:underground hip hop,nl,nl:industrial,False,False,False,False
+NEO-001,Neoperreo,relevant,es:música experimental,en,en:industrial music | en:noise music,False,False,False,False
+NEO-001,Neoperreo,relevant,es:música experimental,fr,fr:musique bruitiste | fr:musique industrielle,False,False,False,False
+NEO-001,Neoperreo,relevant,es:música experimental,ja,ja:インダストリアル,False,False,False,False
+NEO-001,Neoperreo,relevant,es:música experimental,nl,nl:industrial,False,False,False,False
+NEO-001,Neoperreo,relevant,fr:musique expérimentale,en,en:industrial music | en:noise music,False,False,False,False
+NEO-001,Neoperreo,relevant,fr:musique expérimentale,es,es:música industrial | es:noise,False,False,False,True
+NEO-001,Neoperreo,relevant,fr:musique expérimentale,ja,ja:インダストリアル,False,False,False,True
+NEO-001,Neoperreo,relevant,fr:musique expérimentale,nl,nl:industrial,False,False,False,False
+NEO-001,Neoperreo,relevant,nl:experimentele muziek,en,en:industrial music | en:noise music,False,False,False,False
+NEO-001,Neoperreo,relevant,nl:experimentele muziek,es,es:música industrial | es:noise,False,False,False,True
+NEO-001,Neoperreo,relevant,nl:experimentele muziek,fr,fr:musique bruitiste | fr:musique industrielle,False,False,False,False
+NEO-001,Neoperreo,relevant,nl:experimentele muziek,ja,ja:インダストリアル,False,False,False,False
+ASI-026,Asian Underground,any,cs:hip hop,en,en:drum and bass | en:electronic music,False,False,False,False
+ASI-026,Asian Underground,any,cs:hip hop,es,es:drum and bass | es:música electrónica,False,False,False,False
+ASI-026,Asian Underground,any,cs:hip hop,fr,fr:drum and bass | fr:musique électronique,False,False,False,False
+ASI-026,Asian Underground,any,cs:hip hop,nl,nl:drum and bass | nl:elektronische muziek,False,False,False,False
+ASI-026,Asian Underground,any,nl:hiphop,cs,cs:drum and bass | cs:elektronická hudba,False,False,False,False
+ASI-026,Asian Underground,any,nl:hiphop,en,en:drum and bass | en:electronic music,False,False,False,False
+ASI-026,Asian Underground,any,nl:hiphop,es,es:drum and bass | es:música electrónica,False,False,False,False
+ASI-026,Asian Underground,any,nl:hiphop,fr,fr:drum and bass | fr:musique électronique,False,False,False,False
+ASI-002,Asian Underground,any,cs:elektronická hudba,en,en:electronic music | en:film score | en:world music,False,True,True,True
+ASI-002,Asian Underground,any,cs:elektronická hudba,es,es:música cinematográfica | es:música electrónica,False,True,True,True
+ASI-002,Asian Underground,any,cs:elektronická hudba,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,True,True,True
+ASI-002,Asian Underground,any,cs:elektronická hudba,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,True,True,True
+ASI-002,Asian Underground,any,cs:experimentální hudba,en,en:electronic music | en:film score | en:world music,False,False,False,True
+ASI-002,Asian Underground,any,cs:experimentální hudba,es,es:música cinematográfica | es:música electrónica,False,False,True,True
+ASI-002,Asian Underground,any,cs:experimentální hudba,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,True,True
+ASI-002,Asian Underground,any,cs:experimentální hudba,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,True,True
+ASI-002,Asian Underground,any,cs:klasická hudba,en,en:electronic music | en:film score | en:world music,False,False,True,True
+ASI-002,Asian Underground,any,cs:klasická hudba,es,es:música cinematográfica | es:música electrónica,False,False,True,True
+ASI-002,Asian Underground,any,cs:klasická hudba,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,True,True
+ASI-002,Asian Underground,any,cs:klasická hudba,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,True,True
+ASI-002,Asian Underground,any,cs:pop music,en,en:electronic music | en:film score | en:world music,False,False,False,False
+ASI-002,Asian Underground,any,cs:pop music,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,cs:pop music,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-002,Asian Underground,any,cs:pop music,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,False
+ASI-002,Asian Underground,any,cs:pop rock,en,en:electronic music | en:film score | en:world music,False,False,False,False
+ASI-002,Asian Underground,any,cs:pop rock,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,cs:pop rock,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-002,Asian Underground,any,cs:pop rock,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,False
+ASI-002,Asian Underground,any,cs:soft rock,en,en:electronic music | en:film score | en:world music,False,False,False,False
+ASI-002,Asian Underground,any,cs:soft rock,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,cs:soft rock,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-002,Asian Underground,any,cs:soft rock,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,False
+ASI-002,Asian Underground,any,cs:taneční hudba,en,en:electronic music | en:film score | en:world music,False,False,False,False
+ASI-002,Asian Underground,any,cs:taneční hudba,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,cs:taneční hudba,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,True
+ASI-002,Asian Underground,any,cs:taneční hudba,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,True
+ASI-002,Asian Underground,any,cs:world music,en,en:electronic music | en:film score | en:world music,True,True,True,True
+ASI-002,Asian Underground,any,cs:world music,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,cs:world music,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,True,True
+ASI-002,Asian Underground,any,cs:world music,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,True,True,True
+ASI-002,Asian Underground,any,en:classical music,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,True,True
+ASI-002,Asian Underground,any,en:classical music,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,en:classical music,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,True
+ASI-002,Asian Underground,any,en:classical music,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,True,True
+ASI-002,Asian Underground,any,en:dance music,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,False,True
+ASI-002,Asian Underground,any,en:dance music,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,en:dance music,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,True
+ASI-002,Asian Underground,any,en:dance music,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,True
+ASI-002,Asian Underground,any,en:electronic dance music,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,True,True
+ASI-002,Asian Underground,any,en:electronic dance music,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,en:electronic dance music,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,True,True
+ASI-002,Asian Underground,any,en:electronic dance music,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,True
+ASI-002,Asian Underground,any,en:electronic music,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,True,True,True
+ASI-002,Asian Underground,any,en:electronic music,es,es:música cinematográfica | es:música electrónica,False,False,True,True
+ASI-002,Asian Underground,any,en:electronic music,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,True,True,True
+ASI-002,Asian Underground,any,en:electronic music,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,True,True,True
+ASI-002,Asian Underground,any,en:experimental music,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,True,True
+ASI-002,Asian Underground,any,en:experimental music,es,es:música cinematográfica | es:música electrónica,False,False,False,True
+ASI-002,Asian Underground,any,en:experimental music,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,True,True
+ASI-002,Asian Underground,any,en:experimental music,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,True,True
+ASI-002,Asian Underground,any,en:film score,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,True,True,True
+ASI-002,Asian Underground,any,en:film score,es,es:música cinematográfica | es:música electrónica,False,True,True,True
+ASI-002,Asian Underground,any,en:film score,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,True,True,True
+ASI-002,Asian Underground,any,en:film score,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,True,True,True
+ASI-002,Asian Underground,any,en:pop music,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,False,False
+ASI-002,Asian Underground,any,en:pop music,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,en:pop music,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-002,Asian Underground,any,en:pop music,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,False
+ASI-002,Asian Underground,any,en:pop rock,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,False,False
+ASI-002,Asian Underground,any,en:pop rock,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,en:pop rock,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-002,Asian Underground,any,en:pop rock,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,False
+ASI-002,Asian Underground,any,en:soft rock,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,False,False
+ASI-002,Asian Underground,any,en:soft rock,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,en:soft rock,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-002,Asian Underground,any,en:soft rock,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,False
+ASI-002,Asian Underground,any,en:soundtrack,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,True,True,True
+ASI-002,Asian Underground,any,en:soundtrack,es,es:música cinematográfica | es:música electrónica,False,False,True,True
+ASI-002,Asian Underground,any,en:soundtrack,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,True,True,True
+ASI-002,Asian Underground,any,en:soundtrack,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,True,True
+ASI-002,Asian Underground,any,en:world fusion,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,True,True,True
+ASI-002,Asian Underground,any,en:world fusion,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,en:world fusion,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,True,True
+ASI-002,Asian Underground,any,en:world fusion,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,True,True,True
+ASI-002,Asian Underground,any,en:world music,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,True,True,True,True
+ASI-002,Asian Underground,any,en:world music,es,es:música cinematográfica | es:música electrónica,False,False,True,True
+ASI-002,Asian Underground,any,en:world music,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,True,True
+ASI-002,Asian Underground,any,en:world music,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,True,True,True
+ASI-002,Asian Underground,any,es:música clásica,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,True,True
+ASI-002,Asian Underground,any,es:música clásica,en,en:electronic music | en:film score | en:world music,False,False,True,True
+ASI-002,Asian Underground,any,es:música clásica,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,True,True
+ASI-002,Asian Underground,any,es:música clásica,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,True,True
+ASI-002,Asian Underground,any,es:música electrónica,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,True,True,True
+ASI-002,Asian Underground,any,es:música electrónica,en,en:electronic music | en:film score | en:world music,False,True,True,True
+ASI-002,Asian Underground,any,es:música electrónica,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,True,True,True
+ASI-002,Asian Underground,any,es:música electrónica,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,True,True,True
+ASI-002,Asian Underground,any,es:música experimental,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,True,True
+ASI-002,Asian Underground,any,es:música experimental,en,en:electronic music | en:film score | en:world music,False,False,False,True
+ASI-002,Asian Underground,any,es:música experimental,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,True
+ASI-002,Asian Underground,any,es:música experimental,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,True,True
+ASI-002,Asian Underground,any,es:pop,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,False,False
+ASI-002,Asian Underground,any,es:pop,en,en:electronic music | en:film score | en:world music,False,False,False,False
+ASI-002,Asian Underground,any,es:pop,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-002,Asian Underground,any,es:pop,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,False
+ASI-002,Asian Underground,any,es:pop rock,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,False,False
+ASI-002,Asian Underground,any,es:pop rock,en,en:electronic music | en:film score | en:world music,False,False,False,False
+ASI-002,Asian Underground,any,es:pop rock,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-002,Asian Underground,any,es:pop rock,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,False
+ASI-002,Asian Underground,any,es:soft rock,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,False,False
+ASI-002,Asian Underground,any,es:soft rock,en,en:electronic music | en:film score | en:world music,False,False,False,False
+ASI-002,Asian Underground,any,es:soft rock,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-002,Asian Underground,any,es:soft rock,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,False
+ASI-002,Asian Underground,any,fr:musique classique,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,True,True
+ASI-002,Asian Underground,any,fr:musique classique,en,en:electronic music | en:film score | en:world music,False,False,False,True
+ASI-002,Asian Underground,any,fr:musique classique,es,es:música cinematográfica | es:música electrónica,False,False,False,True
+ASI-002,Asian Underground,any,fr:musique classique,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,True,True
+ASI-002,Asian Underground,any,fr:musique de danse,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,False,True
+ASI-002,Asian Underground,any,fr:musique de danse,en,en:electronic music | en:film score | en:world music,False,False,False,False
+ASI-002,Asian Underground,any,fr:musique de danse,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,fr:musique de danse,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,True
+ASI-002,Asian Underground,any,fr:musique du monde,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,True,True,True
+ASI-002,Asian Underground,any,fr:musique du monde,en,en:electronic music | en:film score | en:world music,False,True,True,True
+ASI-002,Asian Underground,any,fr:musique du monde,es,es:música cinematográfica | es:música electrónica,False,False,True,True
+ASI-002,Asian Underground,any,fr:musique du monde,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,True,True,True
+ASI-002,Asian Underground,any,fr:musique expérimentale,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,True,True
+ASI-002,Asian Underground,any,fr:musique expérimentale,en,en:electronic music | en:film score | en:world music,False,False,False,True
+ASI-002,Asian Underground,any,fr:musique expérimentale,es,es:música cinematográfica | es:música electrónica,False,False,True,True
+ASI-002,Asian Underground,any,fr:musique expérimentale,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,True,True
+ASI-002,Asian Underground,any,fr:musique électronique,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,True,True,True
+ASI-002,Asian Underground,any,fr:musique électronique,en,en:electronic music | en:film score | en:world music,False,True,True,True
+ASI-002,Asian Underground,any,fr:musique électronique,es,es:música cinematográfica | es:música electrónica,False,True,True,True
+ASI-002,Asian Underground,any,fr:musique électronique,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,True,True,True
+ASI-002,Asian Underground,any,fr:pop,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,False,False
+ASI-002,Asian Underground,any,fr:pop,en,en:electronic music | en:film score | en:world music,False,False,False,False
+ASI-002,Asian Underground,any,fr:pop,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,fr:pop,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,False
+ASI-002,Asian Underground,any,fr:pop rock,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,False,False
+ASI-002,Asian Underground,any,fr:pop rock,en,en:electronic music | en:film score | en:world music,False,False,False,False
+ASI-002,Asian Underground,any,fr:pop rock,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,fr:pop rock,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,False
+ASI-002,Asian Underground,any,fr:soft rock,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,False,False
+ASI-002,Asian Underground,any,fr:soft rock,en,en:electronic music | en:film score | en:world music,False,False,False,False
+ASI-002,Asian Underground,any,fr:soft rock,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,fr:soft rock,nl,nl:elektronische muziek | nl:filmmuziek | nl:wereldmuziek,False,False,False,False
+ASI-002,Asian Underground,any,nl:dance,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,True,True
+ASI-002,Asian Underground,any,nl:dance,en,en:electronic music | en:film score | en:world music,False,False,False,True
+ASI-002,Asian Underground,any,nl:dance,es,es:música cinematográfica | es:música electrónica,False,False,False,True
+ASI-002,Asian Underground,any,nl:dance,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,True
+ASI-002,Asian Underground,any,nl:dancemuziek,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,True,True
+ASI-002,Asian Underground,any,nl:dancemuziek,en,en:electronic music | en:film score | en:world music,False,False,False,True
+ASI-002,Asian Underground,any,nl:dancemuziek,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,nl:dancemuziek,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,True
+ASI-002,Asian Underground,any,nl:elektronische muziek,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,True,True,True
+ASI-002,Asian Underground,any,nl:elektronische muziek,en,en:electronic music | en:film score | en:world music,False,True,True,True
+ASI-002,Asian Underground,any,nl:elektronische muziek,es,es:música cinematográfica | es:música electrónica,False,True,True,True
+ASI-002,Asian Underground,any,nl:elektronische muziek,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,True,True,True
+ASI-002,Asian Underground,any,nl:experimentele muziek,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,True,True
+ASI-002,Asian Underground,any,nl:experimentele muziek,en,en:electronic music | en:film score | en:world music,False,False,False,True
+ASI-002,Asian Underground,any,nl:experimentele muziek,es,es:música cinematográfica | es:música electrónica,False,False,False,True
+ASI-002,Asian Underground,any,nl:experimentele muziek,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,True
+ASI-002,Asian Underground,any,nl:klassieke muziek,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,True,True
+ASI-002,Asian Underground,any,nl:klassieke muziek,en,en:electronic music | en:film score | en:world music,False,False,False,True
+ASI-002,Asian Underground,any,nl:klassieke muziek,es,es:música cinematográfica | es:música electrónica,False,False,False,True
+ASI-002,Asian Underground,any,nl:klassieke muziek,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,True,True
+ASI-002,Asian Underground,any,nl:popmuziek,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,False,False
+ASI-002,Asian Underground,any,nl:popmuziek,en,en:electronic music | en:film score | en:world music,False,False,False,False
+ASI-002,Asian Underground,any,nl:popmuziek,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,nl:popmuziek,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-002,Asian Underground,any,nl:poprock,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,False,False
+ASI-002,Asian Underground,any,nl:poprock,en,en:electronic music | en:film score | en:world music,False,False,False,False
+ASI-002,Asian Underground,any,nl:poprock,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,nl:poprock,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-002,Asian Underground,any,nl:softrock,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,False,False,False
+ASI-002,Asian Underground,any,nl:softrock,en,en:electronic music | en:film score | en:world music,False,False,False,False
+ASI-002,Asian Underground,any,nl:softrock,es,es:música cinematográfica | es:música electrónica,False,False,False,False
+ASI-002,Asian Underground,any,nl:softrock,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-002,Asian Underground,any,nl:wereldmuziek,cs,cs:elektronická hudba | cs:filmová hudba | cs:world music,False,True,True,True
+ASI-002,Asian Underground,any,nl:wereldmuziek,en,en:electronic music | en:film score | en:world music,False,True,True,True
+ASI-002,Asian Underground,any,nl:wereldmuziek,es,es:música cinematográfica | es:música electrónica,False,False,False,True
+ASI-002,Asian Underground,any,nl:wereldmuziek,fr,fr:musique de film | fr:musique du monde | fr:musique électronique,False,False,True,True
+ASI-002,Asian Underground,relevant,cs:elektronická hudba,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:elektronická hudba,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:elektronická hudba,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:elektronická hudba,nl,nl:filmmuziek,False,False,False,True
+ASI-002,Asian Underground,relevant,cs:experimentální hudba,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:experimentální hudba,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:experimentální hudba,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:experimentální hudba,nl,nl:filmmuziek,False,False,False,True
+ASI-002,Asian Underground,relevant,cs:klasická hudba,en,en:film score,False,False,True,True
+ASI-002,Asian Underground,relevant,cs:klasická hudba,es,es:música cinematográfica,False,False,True,True
+ASI-002,Asian Underground,relevant,cs:klasická hudba,fr,fr:musique de film,False,False,True,True
+ASI-002,Asian Underground,relevant,cs:klasická hudba,nl,nl:filmmuziek,False,False,True,True
+ASI-002,Asian Underground,relevant,cs:pop music,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:pop music,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:pop music,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:pop music,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:pop rock,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:pop rock,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:pop rock,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:pop rock,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:soft rock,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:soft rock,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:soft rock,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:soft rock,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:taneční hudba,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:taneční hudba,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:taneční hudba,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:taneční hudba,nl,nl:filmmuziek,False,False,False,True
+ASI-002,Asian Underground,relevant,cs:world music,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:world music,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:world music,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,cs:world music,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,en:classical music,cs,cs:filmová hudba,False,False,True,True
+ASI-002,Asian Underground,relevant,en:classical music,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,en:classical music,fr,fr:musique de film,False,False,False,True
+ASI-002,Asian Underground,relevant,en:classical music,nl,nl:filmmuziek,False,False,True,True
+ASI-002,Asian Underground,relevant,en:dance music,cs,cs:filmová hudba,False,False,False,True
+ASI-002,Asian Underground,relevant,en:dance music,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,en:dance music,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,en:dance music,nl,nl:filmmuziek,False,False,False,True
+ASI-002,Asian Underground,relevant,en:electronic dance music,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,en:electronic dance music,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,en:electronic dance music,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,en:electronic dance music,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,en:electronic music,cs,cs:filmová hudba,False,False,False,True
+ASI-002,Asian Underground,relevant,en:electronic music,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,en:electronic music,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,en:electronic music,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,en:experimental music,cs,cs:filmová hudba,False,False,False,True
+ASI-002,Asian Underground,relevant,en:experimental music,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,en:experimental music,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,en:experimental music,nl,nl:filmmuziek,False,False,False,True
+ASI-002,Asian Underground,relevant,en:film score,cs,cs:filmová hudba,False,True,True,True
+ASI-002,Asian Underground,relevant,en:film score,es,es:música cinematográfica,False,True,True,True
+ASI-002,Asian Underground,relevant,en:film score,fr,fr:musique de film,False,True,True,True
+ASI-002,Asian Underground,relevant,en:film score,nl,nl:filmmuziek,False,True,True,True
+ASI-002,Asian Underground,relevant,en:pop music,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,en:pop music,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,en:pop music,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,en:pop music,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,en:pop rock,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,en:pop rock,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,en:pop rock,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,en:pop rock,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,en:soft rock,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,en:soft rock,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,en:soft rock,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,en:soft rock,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,en:soundtrack,cs,cs:filmová hudba,False,True,True,True
+ASI-002,Asian Underground,relevant,en:soundtrack,es,es:música cinematográfica,False,False,True,True
+ASI-002,Asian Underground,relevant,en:soundtrack,fr,fr:musique de film,False,True,True,True
+ASI-002,Asian Underground,relevant,en:soundtrack,nl,nl:filmmuziek,False,False,True,True
+ASI-002,Asian Underground,relevant,en:world fusion,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,en:world fusion,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,en:world fusion,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,en:world fusion,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,en:world music,cs,cs:filmová hudba,False,False,True,True
+ASI-002,Asian Underground,relevant,en:world music,es,es:música cinematográfica,False,False,True,True
+ASI-002,Asian Underground,relevant,en:world music,fr,fr:musique de film,False,False,False,True
+ASI-002,Asian Underground,relevant,en:world music,nl,nl:filmmuziek,False,False,True,True
+ASI-002,Asian Underground,relevant,es:música clásica,cs,cs:filmová hudba,False,False,True,True
+ASI-002,Asian Underground,relevant,es:música clásica,en,en:film score,False,False,True,True
+ASI-002,Asian Underground,relevant,es:música clásica,fr,fr:musique de film,False,False,True,True
+ASI-002,Asian Underground,relevant,es:música clásica,nl,nl:filmmuziek,False,False,True,True
+ASI-002,Asian Underground,relevant,es:música electrónica,cs,cs:filmová hudba,False,False,True,True
+ASI-002,Asian Underground,relevant,es:música electrónica,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,es:música electrónica,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,es:música electrónica,nl,nl:filmmuziek,False,False,False,True
+ASI-002,Asian Underground,relevant,es:música experimental,cs,cs:filmová hudba,False,False,False,True
+ASI-002,Asian Underground,relevant,es:música experimental,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,es:música experimental,fr,fr:musique de film,False,False,False,True
+ASI-002,Asian Underground,relevant,es:música experimental,nl,nl:filmmuziek,False,False,False,True
+ASI-002,Asian Underground,relevant,es:pop,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,es:pop,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,es:pop,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,es:pop,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,es:pop rock,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,es:pop rock,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,es:pop rock,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,es:pop rock,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,es:soft rock,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,es:soft rock,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,es:soft rock,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,es:soft rock,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:musique classique,cs,cs:filmová hudba,False,False,True,True
+ASI-002,Asian Underground,relevant,fr:musique classique,en,en:film score,False,False,False,True
+ASI-002,Asian Underground,relevant,fr:musique classique,es,es:música cinematográfica,False,False,False,True
+ASI-002,Asian Underground,relevant,fr:musique classique,nl,nl:filmmuziek,False,False,True,True
+ASI-002,Asian Underground,relevant,fr:musique de danse,cs,cs:filmová hudba,False,False,False,True
+ASI-002,Asian Underground,relevant,fr:musique de danse,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:musique de danse,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:musique de danse,nl,nl:filmmuziek,False,False,False,True
+ASI-002,Asian Underground,relevant,fr:musique du monde,cs,cs:filmová hudba,False,False,True,True
+ASI-002,Asian Underground,relevant,fr:musique du monde,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:musique du monde,es,es:música cinematográfica,False,False,True,True
+ASI-002,Asian Underground,relevant,fr:musique du monde,nl,nl:filmmuziek,False,False,True,True
+ASI-002,Asian Underground,relevant,fr:musique expérimentale,cs,cs:filmová hudba,False,False,False,True
+ASI-002,Asian Underground,relevant,fr:musique expérimentale,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:musique expérimentale,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:musique expérimentale,nl,nl:filmmuziek,False,False,False,True
+ASI-002,Asian Underground,relevant,fr:musique électronique,cs,cs:filmová hudba,False,False,True,True
+ASI-002,Asian Underground,relevant,fr:musique électronique,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:musique électronique,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:musique électronique,nl,nl:filmmuziek,False,False,False,True
+ASI-002,Asian Underground,relevant,fr:pop,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:pop,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:pop,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:pop,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:pop rock,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:pop rock,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:pop rock,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:pop rock,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:soft rock,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:soft rock,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:soft rock,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,fr:soft rock,nl,nl:filmmuziek,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:dance,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:dance,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:dance,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:dance,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:dancemuziek,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:dancemuziek,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:dancemuziek,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:dancemuziek,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:elektronische muziek,cs,cs:filmová hudba,False,False,False,True
+ASI-002,Asian Underground,relevant,nl:elektronische muziek,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:elektronische muziek,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:elektronische muziek,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:experimentele muziek,cs,cs:filmová hudba,False,False,False,True
+ASI-002,Asian Underground,relevant,nl:experimentele muziek,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:experimentele muziek,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:experimentele muziek,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:klassieke muziek,cs,cs:filmová hudba,False,False,True,True
+ASI-002,Asian Underground,relevant,nl:klassieke muziek,en,en:film score,False,False,False,True
+ASI-002,Asian Underground,relevant,nl:klassieke muziek,es,es:música cinematográfica,False,False,False,True
+ASI-002,Asian Underground,relevant,nl:klassieke muziek,fr,fr:musique de film,False,False,True,True
+ASI-002,Asian Underground,relevant,nl:popmuziek,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:popmuziek,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:popmuziek,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:popmuziek,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:poprock,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:poprock,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:poprock,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:poprock,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:softrock,cs,cs:filmová hudba,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:softrock,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:softrock,es,es:música cinematográfica,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:softrock,fr,fr:musique de film,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:wereldmuziek,cs,cs:filmová hudba,False,False,True,True
+ASI-002,Asian Underground,relevant,nl:wereldmuziek,en,en:film score,False,False,False,False
+ASI-002,Asian Underground,relevant,nl:wereldmuziek,es,es:música cinematográfica,False,False,False,True
+ASI-002,Asian Underground,relevant,nl:wereldmuziek,fr,fr:musique de film,False,False,False,False
+ASI-003,Asian Underground,any,cs:hip hop,en,en:electronic music | en:uk garage,False,False,False,False
+ASI-003,Asian Underground,any,cs:hip hop,es,es:música electrónica | es:uk garage,False,False,False,False
+ASI-003,Asian Underground,any,cs:hip hop,fr,fr:musique électronique | fr:uk garage,False,False,False,False
+ASI-003,Asian Underground,any,cs:hip hop,nl,nl:elektronische muziek,False,False,False,False
+ASI-003,Asian Underground,any,nl:hiphop,cs,cs:elektronická hudba,False,False,False,False
+ASI-003,Asian Underground,any,nl:hiphop,en,en:electronic music | en:uk garage,False,False,False,False
+ASI-003,Asian Underground,any,nl:hiphop,es,es:música electrónica | es:uk garage,False,False,False,False
+ASI-003,Asian Underground,any,nl:hiphop,fr,fr:musique électronique | fr:uk garage,False,False,False,False
+ASI-003,Asian Underground,relevant,cs:hip hop,en,en:uk garage,False,False,False,False
+ASI-003,Asian Underground,relevant,cs:hip hop,es,es:uk garage,False,False,False,False
+ASI-003,Asian Underground,relevant,cs:hip hop,fr,fr:uk garage,False,False,False,False
+ASI-003,Asian Underground,relevant,nl:hiphop,en,en:uk garage,False,False,False,False
+ASI-003,Asian Underground,relevant,nl:hiphop,es,es:uk garage,False,False,False,False
+ASI-003,Asian Underground,relevant,nl:hiphop,fr,fr:uk garage,False,False,False,False
+ASI-021,Asian Underground,any,cs:jazz,en,en:drum and bass | en:electronica | en:flamenco | en:jazz,True,True,True,True
+ASI-021,Asian Underground,any,cs:jazz,es,es:drum and bass | es:electrónica | es:flamenco | es:jazz,True,True,True,True
+ASI-021,Asian Underground,any,cs:jazz,fr,fr:drum and bass | fr:electronica | fr:flamenco | fr:jazz,True,True,True,True
+ASI-021,Asian Underground,any,cs:jazz,ja,ja:エレクトロニカ | ja:ジャズ,False,True,True,True
+ASI-021,Asian Underground,any,cs:jazz,nl,nl:drum and bass | nl:hiphop | nl:jazz,True,True,True,True
+ASI-021,Asian Underground,any,en:downtempo,cs,cs:drum and bass | cs:electronica | cs:hip hop | cs:jazz,False,False,False,True
+ASI-021,Asian Underground,any,en:downtempo,es,es:drum and bass | es:electrónica | es:flamenco | es:jazz,False,False,False,False
+ASI-021,Asian Underground,any,en:downtempo,fr,fr:drum and bass | fr:electronica | fr:flamenco | fr:jazz,False,False,False,True
+ASI-021,Asian Underground,any,en:downtempo,ja,ja:エレクトロニカ | ja:ジャズ,False,False,True,True
+ASI-021,Asian Underground,any,en:downtempo,nl,nl:drum and bass | nl:hiphop | nl:jazz,False,False,False,False
+ASI-021,Asian Underground,any,en:drum and bass,cs,cs:drum and bass | cs:electronica | cs:hip hop | cs:jazz,True,True,True,True
+ASI-021,Asian Underground,any,en:drum and bass,es,es:drum and bass | es:electrónica | es:flamenco | es:jazz,True,True,True,True
+ASI-021,Asian Underground,any,en:drum and bass,fr,fr:drum and bass | fr:electronica | fr:flamenco | fr:jazz,True,True,True,True
+ASI-021,Asian Underground,any,en:drum and bass,ja,ja:エレクトロニカ | ja:ジャズ,False,False,False,False
+ASI-021,Asian Underground,any,en:drum and bass,nl,nl:drum and bass | nl:hiphop | nl:jazz,True,True,True,True
+ASI-021,Asian Underground,any,en:electronic music,cs,cs:drum and bass | cs:electronica | cs:hip hop | cs:jazz,False,False,True,True
+ASI-021,Asian Underground,any,en:electronic music,es,es:drum and bass | es:electrónica | es:flamenco | es:jazz,False,True,True,True
+ASI-021,Asian Underground,any,en:electronic music,fr,fr:drum and bass | fr:electronica | fr:flamenco | fr:jazz,False,False,False,True
+ASI-021,Asian Underground,any,en:electronic music,ja,ja:エレクトロニカ | ja:ジャズ,False,False,True,True
+ASI-021,Asian Underground,any,en:electronic music,nl,nl:drum and bass | nl:hiphop | nl:jazz,False,False,False,False
+ASI-021,Asian Underground,any,en:jazz,cs,cs:drum and bass | cs:electronica | cs:hip hop | cs:jazz,True,True,True,True
+ASI-021,Asian Underground,any,en:jazz,es,es:drum and bass | es:electrónica | es:flamenco | es:jazz,True,True,True,True
+ASI-021,Asian Underground,any,en:jazz,fr,fr:drum and bass | fr:electronica | fr:flamenco | fr:jazz,True,True,True,True
+ASI-021,Asian Underground,any,en:jazz,ja,ja:エレクトロニカ | ja:ジャズ,False,True,True,True
+ASI-021,Asian Underground,any,en:jazz,nl,nl:drum and bass | nl:hiphop | nl:jazz,True,True,True,True
+ASI-021,Asian Underground,any,en:nu jazz,cs,cs:drum and bass | cs:electronica | cs:hip hop | cs:jazz,False,True,True,True
+ASI-021,Asian Underground,any,en:nu jazz,es,es:drum and bass | es:electrónica | es:flamenco | es:jazz,False,False,True,True
+ASI-021,Asian Underground,any,en:nu jazz,fr,fr:drum and bass | fr:electronica | fr:flamenco | fr:jazz,False,False,True,True
+ASI-021,Asian Underground,any,en:nu jazz,ja,ja:エレクトロニカ | ja:ジャズ,False,True,True,True
+ASI-021,Asian Underground,any,en:nu jazz,nl,nl:drum and bass | nl:hiphop | nl:jazz,False,True,True,True
+ASI-021,Asian Underground,any,en:r&b,cs,cs:drum and bass | cs:electronica | cs:hip hop | cs:jazz,False,False,False,True
+ASI-021,Asian Underground,any,en:r&b,es,es:drum and bass | es:electrónica | es:flamenco | es:jazz,False,False,False,False
+ASI-021,Asian Underground,any,en:r&b,fr,fr:drum and bass | fr:electronica | fr:flamenco | fr:jazz,False,False,False,False
+ASI-021,Asian Underground,any,en:r&b,ja,ja:エレクトロニカ | ja:ジャズ,False,False,False,False
+ASI-021,Asian Underground,any,en:r&b,nl,nl:drum and bass | nl:hiphop | nl:jazz,False,False,False,False
+ASI-021,Asian Underground,any,en:soundtrack,cs,cs:drum and bass | cs:electronica | cs:hip hop | cs:jazz,False,False,False,False
+ASI-021,Asian Underground,any,en:soundtrack,es,es:drum and bass | es:electrónica | es:flamenco | es:jazz,False,False,False,False
+ASI-021,Asian Underground,any,en:soundtrack,fr,fr:drum and bass | fr:electronica | fr:flamenco | fr:jazz,False,False,False,False
+ASI-021,Asian Underground,any,en:soundtrack,ja,ja:エレクトロニカ | ja:ジャズ,False,False,False,False
+ASI-021,Asian Underground,any,en:soundtrack,nl,nl:drum and bass | nl:hiphop | nl:jazz,False,False,False,False
+ASI-021,Asian Underground,any,en:trip hop,cs,cs:drum and bass | cs:electronica | cs:hip hop | cs:jazz,False,False,True,True
+ASI-021,Asian Underground,any,en:trip hop,es,es:drum and bass | es:electrónica | es:flamenco | es:jazz,False,False,False,False
+ASI-021,Asian Underground,any,en:trip hop,fr,fr:drum and bass | fr:electronica | fr:flamenco | fr:jazz,False,False,False,False
+ASI-021,Asian Underground,any,en:trip hop,ja,ja:エレクトロニカ | ja:ジャズ,False,False,False,False
+ASI-021,Asian Underground,any,en:trip hop,nl,nl:drum and bass | nl:hiphop | nl:jazz,False,False,True,True
+ASI-021,Asian Underground,any,es:jazz,cs,cs:drum and bass | cs:electronica | cs:hip hop | cs:jazz,True,True,True,True
+ASI-021,Asian Underground,any,es:jazz,en,en:drum and bass | en:electronica | en:flamenco | en:jazz,True,True,True,True
+ASI-021,Asian Underground,any,es:jazz,fr,fr:drum and bass | fr:electronica | fr:flamenco | fr:jazz,True,True,True,True
+ASI-021,Asian Underground,any,es:jazz,ja,ja:エレクトロニカ | ja:ジャズ,False,True,True,True
+ASI-021,Asian Underground,any,es:jazz,nl,nl:drum and bass | nl:hiphop | nl:jazz,True,True,True,True
+ASI-021,Asian Underground,any,fr:jazz,cs,cs:drum and bass | cs:electronica | cs:hip hop | cs:jazz,True,True,True,True
+ASI-021,Asian Underground,any,fr:jazz,en,en:drum and bass | en:electronica | en:flamenco | en:jazz,True,True,True,True
+ASI-021,Asian Underground,any,fr:jazz,es,es:drum and bass | es:electrónica | es:flamenco | es:jazz,True,True,True,True
+ASI-021,Asian Underground,any,fr:jazz,ja,ja:エレクトロニカ | ja:ジャズ,False,True,True,True
+ASI-021,Asian Underground,any,fr:jazz,nl,nl:drum and bass | nl:hiphop | nl:jazz,True,True,True,True
+ASI-021,Asian Underground,any,ja:ジャズ,cs,cs:drum and bass | cs:electronica | cs:hip hop | cs:jazz,False,True,True,True
+ASI-021,Asian Underground,any,ja:ジャズ,en,en:drum and bass | en:electronica | en:flamenco | en:jazz,False,True,True,True
+ASI-021,Asian Underground,any,ja:ジャズ,es,es:drum and bass | es:electrónica | es:flamenco | es:jazz,False,True,True,True
+ASI-021,Asian Underground,any,ja:ジャズ,fr,fr:drum and bass | fr:electronica | fr:flamenco | fr:jazz,False,True,True,True
+ASI-021,Asian Underground,any,ja:ジャズ,nl,nl:drum and bass | nl:hiphop | nl:jazz,False,True,True,True
+ASI-021,Asian Underground,any,nl:jazz,cs,cs:drum and bass | cs:electronica | cs:hip hop | cs:jazz,True,True,True,True
+ASI-021,Asian Underground,any,nl:jazz,en,en:drum and bass | en:electronica | en:flamenco | en:jazz,True,True,True,True
+ASI-021,Asian Underground,any,nl:jazz,es,es:drum and bass | es:electrónica | es:flamenco | es:jazz,True,True,True,True
+ASI-021,Asian Underground,any,nl:jazz,fr,fr:drum and bass | fr:electronica | fr:flamenco | fr:jazz,True,True,True,True
+ASI-021,Asian Underground,any,nl:jazz,ja,ja:エレクトロニカ | ja:ジャズ,False,True,True,True
+ASI-021,Asian Underground,relevant,cs:jazz,en,en:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,cs:jazz,es,es:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,cs:jazz,fr,fr:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:downtempo,es,es:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:downtempo,fr,fr:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:drum and bass,es,es:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:drum and bass,fr,fr:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:electronic music,es,es:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:electronic music,fr,fr:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:jazz,es,es:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:jazz,fr,fr:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:nu jazz,es,es:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:nu jazz,fr,fr:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:r&b,es,es:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:r&b,fr,fr:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:soundtrack,es,es:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:soundtrack,fr,fr:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:trip hop,es,es:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,en:trip hop,fr,fr:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,es:jazz,en,en:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,es:jazz,fr,fr:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,fr:jazz,en,en:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,fr:jazz,es,es:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,ja:ジャズ,en,en:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,ja:ジャズ,es,es:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,ja:ジャズ,fr,fr:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,nl:jazz,en,en:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,nl:jazz,es,es:flamenco,False,False,False,False
+ASI-021,Asian Underground,relevant,nl:jazz,fr,fr:flamenco,False,False,False,False
+ASI-006,Asian Underground,any,cs:electronica,en,en:drum and bass | en:dub music,False,False,False,False
+ASI-006,Asian Underground,any,cs:electronica,es,es:drum and bass | es:dub,False,False,False,False
+ASI-006,Asian Underground,any,cs:electronica,fr,fr:drum and bass | fr:dub,False,False,False,False
+ASI-006,Asian Underground,any,cs:electronica,ja,ja:ダブ,False,False,False,False
+ASI-006,Asian Underground,any,cs:electronica,nl,nl:drum and bass | nl:dub,False,False,False,False
+ASI-006,Asian Underground,any,en:drum and bass,cs,cs:drum and bass,True,True,True,True
+ASI-006,Asian Underground,any,en:drum and bass,es,es:drum and bass | es:dub,True,True,True,True
+ASI-006,Asian Underground,any,en:drum and bass,fr,fr:drum and bass | fr:dub,True,True,True,True
+ASI-006,Asian Underground,any,en:drum and bass,ja,ja:ダブ,False,False,True,True
+ASI-006,Asian Underground,any,en:drum and bass,nl,nl:drum and bass | nl:dub,True,True,True,True
+ASI-006,Asian Underground,any,en:electronic music,cs,cs:drum and bass,False,False,False,False
+ASI-006,Asian Underground,any,en:electronic music,es,es:drum and bass | es:dub,False,False,False,False
+ASI-006,Asian Underground,any,en:electronic music,fr,fr:drum and bass | fr:dub,False,False,False,False
+ASI-006,Asian Underground,any,en:electronic music,ja,ja:ダブ,False,False,False,False
+ASI-006,Asian Underground,any,en:electronic music,nl,nl:drum and bass | nl:dub,False,False,False,False
+ASI-006,Asian Underground,any,en:electronica,cs,cs:drum and bass,False,False,False,False
+ASI-006,Asian Underground,any,en:electronica,es,es:drum and bass | es:dub,False,False,False,False
+ASI-006,Asian Underground,any,en:electronica,fr,fr:drum and bass | fr:dub,False,False,False,False
+ASI-006,Asian Underground,any,en:electronica,ja,ja:ダブ,False,False,False,False
+ASI-006,Asian Underground,any,en:electronica,nl,nl:drum and bass | nl:dub,False,False,False,False
+ASI-006,Asian Underground,any,es:electrónica,cs,cs:drum and bass,False,False,False,False
+ASI-006,Asian Underground,any,es:electrónica,en,en:drum and bass | en:dub music,False,False,False,False
+ASI-006,Asian Underground,any,es:electrónica,fr,fr:drum and bass | fr:dub,False,False,False,False
+ASI-006,Asian Underground,any,es:electrónica,ja,ja:ダブ,False,False,False,False
+ASI-006,Asian Underground,any,es:electrónica,nl,nl:drum and bass | nl:dub,False,False,False,False
+ASI-006,Asian Underground,any,fr:electronica,cs,cs:drum and bass,False,False,False,False
+ASI-006,Asian Underground,any,fr:electronica,en,en:drum and bass | en:dub music,False,False,False,False
+ASI-006,Asian Underground,any,fr:electronica,es,es:drum and bass | es:dub,False,False,False,False
+ASI-006,Asian Underground,any,fr:electronica,ja,ja:ダブ,False,False,False,False
+ASI-006,Asian Underground,any,fr:electronica,nl,nl:drum and bass | nl:dub,False,False,False,False
+ASI-006,Asian Underground,any,ja:エレクトロニカ,cs,cs:drum and bass,False,False,False,False
+ASI-006,Asian Underground,any,ja:エレクトロニカ,en,en:drum and bass | en:dub music,False,False,False,False
+ASI-006,Asian Underground,any,ja:エレクトロニカ,es,es:drum and bass | es:dub,False,False,False,False
+ASI-006,Asian Underground,any,ja:エレクトロニカ,fr,fr:drum and bass | fr:dub,False,False,False,False
+ASI-006,Asian Underground,any,ja:エレクトロニカ,nl,nl:drum and bass | nl:dub,False,False,False,False
+ASI-009,Asian Underground,any,cs:techno,en,en:dance music | en:dub music,False,False,False,False
+ASI-009,Asian Underground,any,cs:techno,es,es:dub,False,False,False,False
+ASI-009,Asian Underground,any,cs:techno,fr,fr:dub | fr:musique de danse,False,False,False,False
+ASI-009,Asian Underground,any,cs:techno,ja,ja:ダブ,False,False,False,False
+ASI-009,Asian Underground,any,cs:techno,nl,nl:dancemuziek | nl:dub,False,False,False,False
+ASI-009,Asian Underground,any,en:ambient house,cs,cs:taneční hudba,False,False,False,False
+ASI-009,Asian Underground,any,en:ambient house,es,es:dub,False,False,False,False
+ASI-009,Asian Underground,any,en:ambient house,fr,fr:dub | fr:musique de danse,False,False,False,False
+ASI-009,Asian Underground,any,en:ambient house,ja,ja:ダブ,False,False,False,False
+ASI-009,Asian Underground,any,en:ambient house,nl,nl:dancemuziek | nl:dub,False,False,False,False
+ASI-009,Asian Underground,any,en:dub music,cs,cs:taneční hudba,False,False,False,False
+ASI-009,Asian Underground,any,en:dub music,es,es:dub,False,True,True,True
+ASI-009,Asian Underground,any,en:dub music,fr,fr:dub | fr:musique de danse,False,True,True,True
+ASI-009,Asian Underground,any,en:dub music,ja,ja:ダブ,False,True,True,True
+ASI-009,Asian Underground,any,en:dub music,nl,nl:dancemuziek | nl:dub,False,True,True,True
+ASI-009,Asian Underground,any,en:electronic music,cs,cs:taneční hudba,False,False,False,False
+ASI-009,Asian Underground,any,en:electronic music,es,es:dub,False,False,False,False
+ASI-009,Asian Underground,any,en:electronic music,fr,fr:dub | fr:musique de danse,False,False,False,False
+ASI-009,Asian Underground,any,en:electronic music,ja,ja:ダブ,False,False,False,False
+ASI-009,Asian Underground,any,en:electronic music,nl,nl:dancemuziek | nl:dub,False,False,False,True
+ASI-009,Asian Underground,any,en:house music,cs,cs:taneční hudba,False,False,False,True
+ASI-009,Asian Underground,any,en:house music,es,es:dub,False,False,False,False
+ASI-009,Asian Underground,any,en:house music,fr,fr:dub | fr:musique de danse,False,False,False,False
+ASI-009,Asian Underground,any,en:house music,ja,ja:ダブ,False,False,False,False
+ASI-009,Asian Underground,any,en:house music,nl,nl:dancemuziek | nl:dub,False,False,False,False
+ASI-009,Asian Underground,any,en:reggae,cs,cs:taneční hudba,False,False,False,False
+ASI-009,Asian Underground,any,en:reggae,es,es:dub,False,False,False,False
+ASI-009,Asian Underground,any,en:reggae,fr,fr:dub | fr:musique de danse,False,False,False,False
+ASI-009,Asian Underground,any,en:reggae,ja,ja:ダブ,False,False,True,True
+ASI-009,Asian Underground,any,en:reggae,nl,nl:dancemuziek | nl:dub,False,False,False,True
+ASI-009,Asian Underground,any,en:techno,cs,cs:taneční hudba,False,False,False,False
+ASI-009,Asian Underground,any,en:techno,es,es:dub,False,False,False,False
+ASI-009,Asian Underground,any,en:techno,fr,fr:dub | fr:musique de danse,False,False,False,False
+ASI-009,Asian Underground,any,en:techno,ja,ja:ダブ,False,False,False,False
+ASI-009,Asian Underground,any,en:techno,nl,nl:dancemuziek | nl:dub,False,False,False,True
+ASI-009,Asian Underground,any,en:worldbeat,cs,cs:taneční hudba,False,False,False,False
+ASI-009,Asian Underground,any,en:worldbeat,es,es:dub,False,False,False,False
+ASI-009,Asian Underground,any,en:worldbeat,fr,fr:dub | fr:musique de danse,False,False,False,False
+ASI-009,Asian Underground,any,en:worldbeat,ja,ja:ダブ,False,False,False,False
+ASI-009,Asian Underground,any,en:worldbeat,nl,nl:dancemuziek | nl:dub,False,False,False,False
+ASI-009,Asian Underground,any,es:techno,cs,cs:taneční hudba,False,False,False,False
+ASI-009,Asian Underground,any,es:techno,en,en:dance music | en:dub music,False,False,False,False
+ASI-009,Asian Underground,any,es:techno,fr,fr:dub | fr:musique de danse,False,False,False,False
+ASI-009,Asian Underground,any,es:techno,ja,ja:ダブ,False,False,False,False
+ASI-009,Asian Underground,any,es:techno,nl,nl:dancemuziek | nl:dub,False,False,False,False
+ASI-009,Asian Underground,any,fr:techno,cs,cs:taneční hudba,False,False,False,False
+ASI-009,Asian Underground,any,fr:techno,en,en:dance music | en:dub music,False,False,False,False
+ASI-009,Asian Underground,any,fr:techno,es,es:dub,False,False,False,False
+ASI-009,Asian Underground,any,fr:techno,ja,ja:ダブ,False,False,False,False
+ASI-009,Asian Underground,any,fr:techno,nl,nl:dancemuziek | nl:dub,False,False,False,False
+ASI-009,Asian Underground,any,ja:テクノ,cs,cs:taneční hudba,False,False,False,False
+ASI-009,Asian Underground,any,ja:テクノ,en,en:dance music | en:dub music,False,False,False,False
+ASI-009,Asian Underground,any,ja:テクノ,es,es:dub,False,False,False,False
+ASI-009,Asian Underground,any,ja:テクノ,fr,fr:dub | fr:musique de danse,False,False,False,False
+ASI-009,Asian Underground,any,ja:テクノ,nl,nl:dancemuziek | nl:dub,False,False,False,False
+ASI-009,Asian Underground,any,nl:techno,cs,cs:taneční hudba,False,False,False,False
+ASI-009,Asian Underground,any,nl:techno,en,en:dance music | en:dub music,False,False,False,False
+ASI-009,Asian Underground,any,nl:techno,es,es:dub,False,False,False,False
+ASI-009,Asian Underground,any,nl:techno,fr,fr:dub | fr:musique de danse,False,False,False,False
+ASI-009,Asian Underground,any,nl:techno,ja,ja:ダブ,False,False,False,False
+ASI-016,Asian Underground,any,en:world music,cs,cs:taneční hudba | cs:techno,False,False,False,True
+ASI-016,Asian Underground,any,en:world music,es,es:dub | es:techno,False,False,False,False
+ASI-016,Asian Underground,any,en:world music,fr,fr:dub | fr:musique de danse | fr:techno,False,False,False,False
+ASI-016,Asian Underground,any,en:world music,ja,ja:ダブ | ja:テクノ,False,False,False,False
+ASI-016,Asian Underground,any,en:world music,nl,nl:dancemuziek | nl:dub | nl:techno,False,False,False,True
+ASI-013,Asian Underground,any,cs:hip hop,en,en:electronica | en:world fusion,False,False,False,False
+ASI-013,Asian Underground,any,cs:hip hop,es,es:electrónica,False,False,False,False
+ASI-013,Asian Underground,any,cs:hip hop,fr,fr:electronica,False,False,False,False
+ASI-013,Asian Underground,any,cs:hip hop,ja,ja:エレクトロニカ,False,False,False,False
+ASI-013,Asian Underground,any,cs:hip hop,nl,nl:hiphop,False,True,True,True
+ASI-013,Asian Underground,any,en:downtempo,cs,cs:electronica | cs:hip hop,False,False,False,False
+ASI-013,Asian Underground,any,en:downtempo,es,es:electrónica,False,False,False,False
+ASI-013,Asian Underground,any,en:downtempo,fr,fr:electronica,False,False,False,True
+ASI-013,Asian Underground,any,en:downtempo,ja,ja:エレクトロニカ,False,False,True,True
+ASI-013,Asian Underground,any,en:downtempo,nl,nl:hiphop,False,False,False,False
+ASI-013,Asian Underground,any,en:electronic music,cs,cs:electronica | cs:hip hop,False,False,True,True
+ASI-013,Asian Underground,any,en:electronic music,es,es:electrónica,False,True,True,True
+ASI-013,Asian Underground,any,en:electronic music,fr,fr:electronica,False,False,False,True
+ASI-013,Asian Underground,any,en:electronic music,ja,ja:エレクトロニカ,False,False,True,True
+ASI-013,Asian Underground,any,en:electronic music,nl,nl:hiphop,False,False,False,False
+ASI-013,Asian Underground,any,en:hip hop,cs,cs:electronica | cs:hip hop,True,True,True,True
+ASI-013,Asian Underground,any,en:hip hop,es,es:electrónica,False,False,False,False
+ASI-013,Asian Underground,any,en:hip hop,fr,fr:electronica,False,False,False,False
+ASI-013,Asian Underground,any,en:hip hop,ja,ja:エレクトロニカ,False,False,False,False
+ASI-013,Asian Underground,any,en:hip hop,nl,nl:hiphop,False,True,True,True
+ASI-013,Asian Underground,any,en:world fusion,cs,cs:electronica | cs:hip hop,False,False,False,True
+ASI-013,Asian Underground,any,en:world fusion,es,es:electrónica,False,False,False,False
+ASI-013,Asian Underground,any,en:world fusion,fr,fr:electronica,False,False,False,False
+ASI-013,Asian Underground,any,en:world fusion,ja,ja:エレクトロニカ,False,False,False,False
+ASI-013,Asian Underground,any,en:world fusion,nl,nl:hiphop,False,False,False,False
+ASI-013,Asian Underground,any,nl:hiphop,cs,cs:electronica | cs:hip hop,False,True,True,True
+ASI-013,Asian Underground,any,nl:hiphop,en,en:electronica | en:world fusion,False,False,False,False
+ASI-013,Asian Underground,any,nl:hiphop,es,es:electrónica,False,False,False,False
+ASI-013,Asian Underground,any,nl:hiphop,fr,fr:electronica,False,False,False,False
+ASI-013,Asian Underground,any,nl:hiphop,ja,ja:エレクトロニカ,False,False,False,False
+ASI-013,Asian Underground,relevant,cs:hip hop,en,en:world fusion,False,False,False,False
+ASI-013,Asian Underground,relevant,nl:hiphop,en,en:world fusion,False,False,False,False
+ASI-027,Asian Underground,any,cs:pop music,en,en:electronic music | en:world music,False,False,False,False
+ASI-027,Asian Underground,any,cs:pop music,es,es:música electrónica,False,False,False,False
+ASI-027,Asian Underground,any,cs:pop music,fr,fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-027,Asian Underground,any,cs:pop music,nl,nl:elektronische muziek | nl:wereldmuziek,False,False,False,False
+ASI-027,Asian Underground,any,en:electro,cs,cs:elektronická hudba | cs:world music,False,False,False,False
+ASI-027,Asian Underground,any,en:electro,es,es:música electrónica,False,False,False,False
+ASI-027,Asian Underground,any,en:electro,fr,fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-027,Asian Underground,any,en:electro,nl,nl:elektronische muziek | nl:wereldmuziek,False,False,False,False
+ASI-027,Asian Underground,any,en:pop music,cs,cs:elektronická hudba | cs:world music,False,False,False,False
+ASI-027,Asian Underground,any,en:pop music,es,es:música electrónica,False,False,False,False
+ASI-027,Asian Underground,any,en:pop music,fr,fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-027,Asian Underground,any,en:pop music,nl,nl:elektronische muziek | nl:wereldmuziek,False,False,False,False
+ASI-027,Asian Underground,any,es:pop,cs,cs:elektronická hudba | cs:world music,False,False,False,False
+ASI-027,Asian Underground,any,es:pop,en,en:electronic music | en:world music,False,False,False,False
+ASI-027,Asian Underground,any,es:pop,fr,fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-027,Asian Underground,any,es:pop,nl,nl:elektronische muziek | nl:wereldmuziek,False,False,False,False
+ASI-027,Asian Underground,any,fr:pop,cs,cs:elektronická hudba | cs:world music,False,False,False,False
+ASI-027,Asian Underground,any,fr:pop,en,en:electronic music | en:world music,False,False,False,False
+ASI-027,Asian Underground,any,fr:pop,es,es:música electrónica,False,False,False,False
+ASI-027,Asian Underground,any,fr:pop,nl,nl:elektronische muziek | nl:wereldmuziek,False,False,False,False
+ASI-027,Asian Underground,any,nl:popmuziek,cs,cs:elektronická hudba | cs:world music,False,False,False,False
+ASI-027,Asian Underground,any,nl:popmuziek,en,en:electronic music | en:world music,False,False,False,False
+ASI-027,Asian Underground,any,nl:popmuziek,es,es:música electrónica,False,False,False,False
+ASI-027,Asian Underground,any,nl:popmuziek,fr,fr:musique du monde | fr:musique électronique,False,False,False,False
+ASI-015,Asian Underground,any,cs:hip hop,en,en:contemporary r&b | en:hip hop,True,False,True,True
+ASI-015,Asian Underground,any,cs:hip hop,es,es:r&b contemporáneo,False,False,False,False
+ASI-015,Asian Underground,any,cs:hip hop,fr,fr:rnb contemporain,False,False,False,False
+ASI-015,Asian Underground,any,cs:hip hop,nl,nl:hiphop | nl:moderne r&b,False,True,True,True
+ASI-015,Asian Underground,any,cs:pop music,en,en:contemporary r&b | en:hip hop,False,False,False,False
+ASI-015,Asian Underground,any,cs:pop music,es,es:r&b contemporáneo,False,False,False,False
+ASI-015,Asian Underground,any,cs:pop music,fr,fr:rnb contemporain,False,False,False,False
+ASI-015,Asian Underground,any,cs:pop music,nl,nl:hiphop | nl:moderne r&b,False,False,False,False
+ASI-015,Asian Underground,any,en:contemporary r&b,cs,cs:hip hop,False,False,False,True
+ASI-015,Asian Underground,any,en:contemporary r&b,es,es:r&b contemporáneo,False,True,True,True
+ASI-015,Asian Underground,any,en:contemporary r&b,fr,fr:rnb contemporain,False,True,True,True
+ASI-015,Asian Underground,any,en:contemporary r&b,nl,nl:hiphop | nl:moderne r&b,False,False,True,True
+ASI-015,Asian Underground,any,en:dance music,cs,cs:hip hop,False,False,False,False
+ASI-015,Asian Underground,any,en:dance music,es,es:r&b contemporáneo,False,False,False,False
+ASI-015,Asian Underground,any,en:dance music,fr,fr:rnb contemporain,False,False,False,False
+ASI-015,Asian Underground,any,en:dance music,nl,nl:hiphop | nl:moderne r&b,False,False,False,False
+ASI-015,Asian Underground,any,en:electropop,cs,cs:hip hop,False,False,False,False
+ASI-015,Asian Underground,any,en:electropop,es,es:r&b contemporáneo,False,False,False,False
+ASI-015,Asian Underground,any,en:electropop,fr,fr:rnb contemporain,False,False,False,False
+ASI-015,Asian Underground,any,en:electropop,nl,nl:hiphop | nl:moderne r&b,False,False,False,False
+ASI-015,Asian Underground,any,en:hip hop,cs,cs:hip hop,True,True,True,True
+ASI-015,Asian Underground,any,en:hip hop,es,es:r&b contemporáneo,False,False,False,False
+ASI-015,Asian Underground,any,en:hip hop,fr,fr:rnb contemporain,False,False,False,False
+ASI-015,Asian Underground,any,en:hip hop,nl,nl:hiphop | nl:moderne r&b,False,True,True,True
+ASI-015,Asian Underground,any,en:pop,cs,cs:hip hop,False,False,False,False
+ASI-015,Asian Underground,any,en:pop,es,es:r&b contemporáneo,False,False,False,False
+ASI-015,Asian Underground,any,en:pop,fr,fr:rnb contemporain,False,False,False,False
+ASI-015,Asian Underground,any,en:pop,nl,nl:hiphop | nl:moderne r&b,False,False,False,False
+ASI-015,Asian Underground,any,en:pop music,cs,cs:hip hop,False,False,False,False
+ASI-015,Asian Underground,any,en:pop music,es,es:r&b contemporáneo,False,False,False,False
+ASI-015,Asian Underground,any,en:pop music,fr,fr:rnb contemporain,False,False,False,False
+ASI-015,Asian Underground,any,en:pop music,nl,nl:hiphop | nl:moderne r&b,False,False,False,False
+ASI-015,Asian Underground,any,en:r&b,cs,cs:hip hop,False,False,False,True
+ASI-015,Asian Underground,any,en:r&b,es,es:r&b contemporáneo,False,False,True,True
+ASI-015,Asian Underground,any,en:r&b,fr,fr:rnb contemporain,False,True,True,True
+ASI-015,Asian Underground,any,en:r&b,nl,nl:hiphop | nl:moderne r&b,False,False,False,False
+ASI-015,Asian Underground,any,en:soul music,cs,cs:hip hop,False,False,False,False
+ASI-015,Asian Underground,any,en:soul music,es,es:r&b contemporáneo,False,False,False,False
+ASI-015,Asian Underground,any,en:soul music,fr,fr:rnb contemporain,False,False,False,False
+ASI-015,Asian Underground,any,en:soul music,nl,nl:hiphop | nl:moderne r&b,False,False,False,False
+ASI-015,Asian Underground,any,es:pop,cs,cs:hip hop,False,False,False,False
+ASI-015,Asian Underground,any,es:pop,en,en:contemporary r&b | en:hip hop,False,False,False,False
+ASI-015,Asian Underground,any,es:pop,fr,fr:rnb contemporain,False,False,False,False
+ASI-015,Asian Underground,any,es:pop,nl,nl:hiphop | nl:moderne r&b,False,False,False,False
+ASI-015,Asian Underground,any,es:r&b contemporáneo,cs,cs:hip hop,False,False,True,True
+ASI-015,Asian Underground,any,es:r&b contemporáneo,en,en:contemporary r&b | en:hip hop,False,True,True,True
+ASI-015,Asian Underground,any,es:r&b contemporáneo,fr,fr:rnb contemporain,False,True,True,True
+ASI-015,Asian Underground,any,es:r&b contemporáneo,nl,nl:hiphop | nl:moderne r&b,False,False,True,True
+ASI-015,Asian Underground,any,fr:pop,cs,cs:hip hop,False,False,False,False
+ASI-015,Asian Underground,any,fr:pop,en,en:contemporary r&b | en:hip hop,False,False,False,False
+ASI-015,Asian Underground,any,fr:pop,es,es:r&b contemporáneo,False,False,False,False
+ASI-015,Asian Underground,any,fr:pop,nl,nl:hiphop | nl:moderne r&b,False,False,False,False
+ASI-015,Asian Underground,any,fr:rnb contemporain,cs,cs:hip hop,False,False,True,True
+ASI-015,Asian Underground,any,fr:rnb contemporain,en,en:contemporary r&b | en:hip hop,False,True,True,True
+ASI-015,Asian Underground,any,fr:rnb contemporain,es,es:r&b contemporáneo,False,True,True,True
+ASI-015,Asian Underground,any,fr:rnb contemporain,nl,nl:hiphop | nl:moderne r&b,False,False,True,True
+ASI-015,Asian Underground,any,nl:hiphop,cs,cs:hip hop,False,True,True,True
+ASI-015,Asian Underground,any,nl:hiphop,en,en:contemporary r&b | en:hip hop,False,False,True,True
+ASI-015,Asian Underground,any,nl:hiphop,es,es:r&b contemporáneo,False,False,False,False
+ASI-015,Asian Underground,any,nl:hiphop,fr,fr:rnb contemporain,False,False,False,False
+ASI-015,Asian Underground,any,nl:moderne r&b,cs,cs:hip hop,False,False,False,False
+ASI-015,Asian Underground,any,nl:moderne r&b,en,en:contemporary r&b | en:hip hop,False,True,True,True
+ASI-015,Asian Underground,any,nl:moderne r&b,es,es:r&b contemporáneo,False,True,True,True
+ASI-015,Asian Underground,any,nl:moderne r&b,fr,fr:rnb contemporain,False,False,True,True
+ASI-015,Asian Underground,any,nl:popmuziek,cs,cs:hip hop,False,False,False,False
+ASI-015,Asian Underground,any,nl:popmuziek,en,en:contemporary r&b | en:hip hop,False,False,False,False
+ASI-015,Asian Underground,any,nl:popmuziek,es,es:r&b contemporáneo,False,False,False,False
+ASI-015,Asian Underground,any,nl:popmuziek,fr,fr:rnb contemporain,False,False,False,False
+ASI-007,Asian Underground,any,cs:trip hop,en,en:drum and bass | en:electronic dance music | en:hip hop,False,False,True,True
+ASI-007,Asian Underground,any,cs:trip hop,es,es:drum and bass,False,False,False,False
+ASI-007,Asian Underground,any,cs:trip hop,fr,fr:drum and bass,False,False,False,False
+ASI-007,Asian Underground,any,cs:trip hop,nl,nl:dance | nl:drum and bass | nl:hiphop,False,False,True,True
+ASI-007,Asian Underground,any,en:trip hop,cs,cs:drum and bass | cs:hip hop,False,False,True,True
+ASI-007,Asian Underground,any,en:trip hop,es,es:drum and bass,False,False,False,False
+ASI-007,Asian Underground,any,en:trip hop,fr,fr:drum and bass,False,False,False,False
+ASI-007,Asian Underground,any,en:trip hop,nl,nl:dance | nl:drum and bass | nl:hiphop,False,False,True,True
+ASI-007,Asian Underground,any,es:trip hop,cs,cs:drum and bass | cs:hip hop,False,False,True,True
+ASI-007,Asian Underground,any,es:trip hop,en,en:drum and bass | en:electronic dance music | en:hip hop,False,False,False,True
+ASI-007,Asian Underground,any,es:trip hop,fr,fr:drum and bass,False,False,False,False
+ASI-007,Asian Underground,any,es:trip hop,nl,nl:dance | nl:drum and bass | nl:hiphop,False,False,True,True
+ASI-007,Asian Underground,any,fr:trip hop,cs,cs:drum and bass | cs:hip hop,False,False,True,True
+ASI-007,Asian Underground,any,fr:trip hop,en,en:drum and bass | en:electronic dance music | en:hip hop,False,False,True,True
+ASI-007,Asian Underground,any,fr:trip hop,es,es:drum and bass,False,False,False,False
+ASI-007,Asian Underground,any,fr:trip hop,nl,nl:dance | nl:drum and bass | nl:hiphop,False,False,True,True
+ASI-007,Asian Underground,any,nl:triphop,cs,cs:drum and bass | cs:hip hop,False,False,True,True
+ASI-007,Asian Underground,any,nl:triphop,en,en:drum and bass | en:electronic dance music | en:hip hop,False,False,False,True
+ASI-007,Asian Underground,any,nl:triphop,es,es:drum and bass,False,False,False,False
+ASI-007,Asian Underground,any,nl:triphop,fr,fr:drum and bass,False,False,False,False

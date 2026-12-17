@@ -1,0 +1,123 @@
+artist_id,url,decision,shingle_overlap
+KYI-006,https://ra.co/dj/ddan,"kept, flagged: same domain as gold evidence",0.0
+KYI-013,https://puretool.bandcamp.com/album/ep-counterattack,"kept, flagged: same domain as gold evidence",0.009523809523809525
+KYI-015,https://ra.co/dj/juliagovor,"kept, flagged: same domain as gold evidence",0.0
+KYI-012,https://standard-deviation.bandcamp.com/album/yangola,"kept, flagged: same domain as gold evidence",0.0
+KYI-012,https://standard-deviation.bandcamp.com/album/dreams-of-trees,"kept, flagged: same domain as gold evidence",0.021621621621621623
+KYI-017,https://donttakefake.com/en/koloah-you-have-to-be-a-romantic-to-create-something-cool/,dropped: exact gold-A evidence URL,
+KYI-014,https://mixmag.net/feature/ukraine-kyiv-war-john-object-artist-producer-soldier-interview,"kept, flagged: same domain as gold evidence",0.0
+KYI-025,https://ra.co/dj/polychain,"kept, flagged: same domain as gold evidence",0.0
+KYI-032,https://www.nts.live/shows/cxema/episodes/cxema-6th-october-2025,"kept, flagged: same domain as gold evidence",0.7536231884057971
+KYI-023,https://donttakefake.com/en/check-out-oleksii-podat-s-live-performance-in-druzhkivka/,dropped: exact gold-A evidence URL,
+AMA-015,https://en.wikipedia.org/wiki/DJ_Maphorisa,dropped: exact gold-A evidence URL,
+AMA-015,https://exa.ai/library/person/zhqt684b5b9,"kept, flagged: text overlap >= 0.5",0.8888888888888888
+AMA-024,https://en.wikipedia.org/wiki/Kabza_de_Small,dropped: exact gold-A evidence URL,
+AMA-024,https://exa.ai/library/person/2dqx0n3wypc,"kept, flagged: text overlap >= 0.5",0.6
+AMA-049,https://en.wikipedia.org/wiki/Samthing_Soweto,"kept, flagged: same domain as gold evidence",0.0
+AMA-054,https://en.wikipedia.org/wiki/Sha_Sha_(singer),dropped: exact gold-A evidence URL,
+AMA-054,https://hdsentertainment.co.za/sha-sha/,"kept, flagged: text overlap >= 0.5",0.5714285714285714
+AMA-037,https://en.wikipedia.org/wiki/MFR_Souls,dropped: exact gold-A evidence URL,
+AMA-020,https://en.wikipedia.org/wiki/Focalistic,dropped: exact gold-A evidence URL,
+AMA-020,https://exa.ai/library/person/59mvhn0ndw2,"kept, flagged: text overlap >= 0.5",0.8857142857142857
+AMA-067,https://en.wikipedia.org/wiki/Young_Stunna,dropped: exact gold-A evidence URL,
+AMA-067,https://www.beatport.com/artist/young-stunna/607080,"kept, flagged: text overlap >= 0.5",0.8493150684931506
+AMA-008,https://musicinafrica.net/directory/chcco/,"kept, flagged: same domain as gold evidence",0.0
+AMA-033,https://en.wikipedia.org/wiki/Mas_Musiq,"kept, flagged: same domain as gold evidence",0.010101010101010102
+AMA-016,https://en.wikipedia.org/wiki/DJ_Stokie,dropped: exact gold-A evidence URL,
+AMA-016,https://musicinafrica.net/directory/dj-stokie/,"kept, flagged: same domain as gold evidence",0.03361344537815126
+AMA-016,https://musicinafrica.net/magazine/sa-dj-stokie-releases-5th-album-shandu-ka-ndaba/,"kept, flagged: same domain as gold evidence",0.0
+AMA-018,https://en.wikipedia.org/wiki/Dlala_Thukzin,dropped: exact gold-A evidence URL,
+AMA-065,https://en.wikipedia.org/wiki/Uncle_Waffles,dropped: exact gold-A evidence URL,
+AMA-064,https://theyanos.co.za/2023/08/ulazi-opens-up-about-hit-song-ulazi-by-jazziq-which-was-named-after-him/,dropped: exact gold-A evidence URL,
+AMA-031,https://musicinafrica.net/directory/lady-amar/,"kept, flagged: same domain as gold evidence",0.03940886699507389
+AMA-063,https://en.wikipedia.org/wiki/Tyler_ICU,"kept, flagged: same domain as gold evidence",0.017094017094017096
+AMA-040,https://musicinafrica.net/directory/murumba-pitch/,"kept, flagged: same domain as gold evidence",0.0
+AMA-003,https://en.wikipedia.org/wiki/Aymos,dropped: exact gold-A evidence URL,
+AMA-001,https://www.sowetan.co.za/s-mag/culture/2023-11-22-2point1-amapiano-duo-say-winning-two-samas-is-surreal/,"kept, flagged: text overlap >= 0.5",0.8365650969529086
+AMA-012,https://en.wikipedia.org/wiki/DBN_Gogo,dropped: exact gold-A evidence URL,
+AMA-056,https://musicinafrica.net/directory/shaun-musiq/,"kept, flagged: same domain as gold evidence",0.0
+AMA-041,https://en.wikipedia.org/wiki/Myztro,"kept, flagged: same domain as gold evidence",0.03314917127071823
+AMA-057,https://en.wikipedia.org/wiki/Sho_Madjozi,dropped: exact gold-A evidence URL,
+AMA-057,https://exa.ai/library/person/hn7z3b87dl0,"kept, flagged: text overlap >= 0.5",0.5
+AMA-057,https://musicinafrica.net/directory/sho-madjozi/,"kept, flagged: same domain as gold evidence",0.007936507936507936
+AMA-035,https://www.sowetan.co.za/s-mag/culture/2023-12-07-megadrumz-happy-to-see-fans-dancing-to-their-beat/,dropped: exact gold-A evidence URL,
+AMA-017,https://www.sowetan.co.za/s-mag/culture/2026-02-05-dj-tshegu-to-rock-south-koreans-next-week/,dropped: exact gold-A evidence URL,
+AMA-022,https://musicinafrica.net/directory/harrycane-bw/,"kept, flagged: same domain as gold evidence",0.0
+AMA-025,https://en.wikipedia.org/wiki/Kamo_Mphela,dropped: exact gold-A evidence URL,
+AMA-025,https://exa.ai/library/person/b7h1sdqss8c,"kept, flagged: text overlap >= 0.5",0.5172413793103449
+AMA-048,https://musicinafrica.net/directory/sam-deep/,"kept, flagged: same domain as gold evidence",0.0
+AMA-023,https://en.wikipedia.org/wiki/Juls,dropped: exact gold-A evidence URL,
+AMA-038,https://en.wikipedia.org/wiki/Mr_JazziQ,dropped: exact gold-A evidence URL,
+AMA-044,https://en.wikipedia.org/wiki/Oskido,dropped: exact gold-A evidence URL,
+AMA-044,https://musicinafrica.net/directory/oskido/,"kept, flagged: same domain as gold evidence",0.21739130434782608
+AMA-050,https://en.wikipedia.org/wiki/Kabza_De_Small,dropped: exact gold-A evidence URL,
+AMA-028,https://en.wikipedia.org/wiki/King_Monada,"kept, flagged: same domain as gold evidence",0.0
+AMA-028,https://musicinafrica.net/directory/king-monada/,"kept, flagged: same domain as gold evidence",0.0
+AMA-021,https://gabacannalmusic.co.za/,"kept, flagged: text overlap >= 0.5",0.5342465753424658
+AMA-021,https://en.wikipedia.org/wiki/Gaba_Cannal,dropped: exact gold-A evidence URL,
+AMA-029,https://www.sowetan.co.za/s-mag/culture/2023-02-03-future-looks-luminous-for-rising-kmat/,dropped: exact gold-A evidence URL,
+AMA-068,https://en.wikipedia.org/wiki/Zee_Nxumalo,"kept, flagged: same domain as gold evidence",0.05642633228840126
+AMA-004,https://en.wikipedia.org/wiki/Babalwa_M,"kept, flagged: same domain as gold evidence",0.0
+AMA-043,https://en.wikipedia.org/wiki/Oscar_Mbo,dropped: exact gold-A evidence URL,
+AMA-043,https://exa.ai/library/person/7mcyv9n19zv,"kept, flagged: text overlap >= 0.5",0.7878787878787878
+AMA-062,https://theyanos.co.za/2026/08/tnk-musiq-announce-upcoming-album-as-first-disc-reaches-completion/,"kept, flagged: same domain as gold evidence",0.0
+AMA-051,https://iol.co.za/entertainment/music/local/2024-12-20-scotts-maphuma-the-next-big-thing-in-amapiano-music/,"kept, flagged: text overlap >= 0.5",0.9142857142857143
+AMA-066,https://en.wikipedia.org/wiki/Vigro_Deep,dropped: exact gold-A evidence URL,
+AMA-027,https://musicinafrica.net/magazine/cover-star-interview-south-african-amapiano-artist-khalil-harrison/,"kept, flagged: same domain as gold evidence",0.0
+AMA-010,https://www.zkhiphani.co.za/theradar-have-you-met-gold-selling-dj-producer-cyfred/,"kept, flagged: text overlap >= 0.5",0.5909090909090909
+AMA-010,https://thebeat1036.com/inside-amapiano-with-cyfred-taking-south-africas-sound-global/,dropped: exact gold-A evidence URL,
+AMA-009,https://en.wikipedia.org/wiki/Costa_Titch,dropped: exact gold-A evidence URL,
+NEO-023,https://es.wikipedia.org/wiki/Ms_Nina,"kept, flagged: same domain as gold evidence",0.0
+NEO-011,https://en.wikipedia.org/wiki/Isabella_Lovestory,dropped: exact gold-A evidence URL,
+NEO-034,https://en.wikipedia.org/wiki/Tomasa_del_Real,dropped: exact gold-A evidence URL,
+NEO-034,https://es.wikipedia.org/wiki/Tomasa_del_Real,dropped: exact gold-A evidence URL,
+NEO-005,https://www.vice.com/en/article/vice-spotlight-cherry-cholas-fantasy-world/,dropped: exact gold-A evidence URL,
+NEO-029,https://es.wikipedia.org/wiki/Six_Sex,dropped: exact gold-A evidence URL,
+NEO-021,https://en.wikipedia.org/wiki/Lizz,"kept, flagged: same domain as gold evidence",0.0
+NEO-017,https://en.wikipedia.org/wiki/La_Favi,dropped: exact gold-A evidence URL,
+NEO-017,https://exa.ai/library/person/8g35kbk4838,"kept, flagged: text overlap >= 0.5",0.7037037037037037
+NEO-017,https://es.wikipedia.org/wiki/La_Favi,"kept, flagged: same domain as gold evidence",0.0
+NEO-024,https://soundcloud.com/paul-marmota,"kept, flagged: same domain as gold evidence",0.0
+NEO-027,https://es.wikipedia.org/wiki/Sasha_Sathya,dropped: exact gold-A evidence URL,
+NEO-010,https://en.wikipedia.org/wiki/Servando_%26_Florentino,"kept, flagged: same domain as gold evidence",0.0
+NEO-018,https://en.wikipedia.org/wiki/La_Goony_Chonga,dropped: exact gold-A evidence URL,
+NEO-002,https://en.wikipedia.org/wiki/Bad_Gyal,"kept, flagged: same domain as gold evidence",0.0
+NEO-001,https://en.wikipedia.org/wiki/Arca_(producer),"kept, flagged: same domain as gold evidence",0.003929273084479371
+NEO-028,https://soundcloud.com/sassyggirl,"kept, flagged: same domain as gold evidence",0.0
+NEO-014,https://en.wikipedia.org/wiki/Kelman_Duran,"kept, flagged: same domain as gold evidence",0.0
+NEO-035,https://remezcla.com/features/music/ynfynyt-scroll-essential-facts-essential-tracks/,"kept, flagged: same domain as gold evidence",0.0
+NEO-035,https://remezcla.com/lists/music/15-neo-perreo-artists/,dropped: exact gold-A evidence URL,
+NEO-019,https://en.wikipedia.org/wiki/La_Zowi,"kept, flagged: same domain as gold evidence",0.0
+NEO-019,https://es.wikipedia.org/wiki/La_Zowi,dropped: exact gold-A evidence URL,
+NEO-036,https://en.wikipedia.org/wiki/Yung_Beef,"kept, flagged: same domain as gold evidence",0.026717557251908396
+NEO-036,https://es.wikipedia.org/wiki/Yung_Beef,dropped: exact gold-A evidence URL,
+NEO-030,https://es.wikipedia.org/wiki/Somadamantina,"kept, flagged: same domain as gold evidence",0.0
+MAH-004,https://www.thefader.com/2012/10/16/cairo-something-new,dropped: exact gold-A evidence URL,
+MAH-017,https://scenenoise.com/Features/Album-Spotlight-Rozzma-Khamsa-Haqeeqa,"kept, flagged: same domain as gold evidence",0.0
+MAH-017,https://scenenoise.com/Features/meet-pharoah-masked-mystery-rave-bass-producer-rozzma,dropped: exact gold-A evidence URL,
+MAH-017,https://pan-african-music.com/en/rozzma-hout/,dropped: exact gold-A evidence URL,
+MAH-019,https://en.wikipedia.org/wiki/Wegz,dropped: exact gold-A evidence URL,
+MAH-001,https://scenenoise.com/New-Music/Egypt-s-3enba-Lil-Baba-Collaborate-for-Surprise-Release-Bata,dropped: exact gold-A evidence URL,
+ASI-028,https://en.wikipedia.org/wiki/Talvin_Singh,dropped: exact gold-A evidence URL,
+ASI-026,https://en.wikipedia.org/wiki/State_of_Bengal,dropped: exact gold-A evidence URL,
+ASI-003,https://en.wikipedia.org/wiki/Amar_(British_singer),dropped: exact gold-A evidence URL,
+ASI-003,https://en.wikipedia.org/wiki/Amar_Sandhu,"kept, flagged: same domain as gold evidence",0.0
+ASI-021,https://en.wikipedia.org/wiki/Nitin_Sawhney,dropped: exact gold-A evidence URL,
+ASI-006,https://en.wikipedia.org/wiki/Asian_Dub_Foundation,dropped: exact gold-A evidence URL,
+ASI-004,https://en.wikipedia.org/wiki/Ananda_Shankar,"kept, flagged: same domain as gold evidence",0.0
+ASI-004,https://en.wikipedia.org/wiki/State_of_Bengal,dropped: exact gold-A evidence URL,
+ASI-009,https://en.wikipedia.org/wiki/Black_Star_Liner,dropped: exact gold-A evidence URL,
+ASI-016,https://en.wikipedia.org/wiki/Joi_(singer),"kept, flagged: same domain as gold evidence",0.0
+ASI-016,https://en.wikipedia.org/wiki/Joi_(band),dropped: exact gold-A evidence URL,
+ASI-013,https://en.wikipedia.org/wiki/Fun-Da-Mental,dropped: exact gold-A evidence URL,
+ASI-027,https://en.wikipedia.org/wiki/Swami_(band),dropped: exact gold-A evidence URL,
+ASI-027,https://en.wikipedia.org/wiki/Diamond_Duggal,"kept, flagged: same domain as gold evidence",0.004784688995215311
+ASI-023,https://en.wikipedia.org/wiki/Panjabi_MC,"kept, flagged: same domain as gold evidence",0.0029940119760479044
+ASI-005,https://en.wikipedia.org/wiki/Apache_Indian_(musician),"kept, flagged: same domain as gold evidence",0.0
+ASI-015,https://en.wikipedia.org/wiki/Jay_Sean,dropped: exact gold-A evidence URL,
+ASI-015,https://en.wikipedia.org/wiki/Jay_Sean_discography,"kept, flagged: same domain as gold evidence",0.0
+ASI-025,https://en.wikipedia.org/wiki/Rishi_Rich,dropped: exact gold-A evidence URL,
+ASI-007,https://en.wikipedia.org/wiki/Badmarsh_%26_Shri,"kept, flagged: same domain as gold evidence",0.7885985748218527
+ASI-001,https://en.wikipedia.org/wiki/4hero,"kept, flagged: same domain as gold evidence",0.0
+ASI-008,https://en.wikipedia.org/wiki/Bandish_Projekt,dropped: exact gold-A evidence URL,
+ASI-008,https://exa.ai/library/organization/73jzpjrx28b,"kept, flagged: text overlap >= 0.5",0.93

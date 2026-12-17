@@ -1,0 +1,320 @@
+artist_id,label,unit,models,outcome,reason
+KYI-013,Kyiv techno,str:kyiv techno,qwen/qwen4-max,rejected,single model
+KYI-024,Trance,Q170435,(none at majority),rejected,single model
+KYI-024,Electro,Q217597,(none at majority),rejected,single model
+KYI-024,Acid,Q341364,(none at majority),rejected,single model
+KYI-024,Tech House,Q598593,(none at majority),rejected,single model
+KYI-001,Ukrainian electronic music,str:ukrainian electronic,(none at majority),rejected,single model
+KYI-005,Ukrainian electronic music,str:ukrainian electronic,(none at majority),rejected,single model
+KYI-005,Ukrainian electronic music scene,str:ukrainian electronic music scene,(none at majority),rejected,single model
+KYI-012,experimental electronic,Q105763581,(none at majority),rejected,single model
+KYI-012,ambient techno,Q9149801,(none at majority),rejected,single model
+KYI-012,Electronic,Q9778,(none at majority),rejected,single model
+KYI-016,electronic,Q9778,(none at majority),rejected,single model
+KYI-016,Ukrainian electronic,str:ukrainian electronic,(none at majority),rejected,single model
+KYI-017,experimental,Q1640319,deepseek/deepseek-v4-pro,rejected,single model
+KYI-017,Techno,Q170611,(none at majority),rejected,single model
+KYI-017,Electro,Q217597,qwen/qwen4-max,rejected,single model
+KYI-017,Bass music,Q2346991,qwen/qwen4-max,rejected,single model
+KYI-017,new-club,str:new club,x-ai/grok-4.7,rejected,single model
+KYI-021,Electronic,Q9778,qwen/qwen4-max,rejected,single model
+KYI-021,Ukrainian electronic scene,str:ukrainian electronic scene,qwen/qwen4-max,rejected,single model
+KYI-022,Trance,Q170435,deepseek/deepseek-v4-pro,rejected,single model
+KYI-022,Electro,Q217597,(none at majority),rejected,single model
+KYI-022,Industrial Techno,Q29480448,(none at majority),rejected,single model
+KYI-022,EBM,Q372103,deepseek/deepseek-v4-pro,rejected,single model
+KYI-022,Tech House,Q598593,(none at majority),rejected,single model
+KYI-031,Cxema (Kyiv rave scene),str:cxema kyiv rave scene,(none at majority),rejected,single model
+KYI-031,Rave,str:rave,(none at majority),rejected,single model
+KYI-031,Ukraine's independent music scene,str:ukraines independent music scene,(none at majority),rejected,single model
+KYI-031,Ukrainian electronic scene,str:ukrainian electronic scene,qwen/qwen4-max,rejected,single model
+KYI-031,Ukrainian independent music scene,str:ukrainian independent music scene,(none at majority),rejected,single model
+KYI-031,Ukrainian rave scene,str:ukrainian rave scene,(none at majority),rejected,single model
+KYI-033,Experimental,Q1640319,deepseek/deepseek-v4-pro,rejected,single model
+KYI-033,Breakbeat,Q663519,qwen/qwen4-max,rejected,single model
+KYI-033,Cxema (Kyiv rave scene),str:cxema kyiv rave scene,(none at majority),rejected,single model
+KYI-033,Kyiv rave scene,str:kyiv rave scene,qwen/qwen4-max,rejected,single model
+KYI-033,Kyiv scene,str:kyiv scene,x-ai/grok-4.7,rejected,single model
+KYI-033,Leftfield Techno,str:leftfield techno,(none at majority),rejected,single model
+KYI-033,Trance-infused techno,str:trance infused techno,(none at majority),rejected,single model
+KYI-028,Trance,Q170435,qwen/qwen4-max,rejected,single model
+KYI-028,Electro,Q217597,qwen/qwen4-max,rejected,single model
+KYI-028,acid,Q341364,(none at majority),rejected,single model
+KYI-028,EBM,Q372103,qwen/qwen4-max,rejected,single model
+KYI-028,Tech House,Q598593,(none at majority),rejected,single model
+KYI-028,Electronic,Q9778,(none at majority),rejected,single model
+KYI-028,electro,str:electro,(none at majority),rejected,single model
+KYI-028,Kyiv electronic scene,str:kyiv electronic scene,(none at majority),rejected,single model
+KYI-028,Ukrainian electronic scene,str:ukrainian electronic scene,qwen/qwen4-max,rejected,single model
+KYI-014,Hardcore,Q10922,(none at majority),rejected,single model
+KYI-014,Experimental,Q1640319,deepseek/deepseek-v4-pro,rejected,single model
+KYI-014,Techno,Q170611,(none at majority),rejected,single model
+KYI-014,Trap,Q2913982,(none at majority),rejected,single model
+KYI-014,Ukrainian electronic scene,str:ukrainian electronic scene,qwen/qwen4-max,rejected,single model
+KYI-009,Mala Junta,str:mala junta,(none at majority),rejected,single model
+KYI-011,trance,Q170435,(none at majority),rejected,single model
+KYI-011,acid,Q341364,(none at majority),rejected,single model
+KYI-011,EBM,Q372103,qwen/qwen4-max,rejected,single model
+KYI-011,Kyiv's queer scene,str:kyivs queer scene,deepseek/deepseek-v4-pro,rejected,single model
+KYI-030,Experimental,Q1640319,(none at majority),rejected,single model
+KYI-030,Trance,Q170435,(none at majority),rejected,single model
+KYI-030,Techno,Q170611,(none at majority),rejected,single model
+KYI-030,Breaks,Q65937774,(none at majority),rejected,single model
+KYI-030,Cxema,str:cxema,(none at majority),rejected,single model
+KYI-026,Cxema,str:cxema,(none at majority),rejected,single model
+KYI-025,Experimental,Q1640319,(none at majority),rejected,single model
+KYI-025,Cxema,str:cxema,(none at majority),rejected,single model
+KYI-018,Electro,Q217597,qwen/qwen4-max,rejected,single model
+KYI-007,Kyiv rave culture,str:kyiv rave culture,deepseek/deepseek-v4-pro,rejected,single model
+KYI-007,Kyiv rave scene,str:kyiv rave scene,qwen/qwen4-max,rejected,single model
+KYI-007,Kyiv rave scene (Cxema),str:kyiv rave scene cxema,(none at majority),rejected,single model
+KYI-007,Ukraine's independent music scene,str:ukraines independent music scene,x-ai/grok-4.7,rejected,single model
+KYI-007,Ukrainian independent music scene,str:ukrainian independent music scene,deepseek/deepseek-v4-pro,rejected,single model
+KYI-032,Kyiv rave scene,str:kyiv rave scene,qwen/qwen4-max,rejected,single model
+KYI-032,Ukraine's independent music scene,str:ukraines independent music scene,x-ai/grok-4.7,rejected,single model
+KYI-032,Ukrainian independent music scene,str:ukrainian independent music scene,(none at majority),rejected,single model
+KYI-023,ambient drone,str:ambient drone,(none at majority),rejected,single model
+KYI-023,Kyiv rave scene,str:kyiv rave scene,deepseek/deepseek-v4-pro,rejected,single model
+KYI-023,Kyiv scene,str:kyiv scene,(none at majority),rejected,single model
+KYI-023,melodic noise,str:melodic noise,x-ai/grok-4.7,rejected,single model
+KYI-023,Ukraine's independent music scene,str:ukraines independent music scene,x-ai/grok-4.7,rejected,single model
+KYI-023,Ukrainian independent music scene,str:ukrainian independent music scene,(none at majority),rejected,single model
+KYI-029,Techno,Q170611,qwen/qwen4-max,rejected,single model
+KYI-029,Electro,Q217597,qwen/qwen4-max,rejected,single model
+KYI-029,Breaks,Q65937774,qwen/qwen4-max,rejected,single model
+KYI-029,Cxema,str:cxema,(none at majority),rejected,single model
+AMA-024,Afro house,Q388100,qwen/qwen4-max,rejected,single model
+AMA-024,Kwaito,Q956717,qwen/qwen4-max,rejected,single model
+AMA-024,Afro-fused house,str:afro fused house,x-ai/grok-4.7,rejected,single model
+AMA-006,house,Q20502,(none at majority),rejected,single model
+AMA-019,Kwaito,Q956717,qwen/qwen4-max,rejected,single model
+AMA-065,neo-soul,Q268253,x-ai/grok-4.7,rejected,single model
+AMA-031,Commercial House,str:commercial house,deepseek/deepseek-v4-pro,rejected,single model
+AMA-002,Electronic,Q9778,(none at majority),rejected,single model
+AMA-002,South African electronic music,str:south african electronic,(none at majority),rejected,single model
+AMA-012,House,Q20502,qwen/qwen4-max,rejected,single model
+AMA-053,House,Q20502,qwen/qwen4-max,rejected,single model
+AMA-053,Pretoria amapiano,str:pretoria amapiano,(none at majority),rejected,single model
+AMA-061,kwaito,Q956717,(none at majority),rejected,single model
+AMA-023,House,Q20502,qwen/qwen4-max,rejected,single model
+AMA-023,Gqom,Q29973057,(none at majority),rejected,single model
+AMA-038,House,Q20502,qwen/qwen4-max,rejected,single model
+AMA-050,kwaito,Q956717,(none at majority),rejected,single model
+AMA-028,soul,Q131272,(none at majority),rejected,single model
+AMA-028,R&B,Q45981,qwen/qwen4-max,rejected,single model
+AMA-028,R&B/Soul,str:r&b soul,(none at majority),rejected,single model
+AMA-004,African pop,Q972634,(none at majority),rejected,single model
+AMA-047,Gqom,Q29973057,qwen/qwen4-max,rejected,single model
+AMA-066,Afrotech,Q123413364,(none at majority),rejected,single model
+AMA-066,Electro,Q217597,qwen/qwen4-max,rejected,single model
+AMA-066,Deep House,Q874038,(none at majority),rejected,single model
+AMA-066,electro,str:electro,x-ai/grok-4.7,rejected,single model
+AMA-066,Experimental amapiano,str:experimental amapiano,(none at majority),rejected,single model
+AMA-066,rave,str:rave,x-ai/grok-4.7,rejected,single model
+AMA-009,South African hip hop,Q130247893,(none at majority),rejected,single model
+AMA-009,Trapiano,str:trapiano,(none at majority),rejected,single model
+AMA-060,Jazz,Q8341,x-ai/grok-4.7,rejected,single model
+NEO-023,Latin trap,Q54329757,(none at majority),rejected,single model
+NEO-005,Latin dance music,Q118744385,x-ai/grok-4.7,rejected,single model
+NEO-004,Mexican reggaeton,str:mexican reggaeton,(none at majority),rejected,single model
+NEO-020,reggaeton,Q202930,qwen/qwen4-max,rejected,single model
+NEO-006,reggaeton,Q202930,qwen/qwen4-max,rejected,single model
+NEO-029,reggaeton,Q202930,(none at majority),rejected,single model
+NEO-029,rave music,Q898709,(none at majority),rejected,single model
+NEO-029,Alternative pop,Q95469495,deepseek/deepseek-v4-pro,rejected,single model
+NEO-029,Electronic,Q9778,qwen/qwen4-max,rejected,single model
+NEO-029,rave,str:rave,x-ai/grok-4.7,rejected,single model
+NEO-017,Latin alternative,Q1089050,x-ai/grok-4.7,rejected,single model
+NEO-017,R&B,Q45981,(none at majority),rejected,single model
+NEO-017,dancehall,Q474027,(none at majority),rejected,single model
+NEO-017,flamenco,Q9764,qwen/qwen4-max,rejected,single model
+NEO-017,electronic music,Q9778,deepseek/deepseek-v4-pro,rejected,single model
+NEO-024,Experimental Club,Q110527222,(none at majority),rejected,single model
+NEO-024,dance music,Q316930,x-ai/grok-4.7,rejected,single model
+NEO-032,perreo,str:perreo,(none at majority),rejected,single model
+NEO-027,música urbana,Q2529400,deepseek/deepseek-v4-pro,rejected,single model
+NEO-027,R&B,Q45981,qwen/qwen4-max,rejected,single model
+NEO-027,Buenos Aires transfeminist underground,str:buenos aires transfeminist underground,(none at majority),rejected,single model
+NEO-027,Buenos Aires underground transfeminist scene,str:buenos aires underground transfeminist scene,(none at majority),rejected,single model
+NEO-016,trance,Q170435,(none at majority),rejected,single model
+NEO-016,techno,Q170611,(none at majority),rejected,single model
+NEO-012,Chilango reggaeton,str:chilango reggaeton,x-ai/grok-4.7,rejected,single model
+NEO-012,Chilango reggaeton (Mexico City reggaeton scene),str:chilango reggaeton mexico city reggaeton scene,qwen/qwen4-max,rejected,single model
+NEO-012,perreo,str:perreo,x-ai/grok-4.7,rejected,single model
+NEO-018,trap,Q2913982,x-ai/grok-4.7,rejected,single model
+NEO-002,Reggaeton,Q202930,qwen/qwen4-max,rejected,single model
+NEO-001,industrial hip hop,Q2004156,(none at majority),rejected,single model
+NEO-001,Reggaeton,Q202930,qwen/qwen4-max,rejected,single model
+NEO-001,trip hop,Q205560,(none at majority),rejected,single model
+NEO-001,alternative reggaeton,Q4736555,(none at majority),rejected,single model
+NEO-001,raptor house,Q5071702,(none at majority),rejected,single model
+NEO-001,hard fusion,str:hard fusion,(none at majority),rejected,single model
+NEO-001,hyper-reggaeton,str:hyper reggaeton,(none at majority),rejected,single model
+NEO-028,Buenos Aires electronic underground,str:buenos aires electronic underground,x-ai/grok-4.7,rejected,single model
+NEO-028,Buenos Aires underground,str:buenos aires underground,deepseek/deepseek-v4-pro,rejected,single model
+NEO-028,Buenos Aires underground electronic scene,str:buenos aires underground electronic scene,qwen/qwen4-max,rejected,single model
+NEO-014,Reggaeton,Q202930,qwen/qwen4-max,rejected,single model
+NEO-033,Reggaeton,Q202930,qwen/qwen4-max,rejected,single model
+NEO-035,EDM,Q851213,qwen/qwen4-max,rejected,single model
+NEO-013,reggaeton,Q202930,qwen/qwen4-max,rejected,single model
+NEO-036,Latin alternative,Q1089050,qwen/qwen4-max,rejected,single model
+NEO-036,urban music,Q2529400,(none at majority),rejected,single model
+NEO-036,Atlanta trap,str:atlanta trap,x-ai/grok-4.7,rejected,single model
+NEO-036,urban,str:urban,x-ai/grok-4.7,rejected,single model
+NEO-015,Spanish trap,Q54329757,qwen/qwen4-max,rejected,single model
+NEO-015,urban,str:urban,x-ai/grok-4.7,rejected,single model
+NEO-007,dembow,Q16491869,x-ai/grok-4.7,rejected,single model
+NEO-007,ragga,Q740911,x-ai/grok-4.7,rejected,single model
+MAH-004,Hip-hop,Q11401,(none at majority),rejected,single model
+MAH-004,Techno,Q170611,(none at majority),rejected,single model
+MAH-004,EDM,Q851213,(none at majority),rejected,single model
+MAH-004,Electronic,Q9778,(none at majority),rejected,single model
+MAH-018,rap,Q11401,x-ai/grok-4.7,rejected,single model
+MAH-018,electro chaabi,str:electro chaabi,x-ai/grok-4.7,rejected,single model
+MAH-017,Experimental electronic,Q105763581,qwen/qwen4-max,rejected,single model
+MAH-017,experimental electro,Q110584468,x-ai/grok-4.7,rejected,single model
+MAH-017,Bass music,Q2346991,(none at majority),rejected,single model
+MAH-017,chaâbi,Q2961766,(none at majority),rejected,single model
+MAH-017,electronic,Q9778,(none at majority),rejected,single model
+MAH-017,rave,str:rave,x-ai/grok-4.7,rejected,single model
+MAH-002,Egyptian trap,str:egyptian trap,qwen/qwen4-max,rejected,single model
+MAH-006,Shaabi,Q16323732,qwen/qwen4-max,rejected,single model
+MAH-003,Shaabi,Q16323732,qwen/qwen4-max,rejected,single model
+MAH-019,Hip hop,Q11401,qwen/qwen4-max,rejected,single model
+MAH-019,Drill,Q15697534,(none at majority),rejected,single model
+MAH-019,Afrobeats,Q25099840,(none at majority),rejected,single model
+MAH-019,Mumble rap,Q30638997,x-ai/grok-4.7,rejected,single model
+MAH-008,rap,Q11401,x-ai/grok-4.7,rejected,single model
+MAH-008,Egyptian rap,Q5348475,qwen/qwen4-max,rejected,single model
+MAH-011,trap,Q2913982,(none at majority),rejected,single model
+MAH-005,Mahraganat,Q25230739,qwen/qwen4-max,rejected,single model
+MAH-005,Egyptian hip hop,Q5348475,qwen/qwen4-max,rejected,single model
+ASI-028,Electronic,Q9778,qwen/qwen4-max,rejected,single model
+ASI-028,Tablatronics,str:tablatronics,x-ai/grok-4.7,rejected,single model
+ASI-026,dance music,Q316930,(none at majority),rejected,single model
+ASI-026,dance,Q851213,x-ai/grok-4.7,rejected,single model
+ASI-026,Bengali ethnic music,str:bengali ethnic,x-ai/grok-4.7,rejected,single model
+ASI-002,Indian classical music,Q1323698,qwen/qwen4-max,rejected,single model
+ASI-002,Indian film music,Q544440,(none at majority),rejected,single model
+ASI-002,Bollywood,str:bollywood,x-ai/grok-4.7,rejected,single model
+ASI-002,Eastern classical music,str:eastern classical,(none at majority),rejected,single model
+ASI-002,Oriental classical music,str:oriental classical,(none at majority),rejected,single model
+ASI-018,worldbeat,Q2064394,(none at majority),rejected,single model
+ASI-018,Indian music,Q531426,x-ai/grok-4.7,rejected,single model
+ASI-021,Breakbeat,Q663519,deepseek/deepseek-v4-pro,rejected,single model
+ASI-006,jungle,Q1102161,(none at majority),rejected,single model
+ASI-006,raga rock,Q1702909,x-ai/grok-4.7,rejected,single model
+ASI-006,punk rock,Q3071,(none at majority),rejected,single model
+ASI-006,Dancehall,Q474027,qwen/qwen4-max,rejected,single model
+ASI-006,ragga,Q740911,deepseek/deepseek-v4-pro,rejected,single model
+ASI-006,electronica,Q817138,(none at majority),rejected,single model
+ASI-006,bhangra,Q854844,x-ai/grok-4.7,rejected,single model
+ASI-006,Rap rock,Q877693,qwen/qwen4-max,rejected,single model
+ASI-009,Asian music,Q525073,x-ai/grok-4.7,rejected,single model
+ASI-009,Dance,Q851213,qwen/qwen4-max,rejected,single model
+ASI-016,hip hop,Q11401,x-ai/grok-4.7,rejected,single model
+ASI-016,Dance,Q851213,qwen/qwen4-max,rejected,single model
+ASI-016,Alternative Dub,str:alternative dub,deepseek/deepseek-v4-pro,rejected,single model
+ASI-016,Asian dance,str:asian dance,x-ai/grok-4.7,rejected,single model
+ASI-013,Electro,Q217597,(none at majority),rejected,single model
+ASI-013,Political hip hop,Q969663,(none at majority),rejected,single model
+ASI-013,electro,str:electro,deepseek/deepseek-v4-pro,rejected,single model
+ASI-029,dance music,Q316930,(none at majority),rejected,single model
+ASI-029,jazz,Q8341,x-ai/grok-4.7,rejected,single model
+ASI-029,dance,Q851213,x-ai/grok-4.7,rejected,single model
+ASI-029,Electronic,Q9778,(none at majority),rejected,single model
+ASI-027,rock,Q11399,(none at majority),rejected,single model
+ASI-027,electronic pop,Q116985035,(none at majority),rejected,single model
+ASI-027,dance music,Q316930,(none at majority),rejected,single model
+ASI-027,Tech house,Q598593,qwen/qwen4-max,rejected,single model
+ASI-027,Deep house,Q874038,qwen/qwen4-max,rejected,single model
+ASI-027,British Asian music,str:british asian,x-ai/grok-4.7,rejected,single model
+ASI-027,British Asian music scene,str:british asian music scene,qwen/qwen4-max,rejected,single model
+ASI-015,R&B,Q45981,x-ai/grok-4.7,rejected,single model
+ASI-015,Bhangra-R&B,str:bhangra r&b,qwen/qwen4-max,rejected,single model
+ASI-011,Asian Underground,Q1976128,qwen/qwen4-max,rejected,single model
+ASI-025,UK garage,Q1165777,(none at majority),rejected,single model
+ASI-025,Urban music,Q2529400,(none at majority),rejected,single model
+ASI-025,Indian pop,Q3535998,qwen/qwen4-max,rejected,single model
+ASI-025,R&B,Q45981,x-ai/grok-4.7,rejected,single model
+ASI-025,Bollywood music,Q6942022,(none at majority),rejected,single model
+ASI-025,Contemporary R&B,Q850412,qwen/qwen4-max,rejected,single model
+ASI-025,Electronic,Q9778,(none at majority),rejected,single model
+ASI-025,Bhangra-R&B fusion,str:bhangra r&b fusion,(none at majority),rejected,single model
+ASI-025,Bollywood,str:bollywood,(none at majority),rejected,single model
+ASI-025,British Asian music,str:british asian,(none at majority),rejected,single model
+ASI-025,R&B-bhangra fusion,str:r&b bhangra fusion,x-ai/grok-4.7,rejected,single model
+ASI-025,UK club scene,str:uk club scene,(none at majority),rejected,single model
+ASI-025,urban,str:urban,x-ai/grok-4.7,rejected,single model
+ASI-007,dance music,Q316930,(none at majority),rejected,single model
+ASI-007,Dancehall,Q474027,(none at majority),rejected,single model
+ASI-007,breakbeat,Q663519,(none at majority),rejected,single model
+ASI-007,electronica,Q817138,(none at majority),rejected,single model
+ASI-007,jazz,Q8341,x-ai/grok-4.7,rejected,single model
+ASI-007,electronic,Q9778,(none at majority),rejected,single model
+ASI-008,Folktronica,Q1435509,qwen/qwen4-max,rejected,single model
+ASI-008,Electronic,Q9778,(none at majority),rejected,single model
+KYI-X01,Ukrainian techno,str:ukrainian techno,qwen/qwen4-max,rejected,single model
+KYI-X02,Kyiv rave culture,str:kyiv rave culture,(none at majority),rejected,single model
+KYI-X02,Kyiv rave scene,str:kyiv rave scene,qwen/qwen4-max,rejected,single model
+KYI-X02,Ukraine's independent music scene,str:ukraines independent music scene,x-ai/grok-4.7,rejected,single model
+KYI-X02,Ukrainian independent music scene,str:ukrainian independent music scene,deepseek/deepseek-v4-pro,rejected,single model
+KYI-X03,Kyiv,str:kyiv,(none at majority),rejected,single model
+KYI-X03,Kyiv techno,str:kyiv techno,(none at majority),rejected,single model
+KYI-X03,Kyiv techno scene,str:kyiv techno scene,(none at majority),rejected,single model
+KYI-X03,Ukrainian techno,str:ukrainian techno,(none at majority),rejected,single model
+KYI-X04,Kyiv rave scene,str:kyiv rave scene,qwen/qwen4-max,rejected,single model
+KYI-X04,Ukraine's independent music scene,str:ukraines independent music scene,x-ai/grok-4.7,rejected,single model
+KYI-X04,Ukrainian independent music scene,str:ukrainian independent music scene,(none at majority),rejected,single model
+KYI-X04,Ukrainian rave scene,str:ukrainian rave scene,(none at majority),rejected,single model
+KYI-X05,Electronic,Q9778,deepseek/deepseek-v4-pro,rejected,single model
+KYI-X05,Ukrainian electronic scene,str:ukrainian electronic scene,deepseek/deepseek-v4-pro,rejected,single model
+KYI-X06,Kyiv techno,str:kyiv techno,(none at majority),rejected,single model
+KYI-X06,Ukrainian techno,str:ukrainian techno,(none at majority),rejected,single model
+KYI-X08,Kyiv techno,str:kyiv techno,(none at majority),rejected,single model
+KYI-X09,Cxema,str:cxema,(none at majority),rejected,single model
+KYI-X09,Kyiv rave scene,str:kyiv rave scene,qwen/qwen4-max,rejected,single model
+KYI-X09,Ukraine's independent music scene,str:ukraines independent music scene,x-ai/grok-4.7,rejected,single model
+KYI-X09,Ukrainian independent music scene,str:ukrainian independent music scene,deepseek/deepseek-v4-pro,rejected,single model
+KYI-X09,Ukrainian rave,str:ukrainian rave,(none at majority),rejected,single model
+KYI-X09,Ukrainian rave culture,str:ukrainian rave culture,(none at majority),rejected,single model
+KYI-X12,Kyiv techno,str:kyiv techno,(none at majority),rejected,single model
+KYI-X13,Kyiv techno,str:kyiv techno,(none at majority),rejected,single model
+KYI-X13,Ukrainian techno,str:ukrainian techno,(none at majority),rejected,single model
+AMA-X06,reggae,Q9794,deepseek/deepseek-v4-pro,rejected,single model
+NEO-X05,lo-fi,Q1507298,deepseek/deepseek-v4-pro,rejected,single model
+NEO-X05,dembow,Q16491869,x-ai/grok-4.7,rejected,single model
+NEO-X05,ambient,Q193207,(none at majority),rejected,single model
+NEO-X05,industrial,Q487965,(none at majority),rejected,single model
+NEO-X05,noise,Q726239,(none at majority),rejected,single model
+NEO-X05,perreo,str:perreo,x-ai/grok-4.7,rejected,single model
+NEO-X05,playa pop,str:playa pop,x-ai/grok-4.7,rejected,single model
+NEO-X08,reggaetón,Q202930,(none at majority),rejected,single model
+NEO-X09,Neoperreo,Q96395212,qwen/qwen4-max,rejected,single model
+NEO-X16,Barcelona trap scene,str:barcelona trap scene,(none at majority),rejected,single model
+NEO-X19,experimental,Q1640319,(none at majority),rejected,single model
+NEO-X26,Experimental electronic,Q105763581,deepseek/deepseek-v4-pro,rejected,single model
+NEO-X26,goth 'n' grind,str:goth n grind,x-ai/grok-4.7,rejected,single model
+NEO-X26,Houston club scene,str:houston club scene,qwen/qwen4-max,rejected,single model
+NEO-X28,reggaeton,Q202930,(none at majority),rejected,single model
+NEO-X33,Neoperreo,Q96395212,qwen/qwen4-max,rejected,single model
+NEO-X33,Chilango reggaeton (Mexico City reggaeton),str:chilango reggaeton mexico city reggaeton,(none at majority),rejected,single model
+MAH-X01,Mahraganat,Q25230739,qwen/qwen4-max,rejected,single model
+MAH-X02,Mahraganat,Q25230739,qwen/qwen4-max,rejected,single model
+MAH-X03,Mahraganat,Q25230739,qwen/qwen4-max,rejected,single model
+MAH-X11,Mahraganat,Q25230739,qwen/qwen4-max,rejected,single model
+MAH-X11,Egyptian hip hop,Q5348475,(none at majority),rejected,single model
+MAH-X11,Arak Trap,str:arak trap,(none at majority),rejected,single model
+MAH-X16,Mahraganat,Q25230739,qwen/qwen4-max,rejected,single model
+MAH-X19,Mahraganat,Q25230739,qwen/qwen4-max,rejected,single model
+ASI-X02,Psychedelic rock,Q206159,(none at majority),rejected,single model
+ASI-X02,Indian music,Q531426,x-ai/grok-4.7,rejected,single model
+ASI-X02,Electronic dance music,Q851213,qwen/qwen4-max,rejected,single model
+ASI-X02,Bollywood,str:bollywood,(none at majority),rejected,single model
+ASI-X02,Punjabi music,str:punjabi,x-ai/grok-4.7,rejected,single model
+ASI-X06,Hip-hop,Q11401,(none at majority),rejected,single model
+ASI-X06,drum and bass,Q188994,(none at majority),rejected,single model
+ASI-X06,Asian Underground,Q1976128,qwen/qwen4-max,rejected,single model
+ASI-X06,Future Asian Beat,str:future asian beat,(none at majority),rejected,single model
+ASI-X15,dance music,Q316930,(none at majority),rejected,single model
+ASI-X15,Future Asian Beat,str:future asian beat,(none at majority),rejected,single model

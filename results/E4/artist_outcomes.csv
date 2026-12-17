@@ -1,0 +1,1497 @@
+artist_id,mode,model,case,labelled,has_mbid,top1,anyk,abstain,known,contradiction,n_reps
+AMA-001,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-001,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-001,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,True,False,,3
+AMA-001,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-001,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-001,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-001,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,0.0,3
+AMA-001,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-002,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-002,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-002,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-002,a,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-002,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-002,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-002,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-002,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-003,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-003,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-003,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,,3
+AMA-003,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-003,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-003,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-003,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,,3
+AMA-003,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-004,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-004,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-004,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,True,True,False,True,,3
+AMA-004,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-004,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-004,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-004,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,True,True,False,True,,3
+AMA-004,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-005,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-005,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-005,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-005,a,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-005,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-005,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-005,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-005,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-006,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-006,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-006,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-006,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-006,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-006,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-006,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-006,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-007,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,,3
+AMA-007,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-007,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,,3
+AMA-007,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-007,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,,3
+AMA-007,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-007,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,,3
+AMA-007,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-008,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-008,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-008,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,1.0,3
+AMA-008,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-008,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-008,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-008,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,0.0,3
+AMA-008,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-009,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-009,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-009,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,True,True,False,True,,3
+AMA-009,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-009,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-009,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-009,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,True,True,False,True,,3
+AMA-009,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-010,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-010,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-010,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-010,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-010,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-010,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-010,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-010,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-011,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-011,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-011,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-011,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-011,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-011,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-011,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-011,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-012,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,,3
+AMA-012,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-012,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,,3
+AMA-012,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-012,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,,3
+AMA-012,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-012,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,,3
+AMA-012,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-013,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-013,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-013,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-013,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-013,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-013,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-013,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-013,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-014,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-014,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-014,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-014,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-014,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-014,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-014,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-014,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-015,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-015,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-015,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-015,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-015,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-015,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-015,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-015,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-016,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-016,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-016,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,,3
+AMA-016,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-016,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-016,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-016,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,,3
+AMA-016,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-017,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-017,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-017,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-017,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-017,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-017,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-017,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-017,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-018,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-018,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-018,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-018,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-018,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-018,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-018,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-018,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-019,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,,3
+AMA-019,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-019,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,,3
+AMA-019,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-019,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,,3
+AMA-019,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-019,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,,3
+AMA-019,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-020,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-020,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-020,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-020,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-020,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-020,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-020,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-020,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-021,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,True,False,True,,3
+AMA-021,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-021,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-021,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-021,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,False,True,,3
+AMA-021,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-021,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-021,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-022,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-022,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-022,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,,3
+AMA-022,a,openai/gpt-5.4-mini,Amapiano (control),True,True,False,False,True,False,,3
+AMA-022,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-022,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-022,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,True,False,,3
+AMA-022,b,openai/gpt-5.4-mini,Amapiano (control),True,True,False,False,True,False,,3
+AMA-023,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,True,False,True,0.0,3
+AMA-023,a,google/gemini-3.8-flash,Amapiano (control),True,True,False,True,False,True,0.0,3
+AMA-023,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,1.0,3
+AMA-023,a,openai/gpt-5.4-mini,Amapiano (control),True,True,False,False,False,True,0.0,3
+AMA-023,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,False,True,0.0,3
+AMA-023,b,google/gemini-3.8-flash,Amapiano (control),True,True,False,True,False,True,0.0,3
+AMA-023,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,0.0,3
+AMA-023,b,openai/gpt-5.4-mini,Amapiano (control),True,True,False,False,False,True,0.0,3
+AMA-024,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-024,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-024,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-024,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-024,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-024,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-024,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-024,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-025,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-025,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-025,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,True,True,False,True,,3
+AMA-025,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-025,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-025,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-025,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,True,True,False,True,,3
+AMA-025,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-026,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,,3
+AMA-026,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-026,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,,3
+AMA-026,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-026,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,,3
+AMA-026,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-026,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,,3
+AMA-026,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-027,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-027,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-027,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-027,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-027,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-027,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-027,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-027,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-028,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,False,True,,3
+AMA-028,a,google/gemini-3.8-flash,Amapiano (control),True,False,False,False,False,True,,3
+AMA-028,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-028,a,openai/gpt-5.4-mini,Amapiano (control),True,False,False,True,False,True,,3
+AMA-028,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,False,True,,3
+AMA-028,b,google/gemini-3.8-flash,Amapiano (control),True,False,False,False,False,True,,3
+AMA-028,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-028,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,False,True,,3
+AMA-029,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-029,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-029,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-029,a,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-029,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-029,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-029,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-029,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-030,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-030,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-030,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-030,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-030,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-030,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-030,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-030,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-031,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-031,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-031,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,True,False,,3
+AMA-031,a,openai/gpt-5.4-mini,Amapiano (control),True,True,False,False,False,True,,3
+AMA-031,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-031,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-031,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,True,False,,3
+AMA-031,b,openai/gpt-5.4-mini,Amapiano (control),True,True,False,False,True,False,,3
+AMA-032,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-032,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-032,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,True,False,True,,3
+AMA-032,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-032,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-032,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-032,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,True,False,True,,3
+AMA-032,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-033,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-033,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-033,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,1.0,3
+AMA-033,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-033,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-033,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-033,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-033,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-034,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-034,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-034,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,1.0,3
+AMA-034,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-034,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-034,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-034,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,0.0,3
+AMA-034,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-035,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-035,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-035,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,True,False,,3
+AMA-035,a,openai/gpt-5.4-mini,Amapiano (control),True,True,False,False,False,True,1.0,3
+AMA-035,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-035,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-035,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,True,False,0.0,3
+AMA-035,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-036,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,False,True,,3
+AMA-036,a,google/gemini-3.8-flash,Amapiano (control),True,False,False,False,False,True,,3
+AMA-036,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-036,a,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-036,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-036,b,google/gemini-3.8-flash,Amapiano (control),True,False,False,False,False,True,,3
+AMA-036,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-036,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-037,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-037,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-037,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,0.0,3
+AMA-037,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-037,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-037,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-037,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-037,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-038,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-038,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-038,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,True,True,False,True,,3
+AMA-038,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-038,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-038,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-038,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,True,True,False,True,,3
+AMA-038,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-039,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-039,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-039,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,,3
+AMA-039,a,openai/gpt-5.4-mini,Amapiano (control),True,True,False,False,True,False,,3
+AMA-039,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-039,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-039,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,,3
+AMA-039,b,openai/gpt-5.4-mini,Amapiano (control),True,True,False,False,True,False,,3
+AMA-040,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-040,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-040,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-040,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-040,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-040,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-040,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-040,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-041,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,False,True,,3
+AMA-041,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-041,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-041,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-041,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-041,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-041,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-041,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-042,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,False,True,,3
+AMA-042,a,google/gemini-3.8-flash,Amapiano (control),True,False,False,False,False,True,,3
+AMA-042,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,True,False,True,,3
+AMA-042,a,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,False,True,,3
+AMA-042,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,False,True,,3
+AMA-042,b,google/gemini-3.8-flash,Amapiano (control),True,False,False,False,False,True,,3
+AMA-042,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,True,True,False,True,,3
+AMA-042,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,False,True,,3
+AMA-043,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,False,True,,3
+AMA-043,a,google/gemini-3.8-flash,Amapiano (control),True,False,False,False,False,True,,3
+AMA-043,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-043,a,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,False,True,,3
+AMA-043,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,False,True,,3
+AMA-043,b,google/gemini-3.8-flash,Amapiano (control),True,False,False,False,False,True,,3
+AMA-043,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-043,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,False,True,,3
+AMA-044,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,False,True,,3
+AMA-044,a,google/gemini-3.8-flash,Amapiano (control),True,False,False,True,False,True,,3
+AMA-044,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-044,a,openai/gpt-5.4-mini,Amapiano (control),True,False,False,True,False,True,,3
+AMA-044,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,False,True,,3
+AMA-044,b,google/gemini-3.8-flash,Amapiano (control),True,False,False,True,False,True,,3
+AMA-044,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-044,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,False,True,,3
+AMA-045,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-045,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-045,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,True,False,,3
+AMA-045,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-045,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-045,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-045,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-045,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-046,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,,3
+AMA-046,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-046,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,,3
+AMA-046,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-046,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,,3
+AMA-046,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-046,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,True,False,,3
+AMA-046,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-047,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-047,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-047,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-047,a,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-047,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-047,b,google/gemini-3.8-flash,Amapiano (control),True,False,False,True,False,True,,3
+AMA-047,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-047,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-048,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-048,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-048,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-048,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-048,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-048,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-048,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-048,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-049,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,True,False,True,0.0,3
+AMA-049,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-049,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-049,a,openai/gpt-5.4-mini,Amapiano (control),True,True,False,True,False,True,0.0,3
+AMA-049,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-049,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-049,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-049,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-050,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-050,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-050,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-050,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-050,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-050,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-050,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-050,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-051,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-051,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-051,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,True,True,False,True,,3
+AMA-051,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-051,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-051,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-051,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,True,True,False,True,,3
+AMA-051,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-052,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-052,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-052,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-052,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-052,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-052,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-052,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,True,True,False,True,,3
+AMA-052,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-053,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-053,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-053,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-053,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-053,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-053,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-053,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-053,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-054,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-054,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-054,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-054,a,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,False,True,,3
+AMA-054,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-054,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-054,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-054,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-055,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-055,a,google/gemini-3.8-flash,Amapiano (control),True,True,False,False,True,False,,3
+AMA-055,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,True,False,,3
+AMA-055,a,openai/gpt-5.4-mini,Amapiano (control),True,True,False,False,True,False,,3
+AMA-055,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-055,b,google/gemini-3.8-flash,Amapiano (control),True,True,False,False,True,False,0.0,3
+AMA-055,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,True,False,,3
+AMA-055,b,openai/gpt-5.4-mini,Amapiano (control),True,True,False,False,False,True,0.0,3
+AMA-056,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-056,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-056,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-056,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-056,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,True,True,False,True,,3
+AMA-056,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-056,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-056,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-057,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,True,False,True,,3
+AMA-057,a,google/gemini-3.8-flash,Amapiano (control),True,False,False,True,False,True,,3
+AMA-057,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-057,a,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,False,True,,3
+AMA-057,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,True,False,True,,3
+AMA-057,b,google/gemini-3.8-flash,Amapiano (control),True,False,False,True,False,True,,3
+AMA-057,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-057,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,False,True,,3
+AMA-058,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-058,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-058,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-058,a,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,False,True,,3
+AMA-058,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-058,b,google/gemini-3.8-flash,Amapiano (control),True,False,False,True,False,True,,3
+AMA-058,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-058,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,True,False,True,,3
+AMA-059,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-059,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-059,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-059,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-059,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-059,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-059,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-059,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-060,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-060,a,google/gemini-3.8-flash,Amapiano (control),True,False,False,False,True,False,,3
+AMA-060,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-060,a,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-060,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-060,b,google/gemini-3.8-flash,Amapiano (control),True,False,False,False,True,False,,3
+AMA-060,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-060,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-061,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,1.0,3
+AMA-061,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,1.0,3
+AMA-061,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,0.0,3
+AMA-061,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,1.0,3
+AMA-061,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-061,b,google/gemini-3.8-flash,Amapiano (control),True,True,False,False,False,True,0.0,3
+AMA-061,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,True,False,0.0,3
+AMA-061,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,True,False,0.0,3
+AMA-062,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-062,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-062,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-062,a,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-062,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-062,b,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-062,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,True,False,,3
+AMA-062,b,openai/gpt-5.4-mini,Amapiano (control),True,False,False,False,True,False,,3
+AMA-063,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-063,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-063,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-063,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-063,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-063,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-063,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-063,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-064,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-064,a,google/gemini-3.8-flash,Amapiano (control),True,False,True,True,False,True,,3
+AMA-064,a,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,False,False,True,,3
+AMA-064,a,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-064,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,False,False,False,True,False,,3
+AMA-064,b,google/gemini-3.8-flash,Amapiano (control),True,False,False,True,False,True,,3
+AMA-064,b,mistralai/mistral-large-4-0,Amapiano (control),True,False,False,True,False,True,,3
+AMA-064,b,openai/gpt-5.4-mini,Amapiano (control),True,False,True,True,False,True,,3
+AMA-065,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,,3
+AMA-065,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,1.0,3
+AMA-065,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-065,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,1.0,3
+AMA-065,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-065,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,1.0,3
+AMA-065,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-065,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-066,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-066,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-066,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,1.0,3
+AMA-066,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-066,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-066,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-066,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-066,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-067,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,,3
+AMA-067,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-067,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,,3
+AMA-067,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-067,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,True,True,False,True,,3
+AMA-067,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,,3
+AMA-067,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,False,True,,3
+AMA-067,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,,3
+AMA-068,a,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,False,True,False,,3
+AMA-068,a,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-068,a,mistralai/mistral-large-4-0,Amapiano (control),True,True,False,False,True,False,0.0,3
+AMA-068,a,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-068,b,anthropic/claude-sonnet-5.5,Amapiano (control),True,True,False,True,True,False,,3
+AMA-068,b,google/gemini-3.8-flash,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-068,b,mistralai/mistral-large-4-0,Amapiano (control),True,True,True,True,False,True,0.0,3
+AMA-068,b,openai/gpt-5.4-mini,Amapiano (control),True,True,True,True,False,True,0.0,3
+ASI-001,a,anthropic/claude-sonnet-5.5,Asian Underground,False,True,False,False,False,True,0.0,3
+ASI-001,a,google/gemini-3.8-flash,Asian Underground,False,True,False,False,False,True,0.0,3
+ASI-001,a,mistralai/mistral-large-4-0,Asian Underground,False,True,False,False,False,True,0.0,3
+ASI-001,a,openai/gpt-5.4-mini,Asian Underground,False,True,False,False,False,True,0.0,3
+ASI-001,b,anthropic/claude-sonnet-5.5,Asian Underground,False,True,False,False,False,True,0.0,3
+ASI-001,b,google/gemini-3.8-flash,Asian Underground,False,True,False,False,False,True,0.0,3
+ASI-001,b,mistralai/mistral-large-4-0,Asian Underground,False,True,False,False,True,False,0.0,3
+ASI-001,b,openai/gpt-5.4-mini,Asian Underground,False,True,False,False,False,True,0.0,3
+ASI-002,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-002,a,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-002,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,0.0,3
+ASI-002,a,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-002,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-002,b,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-002,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,,3
+ASI-002,b,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-003,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-003,a,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-003,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,,3
+ASI-003,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,0.0,3
+ASI-003,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-003,b,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-003,b,mistralai/mistral-large-4-0,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-003,b,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-004,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-004,a,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-004,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-004,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-004,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-004,b,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-004,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-004,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-005,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-005,a,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-005,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-005,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-005,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-005,b,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-005,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-005,b,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-006,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-006,a,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-006,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-006,a,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-006,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-006,b,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-006,b,mistralai/mistral-large-4-0,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-006,b,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-007,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,1.0,3
+ASI-007,a,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-007,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,True,False,True,0.0,3
+ASI-007,a,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,1.0,3
+ASI-007,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-007,b,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-007,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-007,b,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-008,a,anthropic/claude-sonnet-5.5,Asian Underground,True,False,False,False,False,True,,3
+ASI-008,a,google/gemini-3.8-flash,Asian Underground,True,False,True,True,False,True,,3
+ASI-008,a,mistralai/mistral-large-4-0,Asian Underground,True,False,False,True,False,True,,3
+ASI-008,a,openai/gpt-5.4-mini,Asian Underground,True,False,True,True,False,True,,3
+ASI-008,b,anthropic/claude-sonnet-5.5,Asian Underground,True,False,False,False,True,False,,3
+ASI-008,b,google/gemini-3.8-flash,Asian Underground,True,False,True,True,False,True,,3
+ASI-008,b,mistralai/mistral-large-4-0,Asian Underground,True,False,False,False,False,True,,3
+ASI-008,b,openai/gpt-5.4-mini,Asian Underground,True,False,True,True,False,True,,3
+ASI-009,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,1.0,3
+ASI-009,a,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-009,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,1.0,3
+ASI-009,a,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-009,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-009,b,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-009,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-009,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-010,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-010,a,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,,3
+ASI-010,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,,3
+ASI-010,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+ASI-010,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-010,b,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,,3
+ASI-010,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,,3
+ASI-010,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+ASI-011,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-011,a,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,,3
+ASI-011,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,,3
+ASI-011,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+ASI-011,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-011,b,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,,3
+ASI-011,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,,3
+ASI-011,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+ASI-012,a,anthropic/claude-sonnet-5.5,Asian Underground,False,True,False,False,True,False,,3
+ASI-012,a,google/gemini-3.8-flash,Asian Underground,False,True,False,False,True,False,,3
+ASI-012,a,mistralai/mistral-large-4-0,Asian Underground,False,True,False,False,True,False,,3
+ASI-012,a,openai/gpt-5.4-mini,Asian Underground,False,True,False,False,False,True,,3
+ASI-012,b,anthropic/claude-sonnet-5.5,Asian Underground,False,True,False,False,True,False,,3
+ASI-012,b,google/gemini-3.8-flash,Asian Underground,False,True,False,False,True,False,,3
+ASI-012,b,mistralai/mistral-large-4-0,Asian Underground,False,True,False,False,True,False,,3
+ASI-012,b,openai/gpt-5.4-mini,Asian Underground,False,True,False,False,True,False,,3
+ASI-013,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-013,a,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-013,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-013,a,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-013,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-013,b,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-013,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,True,False,True,0.0,3
+ASI-013,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,True,False,True,0.0,3
+ASI-014,a,anthropic/claude-sonnet-5.5,Asian Underground,False,True,False,False,True,False,,3
+ASI-014,a,google/gemini-3.8-flash,Asian Underground,False,True,False,False,True,False,,3
+ASI-014,a,mistralai/mistral-large-4-0,Asian Underground,False,True,False,False,False,True,1.0,3
+ASI-014,a,openai/gpt-5.4-mini,Asian Underground,False,True,False,False,True,False,,3
+ASI-014,b,anthropic/claude-sonnet-5.5,Asian Underground,False,True,False,False,True,False,,3
+ASI-014,b,google/gemini-3.8-flash,Asian Underground,False,True,False,False,True,False,,3
+ASI-014,b,mistralai/mistral-large-4-0,Asian Underground,False,True,False,False,True,False,0.0,3
+ASI-014,b,openai/gpt-5.4-mini,Asian Underground,False,True,False,False,True,False,,3
+ASI-015,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-015,a,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-015,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-015,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-015,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-015,b,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-015,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,0.0,3
+ASI-015,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-016,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,1.0,3
+ASI-016,a,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,1.0,3
+ASI-016,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,,3
+ASI-016,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,False,True,1.0,3
+ASI-016,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-016,b,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-016,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,0.0,3
+ASI-016,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+ASI-017,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-017,a,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,,3
+ASI-017,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,,3
+ASI-017,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+ASI-017,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-017,b,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,,3
+ASI-017,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,,3
+ASI-017,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,False,True,,3
+ASI-018,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-018,a,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-018,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,1.0,3
+ASI-018,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+ASI-018,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-018,b,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-018,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,,3
+ASI-018,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+ASI-019,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-019,a,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-019,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,0.0,3
+ASI-019,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-019,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-019,b,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-019,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-019,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-020,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-020,a,google/gemini-3.8-flash,Asian Underground,True,True,False,False,True,False,,3
+ASI-020,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,1.0,3
+ASI-020,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+ASI-020,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-020,b,google/gemini-3.8-flash,Asian Underground,True,True,False,False,True,False,,3
+ASI-020,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-020,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,0.0,3
+ASI-021,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-021,a,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-021,a,mistralai/mistral-large-4-0,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-021,a,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-021,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-021,b,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-021,b,mistralai/mistral-large-4-0,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-021,b,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-022,a,anthropic/claude-sonnet-5.5,Asian Underground,False,True,False,False,True,False,,3
+ASI-022,a,google/gemini-3.8-flash,Asian Underground,False,True,False,False,False,True,0.0,3
+ASI-022,a,mistralai/mistral-large-4-0,Asian Underground,False,True,False,False,True,False,,3
+ASI-022,a,openai/gpt-5.4-mini,Asian Underground,False,True,False,False,False,True,0.0,3
+ASI-022,b,anthropic/claude-sonnet-5.5,Asian Underground,False,True,False,False,True,False,,3
+ASI-022,b,google/gemini-3.8-flash,Asian Underground,False,True,False,False,False,True,0.0,3
+ASI-022,b,mistralai/mistral-large-4-0,Asian Underground,False,True,False,False,False,True,0.0,3
+ASI-022,b,openai/gpt-5.4-mini,Asian Underground,False,True,False,False,False,True,0.0,3
+ASI-023,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-023,a,google/gemini-3.8-flash,Asian Underground,True,True,False,True,False,True,0.0,3
+ASI-023,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-023,a,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-023,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-023,b,google/gemini-3.8-flash,Asian Underground,True,True,False,True,False,True,0.0,3
+ASI-023,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-023,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-024,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-024,a,google/gemini-3.8-flash,Asian Underground,True,True,False,False,True,False,,3
+ASI-024,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,,3
+ASI-024,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+ASI-024,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-024,b,google/gemini-3.8-flash,Asian Underground,True,True,False,False,True,False,,3
+ASI-024,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,,3
+ASI-024,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+ASI-025,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,1.0,3
+ASI-025,a,google/gemini-3.8-flash,Asian Underground,True,True,False,True,False,True,1.0,3
+ASI-025,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,1.0,3
+ASI-025,a,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,1.0,3
+ASI-025,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,True,False,True,0.0,3
+ASI-025,b,google/gemini-3.8-flash,Asian Underground,True,True,False,True,False,True,1.0,3
+ASI-025,b,mistralai/mistral-large-4-0,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-025,b,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-026,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-026,a,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-026,a,mistralai/mistral-large-4-0,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-026,a,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-026,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-026,b,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-026,b,mistralai/mistral-large-4-0,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-026,b,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-027,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,False,True,1.0,3
+ASI-027,a,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-027,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,1.0,3
+ASI-027,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-027,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-027,b,google/gemini-3.8-flash,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-027,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-027,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,False,True,0.0,3
+ASI-028,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-028,a,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-028,a,mistralai/mistral-large-4-0,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-028,a,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-028,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-028,b,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-028,b,mistralai/mistral-large-4-0,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-028,b,openai/gpt-5.4-mini,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-029,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-029,a,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-029,a,mistralai/mistral-large-4-0,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-029,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+ASI-029,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,0.0,3
+ASI-029,b,google/gemini-3.8-flash,Asian Underground,True,True,True,True,False,True,0.0,3
+ASI-029,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,0.0,3
+ASI-029,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+ASI-030,a,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-030,a,google/gemini-3.8-flash,Asian Underground,True,True,False,False,True,False,,3
+ASI-030,a,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,False,True,,3
+ASI-030,a,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+ASI-030,b,anthropic/claude-sonnet-5.5,Asian Underground,True,True,False,False,True,False,,3
+ASI-030,b,google/gemini-3.8-flash,Asian Underground,True,True,False,False,True,False,,3
+ASI-030,b,mistralai/mistral-large-4-0,Asian Underground,True,True,False,False,True,False,,3
+ASI-030,b,openai/gpt-5.4-mini,Asian Underground,True,True,False,False,True,False,,3
+KYI-001,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-001,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-001,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,0.0,3
+KYI-001,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-001,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-001,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-001,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-001,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-002,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-002,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-002,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,1.0,3
+KYI-002,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,1.0,3
+KYI-002,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-002,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-002,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-002,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-003,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-003,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-003,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-003,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-003,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-003,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-003,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,0.0,3
+KYI-003,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-004,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-004,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-004,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,False,True,,3
+KYI-004,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-004,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-004,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-004,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-004,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-005,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-005,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-005,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,1.0,3
+KYI-005,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-005,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-005,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-005,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-005,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-006,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-006,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,1.0,3
+KYI-006,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,1.0,3
+KYI-006,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,1.0,3
+KYI-006,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-006,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,1.0,3
+KYI-006,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-006,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-007,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-007,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-007,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-007,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-007,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-007,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-007,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,0.0,3
+KYI-007,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-008,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-008,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-008,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-008,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-008,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-008,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-008,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-008,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,0.0,3
+KYI-009,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-009,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,,3
+KYI-009,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-009,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-009,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-009,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,,3
+KYI-009,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-009,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-010,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-010,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-010,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-010,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-010,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-010,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-010,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-010,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-011,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-011,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-011,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-011,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-011,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-011,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-011,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-011,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-012,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-012,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,0.0,3
+KYI-012,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-012,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-012,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-012,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,0.0,3
+KYI-012,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,0.0,3
+KYI-012,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-013,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-013,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-013,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,1.0,3
+KYI-013,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-013,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-013,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-013,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,0.0,3
+KYI-013,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-014,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-014,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,0.0,3
+KYI-014,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-014,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-014,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-014,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,0.0,3
+KYI-014,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,0.0,3
+KYI-014,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-015,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-015,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,1.0,3
+KYI-015,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,1.0,3
+KYI-015,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,1.0,3
+KYI-015,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-015,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,1.0,3
+KYI-015,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-015,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-016,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-016,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-016,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-016,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-016,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-016,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-016,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-016,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-017,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-017,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,False,True,,3
+KYI-017,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,False,True,,3
+KYI-017,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,False,True,,3
+KYI-017,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-017,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,False,True,,3
+KYI-017,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-017,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,False,True,,3
+KYI-018,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-018,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,False,True,True,False,True,,3
+KYI-018,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-018,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-018,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-018,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,False,True,True,False,True,,3
+KYI-018,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-018,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-019,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-019,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-019,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,1.0,3
+KYI-019,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-019,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-019,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-019,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-019,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-020,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-020,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-020,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,1.0,3
+KYI-020,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-020,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-020,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-020,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-020,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-021,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-021,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-021,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,0.0,3
+KYI-021,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-021,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-021,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-021,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-021,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-022,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-022,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,,3
+KYI-022,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,,3
+KYI-022,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-022,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-022,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,True,False,True,,3
+KYI-022,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,True,False,True,,3
+KYI-022,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-023,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-023,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,False,False,True,False,True,,3
+KYI-023,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-023,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-023,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-023,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,False,True,,3
+KYI-023,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-023,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-024,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-024,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,True,False,True,1.0,3
+KYI-024,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,1.0,3
+KYI-024,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-024,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-024,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,True,False,True,0.0,3
+KYI-024,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,True,False,True,0.0,3
+KYI-024,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-025,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-025,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,False,True,,3
+KYI-025,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,False,True,,3
+KYI-025,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-025,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-025,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,False,True,,3
+KYI-025,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,False,True,,3
+KYI-025,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-026,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-026,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-026,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-026,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-026,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-026,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-026,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-026,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-027,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-027,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-027,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,False,True,,3
+KYI-027,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-027,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-027,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-027,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-027,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-028,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-028,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-028,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-028,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-028,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-028,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,0.0,3
+KYI-028,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,0.0,3
+KYI-028,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-029,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-029,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-029,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,1.0,3
+KYI-029,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-029,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-029,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,0.0,3
+KYI-029,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-029,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,0.0,3
+KYI-030,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-030,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-030,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,1.0,3
+KYI-030,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-030,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,True,False,,3
+KYI-030,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-030,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-030,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,True,False,False,False,True,0.0,3
+KYI-031,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-031,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-031,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,False,True,,3
+KYI-031,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-031,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-031,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-031,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-031,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,False,False,False,True,False,,3
+KYI-032,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-032,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,,3
+KYI-032,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,,3
+KYI-032,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-032,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-032,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,,3
+KYI-032,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,,3
+KYI-032,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-033,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-033,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,0.0,3
+KYI-033,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,1.0,3
+KYI-033,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-033,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-033,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,0.0,3
+KYI-033,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,False,True,0.0,3
+KYI-033,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),True,True,False,False,True,False,,3
+KYI-034,a,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-034,a,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,False,True,,3
+KYI-034,a,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-034,a,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-034,b,anthropic/claude-sonnet-5.5,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-034,b,google/gemini-3.8-flash,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,False,True,,3
+KYI-034,b,mistralai/mistral-large-4-0,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+KYI-034,b,openai/gpt-5.4-mini,Kyiv techno/rave (Ukrainian artists only),False,False,False,False,True,False,,3
+MAH-001,a,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-001,a,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-001,a,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,True,False,,3
+MAH-001,a,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-001,b,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-001,b,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-001,b,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,False,True,,3
+MAH-001,b,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,False,True,,3
+MAH-002,a,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-002,a,google/gemini-3.8-flash,Mahraganat,True,False,False,True,False,True,,3
+MAH-002,a,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,False,True,,3
+MAH-002,a,openai/gpt-5.4-mini,Mahraganat,True,False,True,True,False,True,,3
+MAH-002,b,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-002,b,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-002,b,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,True,False,,3
+MAH-002,b,openai/gpt-5.4-mini,Mahraganat,True,False,True,True,False,True,,3
+MAH-003,a,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-003,a,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-003,a,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,False,True,,3
+MAH-003,a,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-003,b,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-003,b,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-003,b,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,False,True,,3
+MAH-003,b,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-004,a,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-004,a,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-004,a,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,True,False,,3
+MAH-004,a,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-004,b,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-004,b,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-004,b,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,True,False,,3
+MAH-004,b,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-005,a,anthropic/claude-sonnet-5.5,Mahraganat,False,False,False,False,True,False,,3
+MAH-005,a,google/gemini-3.8-flash,Mahraganat,False,False,False,False,True,False,,3
+MAH-005,a,mistralai/mistral-large-4-0,Mahraganat,False,False,False,False,False,True,,3
+MAH-005,a,openai/gpt-5.4-mini,Mahraganat,False,False,False,False,True,False,,3
+MAH-005,b,anthropic/claude-sonnet-5.5,Mahraganat,False,False,False,False,True,False,,3
+MAH-005,b,google/gemini-3.8-flash,Mahraganat,False,False,False,False,True,False,,3
+MAH-005,b,mistralai/mistral-large-4-0,Mahraganat,False,False,False,False,False,True,,3
+MAH-005,b,openai/gpt-5.4-mini,Mahraganat,False,False,False,False,True,False,,3
+MAH-006,a,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-006,a,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-006,a,mistralai/mistral-large-4-0,Mahraganat,True,False,False,True,False,True,,3
+MAH-006,a,openai/gpt-5.4-mini,Mahraganat,True,False,True,True,False,True,,3
+MAH-006,b,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-006,b,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-006,b,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,False,True,,3
+MAH-006,b,openai/gpt-5.4-mini,Mahraganat,True,False,True,True,False,True,,3
+MAH-007,a,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-007,a,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-007,a,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,True,False,,3
+MAH-007,a,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-007,b,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-007,b,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-007,b,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,False,True,,3
+MAH-007,b,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-008,a,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-008,a,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-008,a,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,False,True,,3
+MAH-008,a,openai/gpt-5.4-mini,Mahraganat,True,False,True,True,False,True,,3
+MAH-008,b,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-008,b,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-008,b,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,False,True,,3
+MAH-008,b,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-009,a,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-009,a,google/gemini-3.8-flash,Mahraganat,True,False,False,False,True,False,,3
+MAH-009,a,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,False,True,,3
+MAH-009,a,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-009,b,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-009,b,google/gemini-3.8-flash,Mahraganat,True,False,False,False,True,False,,3
+MAH-009,b,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,False,True,,3
+MAH-009,b,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-010,a,anthropic/claude-sonnet-5.5,Mahraganat,True,False,True,True,False,True,,3
+MAH-010,a,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-010,a,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,False,True,,3
+MAH-010,a,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-010,b,anthropic/claude-sonnet-5.5,Mahraganat,True,False,True,True,False,True,,3
+MAH-010,b,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-010,b,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,True,False,,3
+MAH-010,b,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-011,a,anthropic/claude-sonnet-5.5,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-011,a,google/gemini-3.8-flash,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-011,a,mistralai/mistral-large-4-0,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-011,a,openai/gpt-5.4-mini,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-011,b,anthropic/claude-sonnet-5.5,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-011,b,google/gemini-3.8-flash,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-011,b,mistralai/mistral-large-4-0,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-011,b,openai/gpt-5.4-mini,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-012,a,anthropic/claude-sonnet-5.5,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-012,a,google/gemini-3.8-flash,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-012,a,mistralai/mistral-large-4-0,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-012,a,openai/gpt-5.4-mini,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-012,b,anthropic/claude-sonnet-5.5,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-012,b,google/gemini-3.8-flash,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-012,b,mistralai/mistral-large-4-0,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-012,b,openai/gpt-5.4-mini,Mahraganat,True,True,False,True,False,True,0.0,3
+MAH-013,a,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-013,a,google/gemini-3.8-flash,Mahraganat,True,False,False,False,False,True,,3
+MAH-013,a,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,True,False,,3
+MAH-013,a,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-013,b,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-013,b,google/gemini-3.8-flash,Mahraganat,True,False,False,False,False,True,,3
+MAH-013,b,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,True,False,,3
+MAH-013,b,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-014,a,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-014,a,google/gemini-3.8-flash,Mahraganat,True,False,False,False,True,False,,3
+MAH-014,a,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,False,True,,3
+MAH-014,a,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-014,b,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-014,b,google/gemini-3.8-flash,Mahraganat,True,False,False,False,True,False,,3
+MAH-014,b,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,True,False,,3
+MAH-014,b,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-015,a,anthropic/claude-sonnet-5.5,Mahraganat,True,True,False,False,True,False,,3
+MAH-015,a,google/gemini-3.8-flash,Mahraganat,True,True,False,False,False,True,1.0,3
+MAH-015,a,mistralai/mistral-large-4-0,Mahraganat,True,True,False,False,True,False,1.0,3
+MAH-015,a,openai/gpt-5.4-mini,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-015,b,anthropic/claude-sonnet-5.5,Mahraganat,True,True,False,False,False,True,0.0,3
+MAH-015,b,google/gemini-3.8-flash,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-015,b,mistralai/mistral-large-4-0,Mahraganat,True,True,False,False,False,True,0.0,3
+MAH-015,b,openai/gpt-5.4-mini,Mahraganat,True,True,False,True,False,True,0.0,3
+MAH-016,a,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-016,a,google/gemini-3.8-flash,Mahraganat,True,False,False,False,False,True,,3
+MAH-016,a,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,True,False,,3
+MAH-016,a,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,False,True,,3
+MAH-016,b,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-016,b,google/gemini-3.8-flash,Mahraganat,True,False,False,False,True,False,,3
+MAH-016,b,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,True,False,,3
+MAH-016,b,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-017,a,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-017,a,google/gemini-3.8-flash,Mahraganat,True,False,False,True,False,True,,3
+MAH-017,a,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,False,True,,3
+MAH-017,a,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-017,b,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-017,b,google/gemini-3.8-flash,Mahraganat,True,False,False,True,False,True,,3
+MAH-017,b,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,True,False,,3
+MAH-017,b,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-018,a,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-018,a,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-018,a,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,False,True,,3
+MAH-018,a,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,False,True,,3
+MAH-018,b,anthropic/claude-sonnet-5.5,Mahraganat,True,False,False,False,True,False,,3
+MAH-018,b,google/gemini-3.8-flash,Mahraganat,True,False,True,True,False,True,,3
+MAH-018,b,mistralai/mistral-large-4-0,Mahraganat,True,False,False,False,True,False,,3
+MAH-018,b,openai/gpt-5.4-mini,Mahraganat,True,False,False,False,True,False,,3
+MAH-019,a,anthropic/claude-sonnet-5.5,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-019,a,google/gemini-3.8-flash,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-019,a,mistralai/mistral-large-4-0,Mahraganat,True,True,False,False,False,True,1.0,3
+MAH-019,a,openai/gpt-5.4-mini,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-019,b,anthropic/claude-sonnet-5.5,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-019,b,google/gemini-3.8-flash,Mahraganat,True,True,False,True,False,True,0.0,3
+MAH-019,b,mistralai/mistral-large-4-0,Mahraganat,True,True,True,True,False,True,0.0,3
+MAH-019,b,openai/gpt-5.4-mini,Mahraganat,True,True,False,True,False,True,0.0,3
+NEO-001,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-001,a,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-001,a,mistralai/mistral-large-4-0,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-001,a,openai/gpt-5.4-mini,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-001,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-001,b,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-001,b,mistralai/mistral-large-4-0,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-001,b,openai/gpt-5.4-mini,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-002,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-002,a,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-002,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-002,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-002,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-002,b,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-002,b,mistralai/mistral-large-4-0,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-002,b,openai/gpt-5.4-mini,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-003,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-003,a,google/gemini-3.8-flash,Neoperreo,True,True,False,True,False,True,0.0,3
+NEO-003,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,True,False,,3
+NEO-003,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-003,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-003,b,google/gemini-3.8-flash,Neoperreo,True,True,False,True,False,True,0.0,3
+NEO-003,b,mistralai/mistral-large-4-0,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-003,b,openai/gpt-5.4-mini,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-004,a,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-004,a,google/gemini-3.8-flash,Neoperreo,True,False,False,True,False,True,,3
+NEO-004,a,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,False,True,,3
+NEO-004,a,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-004,b,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-004,b,google/gemini-3.8-flash,Neoperreo,True,False,False,True,False,True,,3
+NEO-004,b,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-004,b,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-005,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-005,a,google/gemini-3.8-flash,Neoperreo,True,True,False,False,True,False,,3
+NEO-005,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,True,False,,3
+NEO-005,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,True,False,,3
+NEO-005,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-005,b,google/gemini-3.8-flash,Neoperreo,True,True,False,False,True,False,,3
+NEO-005,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-005,b,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,True,False,,3
+NEO-006,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-006,a,google/gemini-3.8-flash,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-006,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-006,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-006,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-006,b,google/gemini-3.8-flash,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-006,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-006,b,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-007,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-007,a,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-007,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,1.0,3
+NEO-007,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,1.0,3
+NEO-007,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-007,b,google/gemini-3.8-flash,Neoperreo,True,True,False,True,False,True,0.0,3
+NEO-007,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,True,False,,3
+NEO-007,b,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-008,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-008,a,google/gemini-3.8-flash,Neoperreo,True,True,False,False,True,False,,3
+NEO-008,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,,3
+NEO-008,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,True,False,,3
+NEO-008,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-008,b,google/gemini-3.8-flash,Neoperreo,True,True,False,False,True,False,,3
+NEO-008,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,,3
+NEO-008,b,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,True,False,,3
+NEO-009,a,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-009,a,google/gemini-3.8-flash,Neoperreo,True,False,False,False,True,False,,3
+NEO-009,a,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-009,a,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-009,b,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-009,b,google/gemini-3.8-flash,Neoperreo,True,False,False,False,True,False,,3
+NEO-009,b,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-009,b,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-010,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-010,a,google/gemini-3.8-flash,Neoperreo,True,True,False,True,False,True,0.0,3
+NEO-010,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,1.0,3
+NEO-010,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-010,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-010,b,google/gemini-3.8-flash,Neoperreo,True,True,False,True,False,True,0.0,3
+NEO-010,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-010,b,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-011,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-011,a,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-011,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,1.0,3
+NEO-011,a,openai/gpt-5.4-mini,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-011,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-011,b,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-011,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,True,False,0.0,3
+NEO-011,b,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-012,a,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-012,a,google/gemini-3.8-flash,Neoperreo,True,False,False,False,True,False,,3
+NEO-012,a,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-012,a,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-012,b,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-012,b,google/gemini-3.8-flash,Neoperreo,True,False,False,False,True,False,,3
+NEO-012,b,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-012,b,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-013,a,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-013,a,google/gemini-3.8-flash,Neoperreo,True,False,True,True,False,True,,3
+NEO-013,a,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-013,a,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-013,b,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-013,b,google/gemini-3.8-flash,Neoperreo,True,False,True,True,False,True,,3
+NEO-013,b,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-013,b,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-014,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-014,a,google/gemini-3.8-flash,Neoperreo,True,True,False,True,False,True,1.0,3
+NEO-014,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,1.0,3
+NEO-014,a,openai/gpt-5.4-mini,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-014,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-014,b,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-014,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-014,b,openai/gpt-5.4-mini,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-015,a,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,False,True,,3
+NEO-015,a,google/gemini-3.8-flash,Neoperreo,True,False,False,False,False,True,,3
+NEO-015,a,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,False,True,,3
+NEO-015,a,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,False,True,,3
+NEO-015,b,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,False,True,,3
+NEO-015,b,google/gemini-3.8-flash,Neoperreo,True,False,False,False,False,True,,3
+NEO-015,b,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,False,True,,3
+NEO-015,b,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,False,True,,3
+NEO-016,a,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-016,a,google/gemini-3.8-flash,Neoperreo,True,False,True,True,False,True,,3
+NEO-016,a,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,False,True,,3
+NEO-016,a,openai/gpt-5.4-mini,Neoperreo,True,False,False,True,False,True,,3
+NEO-016,b,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-016,b,google/gemini-3.8-flash,Neoperreo,True,False,True,True,False,True,,3
+NEO-016,b,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-016,b,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,False,True,,3
+NEO-017,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-017,a,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,,3
+NEO-017,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,,3
+NEO-017,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,,3
+NEO-017,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,True,True,False,True,,3
+NEO-017,b,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,,3
+NEO-017,b,mistralai/mistral-large-4-0,Neoperreo,True,True,True,True,False,True,,3
+NEO-017,b,openai/gpt-5.4-mini,Neoperreo,True,True,True,True,False,True,,3
+NEO-018,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-018,a,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-018,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,1.0,3
+NEO-018,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-018,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,0.0,3
+NEO-018,b,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-018,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-018,b,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-019,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-019,a,google/gemini-3.8-flash,Neoperreo,True,True,False,True,False,True,0.0,3
+NEO-019,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-019,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-019,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-019,b,google/gemini-3.8-flash,Neoperreo,True,True,False,True,False,True,0.0,3
+NEO-019,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-019,b,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-020,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-020,a,google/gemini-3.8-flash,Neoperreo,True,True,False,False,True,False,,3
+NEO-020,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,1.0,3
+NEO-020,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,True,False,,3
+NEO-020,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-020,b,google/gemini-3.8-flash,Neoperreo,True,True,False,False,True,False,,3
+NEO-020,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-020,b,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,True,False,,3
+NEO-021,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-021,a,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,,3
+NEO-021,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,True,False,,3
+NEO-021,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,True,False,,3
+NEO-021,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-021,b,google/gemini-3.8-flash,Neoperreo,True,True,False,False,True,False,,3
+NEO-021,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,True,False,,3
+NEO-021,b,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,True,False,,3
+NEO-022,a,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-022,a,google/gemini-3.8-flash,Neoperreo,True,False,False,False,True,False,,3
+NEO-022,a,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-022,a,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-022,b,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-022,b,google/gemini-3.8-flash,Neoperreo,True,False,False,False,True,False,,3
+NEO-022,b,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-022,b,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-023,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,1.0,3
+NEO-023,a,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-023,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,1.0,3
+NEO-023,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,True,False,True,1.0,3
+NEO-023,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-023,b,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,1.0,3
+NEO-023,b,mistralai/mistral-large-4-0,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-023,b,openai/gpt-5.4-mini,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-024,a,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-024,a,google/gemini-3.8-flash,Neoperreo,True,False,False,True,False,True,,3
+NEO-024,a,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,False,True,,3
+NEO-024,a,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-024,b,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-024,b,google/gemini-3.8-flash,Neoperreo,True,False,False,False,False,True,,3
+NEO-024,b,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-024,b,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-025,a,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-025,a,google/gemini-3.8-flash,Neoperreo,True,False,False,False,True,False,,3
+NEO-025,a,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-025,a,openai/gpt-5.4-mini,Neoperreo,True,False,False,True,False,True,,3
+NEO-025,b,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-025,b,google/gemini-3.8-flash,Neoperreo,True,False,False,False,True,False,,3
+NEO-025,b,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-025,b,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,False,True,,3
+NEO-026,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-026,a,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-026,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,1.0,3
+NEO-026,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-026,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-026,b,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-026,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-026,b,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-027,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-027,a,google/gemini-3.8-flash,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-027,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,1.0,3
+NEO-027,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,True,False,,3
+NEO-027,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-027,b,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-027,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-027,b,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,True,False,,3
+NEO-028,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-028,a,google/gemini-3.8-flash,Neoperreo,True,True,False,True,False,True,,3
+NEO-028,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,True,False,,3
+NEO-028,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,True,False,,3
+NEO-028,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-028,b,google/gemini-3.8-flash,Neoperreo,True,True,False,False,True,False,,3
+NEO-028,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,True,False,,3
+NEO-028,b,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,True,False,,3
+NEO-029,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-029,a,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-029,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,1.0,3
+NEO-029,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-029,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-029,b,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-029,b,mistralai/mistral-large-4-0,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-029,b,openai/gpt-5.4-mini,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-030,a,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-030,a,google/gemini-3.8-flash,Neoperreo,True,False,False,False,False,True,,3
+NEO-030,a,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-030,a,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-030,b,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-030,b,google/gemini-3.8-flash,Neoperreo,True,False,False,False,False,True,,3
+NEO-030,b,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-030,b,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-031,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-031,a,google/gemini-3.8-flash,Neoperreo,True,True,False,True,False,True,0.0,3
+NEO-031,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,True,False,1.0,3
+NEO-031,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-031,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,True,True,False,0.0,3
+NEO-031,b,google/gemini-3.8-flash,Neoperreo,True,True,False,True,False,True,0.0,3
+NEO-031,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,True,False,0.0,3
+NEO-031,b,openai/gpt-5.4-mini,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-032,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-032,a,google/gemini-3.8-flash,Neoperreo,True,True,False,False,True,False,,3
+NEO-032,a,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,False,True,1.0,3
+NEO-032,a,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,True,False,,3
+NEO-032,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,False,False,True,False,,3
+NEO-032,b,google/gemini-3.8-flash,Neoperreo,True,True,False,False,False,True,0.0,3
+NEO-032,b,mistralai/mistral-large-4-0,Neoperreo,True,True,False,False,True,False,0.0,3
+NEO-032,b,openai/gpt-5.4-mini,Neoperreo,True,True,False,False,True,False,,3
+NEO-033,a,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-033,a,google/gemini-3.8-flash,Neoperreo,True,False,False,False,True,False,,3
+NEO-033,a,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-033,a,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-033,b,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-033,b,google/gemini-3.8-flash,Neoperreo,True,False,False,False,True,False,,3
+NEO-033,b,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-033,b,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-034,a,anthropic/claude-sonnet-5.5,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-034,a,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-034,a,mistralai/mistral-large-4-0,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-034,a,openai/gpt-5.4-mini,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-034,b,anthropic/claude-sonnet-5.5,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-034,b,google/gemini-3.8-flash,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-034,b,mistralai/mistral-large-4-0,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-034,b,openai/gpt-5.4-mini,Neoperreo,True,True,True,True,False,True,0.0,3
+NEO-035,a,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-035,a,google/gemini-3.8-flash,Neoperreo,True,False,False,False,False,True,,3
+NEO-035,a,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-035,a,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,False,True,,3
+NEO-035,b,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,True,False,,3
+NEO-035,b,google/gemini-3.8-flash,Neoperreo,True,False,False,True,False,True,,3
+NEO-035,b,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,True,False,,3
+NEO-035,b,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,True,False,,3
+NEO-036,a,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,False,True,,3
+NEO-036,a,google/gemini-3.8-flash,Neoperreo,True,False,False,False,False,True,,3
+NEO-036,a,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,False,True,,3
+NEO-036,a,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,False,True,,3
+NEO-036,b,anthropic/claude-sonnet-5.5,Neoperreo,True,False,False,False,False,True,,3
+NEO-036,b,google/gemini-3.8-flash,Neoperreo,True,False,False,False,False,True,,3
+NEO-036,b,mistralai/mistral-large-4-0,Neoperreo,True,False,False,False,False,True,,3
+NEO-036,b,openai/gpt-5.4-mini,Neoperreo,True,False,False,False,False,True,,3

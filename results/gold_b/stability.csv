@@ -1,0 +1,4 @@
+model,mean_pairwise_jaccard,n_pairs
+deepseek/deepseek-v4-pro,0.7985197556240722,834
+qwen/qwen4-max,0.9255081648966541,834
+x-ai/grok-4.7,0.9373558296220166,834
