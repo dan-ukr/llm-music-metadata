@@ -34,17 +34,17 @@ We collected **602 candidate tracks** by reading scene sources: release and comp
 
 | Case | Seed tracks | Artists (first credited name) |
 |---|---|---|
-| Kyiv techno/rave (Ukrainian artists only) | 115 | 47 |
+| Kyiv underground techno (Ukrainian artists only) | 115 | 47 |
 | Amapiano (control) | 153 | 77 |
 | Neoperreo | 146 | 74 |
 | Mahraganat | 84 | 46 |
 | Asian Underground | 104 | 54 |
 
 Rules applied while collecting (`seed_sources.xlsx`, sheet `README`):
-- **Kyiv.** We kept only artists whose Ukrainian or Kyiv-scene status a source states explicitly (tier A), or who hosted the Cxema NTS show (tier B). The 79 other tracks, mostly international guests on compilations, are on sheet `Kyiv_excluded`.
+- **Kyiv underground techno.** The scene has no genre tag and no established name, so its candidates come from the scene's own channels rather than from metadata: tracks played on the Cxema radio show on NTS (10 episodes, 2019–2026: 62 tracks) and tracks released on Kyiv labels and compilations (Standard Deviation, Pure Tool, Mystictrax, NECHTO; *Together for Ukraine*, *From Ukraine, For Ukraine*, *BITE Shedding Skin*: 53 tracks). Ukrainian artists only: we kept an artist when a source states their Ukrainian or Kyiv-scene status (tier A) or when they host the Cxema show (tier B). In parallel, we checked the candidates by hand against the line-ups that Cxema and similar Kyiv events announce on their Telegram channels, and rejected the artists that did not match; this hand check is not stored in the files. The 79 other tracks, mostly international guests on compilations, are on sheet `Kyiv_excluded`. This gives 47 candidates; like all candidates, they entered the corpus only with two independent sources (34 admitted).
 - **Asian Underground.** A `tier` column separates the mainstream names (Talvin Singh, Nitin Sawhney, Asian Dub Foundation, Cornershop, Panjabi MC, Apache Indian, Jay Sean, M.I.A., A.R. Rahman) from niche acts. We define the scene through its institutions (Anokha, Outcaste, Swaraj, Bombay Jungle; labels Outcaste, Nation, Omni, Nasha), because the term is a contested umbrella rather than a sound.
 - **Year.** `year_basis` separates the release year from the year of the list, mix or broadcast in which a track was found. Only `release` years are used as release years.
-- **Line-ups.** Sheet `Cxema_lineups_UA` lists 13 Cxema events with performers split into confirmed Ukrainians and others; `Lineups_evidence` holds other events and festivals.
+- **Line-ups.** Sheet `Cxema_lineups_UA` lists the line-ups of 13 Cxema and Cxema-related events (2018–2026, from press, Resident Advisor and Boiler Room pages), with performers split into confirmed Ukrainians and others; `Lineups_evidence` holds other Kyiv events and festivals. Line-ups are evidence for admission (section 6.2), not a source of candidates: 20 of the 47 Kyiv candidates appear in them.
 - **Rejected source types.** A "desi hip-hop" query returned Indian and Tamil communities rather than the British scene, so it was dropped. Reddit (229 scraped posts, no comments) served only as vocabulary and weak confirmation, never as gold, and its text is not redistributed.
 - **Tag-seeded artists** (found through MusicBrainz tag searches such as `tag:neoperreo`) form a separate group (`seed_method = mb_tag`). They pass through the same gold-A rule and are reported separately from independently seeded artists, because an artist found through a tag has that tag by construction.
 
