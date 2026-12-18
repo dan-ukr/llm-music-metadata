@@ -12,4 +12,4 @@ Files:
 | File | Content |
 |---|---|
 | `sample.csv` | the 50 artists and 123 labels, with the cited pages |
-| `annotator_1.csv`, `annotator_2.csv` | answers per label and per artist, with the translation flag |
+| `annotator_1.csv`, `annotator_2.csv` | answers per label and per artist, with the translation flag (added once the annotation is complete) |
