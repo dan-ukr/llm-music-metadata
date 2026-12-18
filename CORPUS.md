@@ -1,17 +1,19 @@
 # Corpus construction
 
-This document describes how we built the corpus used by every experiment: 1,750 tracks (350 per case) by 187 gold-A artists, with 91 excluded artists kept for comparison. Corpus construction is one step with six parts, from seed sources to a balanced track list with Deezer and iTunes identifiers. Parts 2–6 are scripts that read and write the shared HTTP cache, so the whole step re-runs with one command (section 11). In the paper, gold-A artists are the *admitted* artists and the excluded ones the remaining *candidates* (278 in all); the released, annotated corpus is in `corpus/` (`code/export_corpus.py`).
+Corpus-construction scripts are in `src/corpus/`; their inputs in `data/raw/` and outputs in `data/interim/`.
+
+This document describes how we built the corpus used by every experiment: 1,750 tracks (350 per case) by 187 gold-A artists, with 91 excluded artists kept for comparison. Corpus construction is one step with six parts, from seed sources to a balanced track list with Deezer and iTunes identifiers. Parts 2–6 are scripts that read and write the shared HTTP cache, so the whole step re-runs with one command (section 11). In the paper, gold-A artists are the *admitted* artists and the excluded ones the remaining *candidates* (278 in all); the released, annotated corpus is in `data/corpus/` (`src/experiments/export_corpus.py`).
 
 Metadata snapshot: 2 Nov 2026 (Deezer matching of all corpus tracks: 10–11 Nov 2026).
 
 | Part | What | Code | Output |
 |---|---|---|---|
-| 1 | Seed collection from scene sources | (manual reading of pages) | `seed_tracks.csv`, `seed_sources.xlsx` |
-| 2 | Metadata enrichment of the seeds | `enrich.py` | `enrichment/enriched.xlsx` |
-| 3 | Gold-A review: scene membership from independent evidence | `review.py` | `enrichment/goldA_evidence.csv` |
-| 4 | Track selection: all tracks of gold-A artists, balanced across cases | `tracks.py` | `corpus.xlsx`, `corpus_tracks.csv` |
-| 5 | Deezer matching for every corpus track | `dz_retry.py` | `enrichment/deezer_retry.csv` |
-| 6 | Track manifest with our artist IDs, ISRCs and Deezer IDs | `deezer_manifest.py` | `deezer_tracks_manifest.csv` |
+| 1 | Seed collection from scene sources | (manual reading of pages) | `data/raw/seed_tracks.csv`, `data/raw/seed_sources.xlsx` |
+| 2 | Metadata enrichment of the seeds | `enrich.py` | `data/interim/enriched.xlsx` |
+| 3 | Gold-A review: scene membership from independent evidence | `review.py` | `data/interim/goldA_evidence.csv` |
+| 4 | Track selection: all tracks of gold-A artists, balanced across cases | `tracks.py` | `data/interim/corpus.xlsx`, `data/interim/corpus_tracks.csv` |
+| 5 | Deezer matching for every corpus track | `dz_retry.py` | `data/interim/deezer_retry.csv` |
+| 6 | Track manifest with our artist IDs, ISRCs and Deezer IDs | `deezer_manifest.py` | `data/interim/deezer_tracks_manifest.csv` |
 
 `describe.py` prints the descriptive statistics of the result.
 
@@ -84,15 +86,15 @@ Before building the pipeline we queried the top 4 artists of each case (20 rows)
 
 | File | Role |
 |---|---|
-| `enrich.py` | Seed tracks → MusicBrainz / Deezer / iTunes / Wikidata / ListenBrainz metadata. Writes `enrichment/enriched.xlsx` |
-| `review.py` | Gold-A evidence per artist; merges identities. Writes `enrichment/goldA_evidence.csv` |
-| `enrichment/goldA_manual_evidence.csv` | 92 web press findings (case, artist, key, URL) added by hand |
+| `enrich.py` | Seed tracks → MusicBrainz / Deezer / iTunes / Wikidata / ListenBrainz metadata. Writes `data/interim/enriched.xlsx` |
+| `review.py` | Gold-A evidence per artist; merges identities. Writes `data/interim/goldA_evidence.csv` |
+| `data/raw/goldA_manual_evidence.csv` | 92 web press findings (case, artist, key, URL) added by hand |
 | `tracks.py` | Builds the balanced track corpus. Writes `corpus.xlsx` and `corpus_tracks.csv` |
-| `dz_retry.py` | Deezer matching for corpus tracks without a Deezer ID. Writes `enrichment/deezer_retry.csv` |
+| `dz_retry.py` | Deezer matching for corpus tracks without a Deezer ID. Writes `data/interim/deezer_retry.csv` |
 | `deezer_manifest.py` | Track manifest (IDs, ISRC, our artist IDs); marks duplicate recordings |
 | `describe.py` | Prints the descriptive statistics |
-| `enrichment/cache.sqlite` | Every HTTP response (URL + params → body + timestamp). This is the snapshot, and it makes re-runs resumable and deterministic |
-| `enrichment/*.log` | Run logs, including the rejected iterations of part 4 |
+| `data/interim/cache.sqlite` | Every HTTP response (URL + params → body + timestamp). This is the snapshot, and it makes re-runs resumable and deterministic |
+| `logs/corpus/*.log` | Run logs, including the rejected iterations of part 4 |
 
 **Engineering choices:**
 - **Rate limits per host:** MusicBrainz 1.05 s, Deezer 0.12 s, iTunes 3.1 s, Discogs 2.6 s, Wikidata/Wikipedia 0.2 s.
@@ -220,7 +222,7 @@ Two requirements: no fixed cap per artist (an artist who represents the scene an
 5. **Balancing.** Each case is filled one track per artist per pass, in priority order (seed → Deezer popularity → iTunes). The target is the smallest pool, i.e. the size every case can reach.
 6. **iTunes preview check for every selected track:** the artist's iTunes catalogue is matched by title first; for the rest, one direct search each.
 
-### 7.2 Iterations (logged in `enrichment/tracks*.log`)
+### 7.2 Iterations (logged in `logs/corpus/tracks*.log`)
 
 | Run | Change | Pools (Kyiv / Amapiano / Neoperreo / Mahraganat / AU) | Target | Verdict |
 |---|---|---|---|---|
@@ -291,7 +293,7 @@ The ≥2-sources rule is a precision device, but it is not neutral with respect 
 - **Pass rates track documentation:** Amapiano 89%, Kyiv 72%, Asian Underground 65%, Neoperreo 51%, Mahraganat 49%. The sparse scenes lose more members at the gate.
 - **The survivors of a sparse scene are its best-documented members.** This compresses density contrasts between scenes, so measured gaps between scenes are lower bounds.
 
-Mitigation: open-metadata coverage (`code/e1.py`) is also computed for the excluded artists (`Artists_excluded`).
+Mitigation: open-metadata coverage (`src/experiments/e1.py`) is also computed for the excluded artists (`Artists_excluded`).
 
 ### 10.2 LLM involvement in gold-A
 
@@ -311,7 +313,7 @@ LLMs did not form seeds. The web verification of section 6.4, however, used a se
 
 ### 10.4 Deezer duplicate artist pages
 
-Mohamed Ramadan's matched page had 35 fans. When a gold-A artist's matched page has < 100 fans and an identically named page has ≥ 10× the fans, `code/artists.py` takes the fan count from the larger page (2 artists, `data/deezer_fixes.csv`).
+Mohamed Ramadan's matched page had 35 fans. When a gold-A artist's matched page has < 100 fans and an identically named page has ≥ 10× the fans, `src/experiments/artists.py` takes the fan count from the larger page (2 artists, `data/deezer_fixes.csv`).
 
 ### 10.5 Lessons
 
@@ -325,15 +327,15 @@ Mohamed Ramadan's matched page had 35 fans. When a gold-A artist's matched page 
 ## 11. Reproducing the corpus
 
 ```bash
-python code/run_all.py --corpus                      # parts 2-6 from the cache, then the whole analysis
-python code/run_all.py --corpus --only enrich        # one part only (enrich, review, tracks, dz_retry, deezer_manifest)
-python describe.py                                   # statistics
+python src/run_all.py --corpus                      # parts 2-6 from the cache, then the whole analysis
+python src/run_all.py --corpus --only enrich        # one part only (enrich, review, tracks, dz_retry, deezer_manifest)
+python src/corpus/describe.py                                 # statistics
 ```
 
-The same parts run one by one as `python enrich.py`, `python review.py`, `python tracks.py`, `python dz_retry.py`, `python deezer_manifest.py`.
+The same parts run one by one as `python src/corpus/enrich.py`, `review.py`, `tracks.py`, `dz_retry.py`, `deezer_manifest.py` (same folder).
 
-- **Deterministic from the cache.** We re-ran parts 2–6 from the cache on 16 Dec 2026 in a clean copy: 0 failed requests; `corpus.xlsx`, `goldA_evidence.csv`, `deezer_retry.csv` and `deezer_tracks_manifest.csv` came out identical, and `enriched.xlsx` differed only in run timestamps. Without `enrichment/cache.sqlite` the scripts query the live APIs, and results drift as the sources change. New MusicBrainz calls need a contact in the User-Agent: set `MB_CONTACT`.
-- **Not reproducible automatically:** part 1 (reading sources) and the web searches of section 6.4. Their outputs, `seed_tracks.csv`, `seed_sources.xlsx` and `enrichment/goldA_manual_evidence.csv`, are the record of those steps.
+- **Deterministic from the cache.** We re-ran parts 2–6 from the cache on 16 Dec 2026 in a clean copy: 0 failed requests; `corpus.xlsx`, `goldA_evidence.csv`, `deezer_retry.csv` and `deezer_tracks_manifest.csv` came out identical, and `enriched.xlsx` differed only in run timestamps. Without `data/interim/cache.sqlite` the scripts query the live APIs, and results drift as the sources change. New MusicBrainz calls need a contact in the User-Agent: set `MB_CONTACT`.
+- **Not reproducible automatically:** part 1 (reading sources) and the web searches of section 6.4. Their outputs, `seed_tracks.csv`, `seed_sources.xlsx` and `data/raw/goldA_manual_evidence.csv`, are the record of those steps.
 - **`Run_meta` sheets** hold the thresholds, rules, algorithm strings and timestamps.
 - **Platform-derived values** (Deezer fans and genres, track ranks) are not in the repository (README); parts 2–6 regenerate the files that hold them.
 
@@ -343,7 +345,7 @@ The same parts run one by one as `python enrich.py`, `python review.py`, `python
 
 1. Agreement check on gold-A by a second annotator → the LLM panel builds the reference labels; the paper's human check covers 50 artists (Appendix A.2).
 2. Contemporary Asian Underground pool → not collected; the case is historical only.
-3. Arabic names for mahraganat artists → `code/s4_arabic.py` (MusicBrainz identities 4 → 8).
+3. Arabic names for mahraganat artists → `src/experiments/s4_arabic.py` (MusicBrainz identities 4 → 8).
 4. Deezer lookup for iTunes tracks → done (section 8).
-5. E1 per source, including excluded artists → `code/e1.py`.
-6. Failure types → E2 (`code/e2.py`).
+5. E1 per source, including excluded artists → `src/experiments/e1.py`.
+6. Failure types → E2 (`src/experiments/e2.py`).
