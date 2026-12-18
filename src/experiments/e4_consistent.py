@@ -1,4 +1,4 @@
-"""E4 consistent comparison (reviewer point 3). Re-scores the cached E4 answers; no new LLM calls."""
+"""E4 consistent comparison. Re-scores the cached E4 answers; no new LLM calls."""
 import json
 import re
 import sys
@@ -11,8 +11,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "code"))
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "src" / "experiments"))
 import e4  # noqa: E402
 
 KS = (1, 3, 5)

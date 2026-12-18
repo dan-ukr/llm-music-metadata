@@ -5,14 +5,14 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).parent))
-from enrich import Http, MIN_INTERVAL, OUT, norm, log  # noqa: E402
+from enrich import Http, MIN_INTERVAL, OUT, RAW, norm, log  # noqa: E402
 
 MIN_INTERVAL["api.discogs.com"] = 2.6
 for w in ("en", "es", "ar", "uk", "ru", "pt", "fr", "de"):
     MIN_INTERVAL[f"{w}.wikipedia.org"] = 0.2
 ENR = OUT / "enriched.xlsx"
-INTERIM = Path(__file__).parent / "seed_sources.xlsx"
-MANUAL = OUT / "goldA_manual_evidence.csv"
+INTERIM = RAW / "seed_sources.xlsx"
+MANUAL = RAW / "goldA_manual_evidence.csv"
 
 SOURCE_KEY = {
     "S01": "comp:Together for Ukraine", "S02": "comp:From Ukraine, For Ukraine", "S03": "label:Standard Deviation",

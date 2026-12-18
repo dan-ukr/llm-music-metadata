@@ -27,9 +27,9 @@ def polite_open(req, tries=8):
                 continue
             raise
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "results" / "E2"
-CACHE = ROOT / "enrichment" / "cache.sqlite"
+CACHE = ROOT / "data" / "interim" / "cache.sqlite"
 WIKIDATA = "https://www.wikidata.org/w/api.php"
 GENRE_CLASSES = {"Q188451", "Q2088357", "Q1792379", "Q24262588", "Q115484611", "Q6497510"}
 MUZEEGLOT_LANGS = {"en", "es", "fr", "nl", "cs", "ja"}
@@ -100,7 +100,7 @@ class Cache:
 
 
 def wikidata_qid(cache, label):
-    """Same mapping as code/gold_b.py: first en search hit that is a music genre (one hop)."""
+    """Same mapping as src/experiments/gold_b.py: first en search hit that is a music genre (one hop)."""
     hits = cache.get_json(WIKIDATA, {"action": "wbsearchentities", "format": "json", "language": "en", "type": "item",
                                      "limit": 7, "search": label}) or {}
     hits = hits.get("search", [])
@@ -118,8 +118,8 @@ def wikidata_qid(cache, label):
 
 def source_table():
     A = pd.read_csv(ROOT / "data" / "artists.csv")
-    G = pd.read_excel(ROOT / "corpus.xlsx", sheet_name="Artists_goldA").assign(gold_a=True)
-    E = pd.read_excel(ROOT / "enrichment" / "enriched.xlsx", sheet_name="Artists").assign(gold_a=False)
+    G = pd.read_excel(ROOT / "data" / "interim" / "corpus.xlsx", sheet_name="Artists_goldA").assign(gold_a=True)
+    E = pd.read_excel(ROOT / "data" / "interim" / "enriched.xlsx", sheet_name="Artists").assign(gold_a=False)
     src = pd.concat([G, E]).drop_duplicates(["case", "artist", "gold_a"])
     return A.merge(src, left_on=["case", "name", "gold_a"], right_on=["case", "artist", "gold_a"], how="left")
 
@@ -279,7 +279,7 @@ def classify():
 
 
 def dilution():
-    sys.path.insert(0, str(ROOT))
+    sys.path.insert(0, str(ROOT / "src" / "corpus"))
     from enrich import Http
     L = pd.read_csv(OUT / "labels_judged.csv")
     h = Http(CACHE)

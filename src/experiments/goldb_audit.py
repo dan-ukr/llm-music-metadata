@@ -1,4 +1,4 @@
-"""Gold-B validation (reviewer point 1). Self-contained; cache and existing outputs only, no LLM calls."""
+"""Gold-B validation. Self-contained; cache and existing outputs only, no LLM calls."""
 import difflib
 import itertools
 import json
@@ -11,7 +11,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "results" / "gold_b_audit"
 WIKIDATA = "https://www.wikidata.org/w/api.php"
 PANEL = ["deepseek/deepseek-v4-pro", "qwen/qwen4-max", "x-ai/grok-4.7"]
@@ -112,7 +112,7 @@ def fleiss(M):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    db = sqlite3.connect(ROOT / "enrichment" / "cache.sqlite", timeout=120)
+    db = sqlite3.connect(ROOT / "data" / "interim" / "cache.sqlite", timeout=120)
     A = pd.read_csv(ROOT / "data" / "artists.csv").set_index("artist_id")
     GB = pd.read_csv(ROOT / "data" / "gold_b.csv")
     LM = pd.read_csv(ROOT / "results" / "gold_b" / "label_map.csv").set_index("label")
@@ -226,7 +226,7 @@ def main():
     pick += list(rng.choice(kyu, min(10, len(kyu)), replace=False))
     oth = unc[~unc.case.str.startswith("Kyiv")].index.tolist()
     pick += list(rng.choice(oth, min(4, len(oth)), replace=False))
-    ev = pd.read_csv(ROOT / "enrichment" / "goldA_evidence.csv")
+    ev = pd.read_csv(ROOT / "data" / "interim" / "goldA_evidence.csv")
     sheet = []
     for aid in pick:
         e = ev[(ev.case == A.loc[aid, "case"]) & (ev.artist == A.loc[aid, "name"])]

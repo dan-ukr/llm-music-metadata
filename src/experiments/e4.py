@@ -32,9 +32,9 @@ def polite_open(req, tries=8):
                 continue
             raise
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "results" / "E4"
-CACHE = ROOT / "enrichment" / "cache.sqlite"
+CACHE = ROOT / "data" / "interim" / "cache.sqlite"
 LOCK = threading.Lock()
 OPENROUTER = "https://openrouter.ai/api/v1/chat/completions"
 WIKIDATA = "https://www.wikidata.org/w/api.php"
@@ -277,7 +277,7 @@ def dev():
 def run():
     OUT.mkdir(parents=True, exist_ok=True)
     cache = Cache()
-    G = pd.read_excel(ROOT / "corpus.xlsx", sheet_name="Artists_goldA")
+    G = pd.read_excel(ROOT / "data" / "interim" / "corpus.xlsx", sheet_name="Artists_goldA")
     A = pd.read_csv(ROOT / "data" / "artists.csv")
     A = A[A.gold_a].merge(G, left_on=["case", "name"], right_on=["case", "artist"], how="left")
     order = A.artist_id.tolist()

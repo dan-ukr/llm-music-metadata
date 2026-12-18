@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "results" / "E1"
 FEAT = ROOT / "data" / "features.parquet"
 SHORT = {"Amapiano (control)": "Amapiano (control)", "Asian Underground": "Asian Underground",
@@ -39,9 +39,9 @@ def larger_page(name, fans):
     import re
     import sys
     import unicodedata
-    sys.path.insert(0, str(ROOT))
+    sys.path.insert(0, str(ROOT / "src" / "corpus"))
     from enrich import Http
-    h = getattr(larger_page, "h", None) or Http(ROOT / "enrichment" / "cache.sqlite")
+    h = getattr(larger_page, "h", None) or Http(ROOT / "data" / "interim" / "cache.sqlite")
     larger_page.h = h
     n = lambda s: " ".join(re.sub(r"[^\w\s]", " ", unicodedata.normalize("NFKC", s).casefold()).split())
     d = h.get("https://api.deezer.com/search/artist", {"q": name, "limit": 25}) or {}

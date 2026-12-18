@@ -4,15 +4,15 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 
 
 def main():
     A = pd.read_csv(ROOT / "data" / "artists.csv")
-    xl = ROOT / "corpus.xlsx"
+    xl = ROOT / "data" / "interim" / "corpus.xlsx"
     G = pd.read_excel(xl, sheet_name="Artists_goldA")
-    E = pd.read_excel(ROOT / "enrichment" / "enriched.xlsx", sheet_name="Artists")
-    T = pd.read_csv(ROOT / "corpus_tracks.csv")
+    E = pd.read_excel(ROOT / "data" / "interim" / "enriched.xlsx", sheet_name="Artists")
+    T = pd.read_csv(ROOT / "data" / "interim" / "corpus_tracks.csv")
     src = pd.concat([G.assign(gold_a=True), E.assign(gold_a=False)]).drop_duplicates(["case", "artist", "gold_a"])
     D = A.merge(src, left_on=["case", "name", "gold_a"], right_on=["case", "artist", "gold_a"], how="left",
                 suffixes=("", "_src"))
@@ -40,7 +40,7 @@ def main():
 
     listed = T.groupby(["case", "artist"]).size().rename("n_tracks_listed")
     # duplicate recordings removed (deezer_tracks_manifest.duplicate_of); an iTunes preview matched to two rows counts once
-    T = T[pd.read_csv(ROOT / "deezer_tracks_manifest.csv").duplicate_of.isna().values]
+    T = T[pd.read_csv(ROOT / "data" / "interim" / "deezer_tracks_manifest.csv").duplicate_of.isna().values]
     T = T.assign(itunes_preview=T.itunes_preview.where(T.itunes_id.isna() | ~T.itunes_id.duplicated()))
     tr = T.groupby(["case", "artist"]).agg(n_tracks=("track", "size"),
                                            n_itunes_previews=("itunes_preview", lambda s: (s == "Y").sum()),

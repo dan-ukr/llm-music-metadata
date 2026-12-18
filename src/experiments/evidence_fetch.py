@@ -9,7 +9,7 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/130.0 Safari/537.36 genre-sparsity-research")
 URL_RE = re.compile(r"https?://[^\s|]+")
@@ -20,14 +20,14 @@ def key(url):
 
 
 def evidence_urls():
-    e = pd.read_csv(ROOT / "enrichment" / "goldA_evidence.csv")
-    m = pd.read_csv(ROOT / "enrichment" / "goldA_manual_evidence.csv")
+    e = pd.read_csv(ROOT / "data" / "interim" / "goldA_evidence.csv")
+    m = pd.read_csv(ROOT / "data" / "raw" / "goldA_manual_evidence.csv")
     urls = {u.rstrip(".,;)") for s in e.evidence.dropna() for u in URL_RE.findall(s)}
     return sorted(urls | set(m.url.dropna()))
 
 
 def main():
-    db = sqlite3.connect(ROOT / "enrichment" / "cache.sqlite", timeout=120)
+    db = sqlite3.connect(ROOT / "data" / "interim" / "cache.sqlite", timeout=120)
     out = ROOT / "results" / "gold_b"
     out.mkdir(parents=True, exist_ok=True)
     log = []

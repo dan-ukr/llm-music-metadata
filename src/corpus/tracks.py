@@ -9,7 +9,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).parent))
 from enrich import Http, OUT, NAME_OK, TITLE_OK, norm, sim, itunes_track, log  # noqa: E402
 
-HERE = Path(__file__).parent
+HERE = OUT  # data/interim
 ENR = OUT / "enriched.xlsx"
 PERIOD = {"Kyiv": (2013, 2026), "Amapiano": (2012, 2026), "Neoperreo": (2014, 2026),
           "Mahraganat": (2005, 2026), "Asian": (1993, 2003)}

@@ -1,5 +1,5 @@
 """Corpus construction, part 1: enrich the seed tracks with MusicBrainz, Wikidata, Deezer, iTunes and
-ListenBrainz metadata. Writes enrichment/enriched.xlsx."""
+ListenBrainz metadata. Writes data/interim/enriched.xlsx."""
 import argparse, datetime as dt, json, os, re, sqlite3, sys, time, unicodedata
 from collections import Counter
 from difflib import SequenceMatcher
@@ -8,8 +8,9 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-HERE = Path(__file__).parent
-OUT = HERE / "enrichment"
+ROOT = Path(__file__).resolve().parents[2]
+RAW = ROOT / "data" / "raw"
+OUT = ROOT / "data" / "interim"  # corpus-construction outputs and the response cache
 # MusicBrainz asks for a User-Agent with a contact; set MB_CONTACT before making new (uncached) calls
 UA = f"genre-sparsity-research/0.1 ({os.environ.get('MB_CONTACT', 'contact not set')})"
 LB_ALGO = "session_based_days_7500_session_300_contribution_5_threshold_10_limit_100_filter_True_skip_30"
@@ -230,7 +231,7 @@ def main():
     h = Http(OUT / "cache.sqlite")
     started = dt.datetime.now(dt.timezone.utc)
 
-    tracks = pd.read_csv(HERE / "seed_tracks.csv")
+    tracks = pd.read_csv(RAW / "seed_tracks.csv")
     tracks["track_row"] = tracks.index + 2
     if args.sample:
         tracks = tracks.groupby("case").head(args.sample)
@@ -329,7 +330,7 @@ def main():
                                  "mb_country", "mb_candidates", "dz_artist", "dz_name", "dz_fans", "sample_titles"]
                      if c in review]]
 
-    fill = pd.read_excel(HERE / "seed_sources.xlsx", sheet_name="Fill_in_manual")
+    fill = pd.read_excel(RAW / "seed_sources.xlsx", sheet_name="Fill_in_manual")
     if args.sample:
         fill = fill[fill.track_row.isin(tracks.track_row)]
     t = tracks.set_index("track_row")

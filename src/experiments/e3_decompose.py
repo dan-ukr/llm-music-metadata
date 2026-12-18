@@ -1,4 +1,4 @@
-"""E3 decomposition (reviewer point 2): vocabulary failures vs mapping failures. Uses code/e3.py (unchanged baseline)
+"""E3 decomposition: vocabulary failures vs mapping failures. Uses src/experiments/e3.py (unchanged baseline)
 for the embedding space and gold-label names; cache only, no network."""
 import sqlite3
 import sys
@@ -7,8 +7,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "code"))
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "src" / "experiments"))
 import e3  # noqa: E402
 
 KS = (1, 5, 10)

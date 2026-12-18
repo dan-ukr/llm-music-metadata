@@ -9,7 +9,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).parent))
 from enrich import Http, OUT, NAME_OK, TITLE_OK, norm, sim, lq, log, FAILS  # noqa: E402
 
-HERE = Path(__file__).parent
+HERE = OUT  # data/interim
 DZ = "https://api.deezer.com"
 SKEL_OK, DUR_OK, FUZZY_DUR = 0.75, 2, 3
 MANUAL_REJECT = {("uLazi", "ULAZI Infinity MusiQ (yey)"): "Deezer 'ULAZI INFINITY MUSIQ (PAIN)' is another track, 114 s longer"}

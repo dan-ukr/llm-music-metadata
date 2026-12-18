@@ -25,9 +25,9 @@ def polite_open(req, tries=8):
                 continue
             raise
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "results" / "E3"
-CACHE = ROOT / "enrichment" / "cache.sqlite"
+CACHE = ROOT / "data" / "interim" / "cache.sqlite"
 WIKIDATA = "https://www.wikidata.org/w/api.php"
 KS = (1, 5, 10)
 CASES = ["Amapiano (control)", "Neoperreo", "Kyiv techno/rave (Ukrainian artists only)", "Asian Underground", "Mahraganat"]

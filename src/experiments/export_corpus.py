@@ -1,4 +1,4 @@
-"""Export the annotated corpus (corpus/*.csv) from the pipeline outputs.
+"""Export the annotated corpus (data/corpus/*.csv) from the pipeline outputs.
 
 Released: scenes, candidate and admitted artists with their identifiers, the sources that admit them,
 the reference labels, and the track list. Not released (paper, Ethics and Data Statement): platform-derived
@@ -9,8 +9,8 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "corpus"
+ROOT = Path(__file__).resolve().parents[2]
+OUT = ROOT / "data" / "corpus"
 
 # case names used by the pipeline -> scene names used in the paper
 SCENE = {"Amapiano (control)": "Amapiano", "Neoperreo": "Neoperreo",
@@ -37,9 +37,9 @@ def main():
     SCENES.to_csv(OUT / "scenes.csv", index=False)
 
     A = pd.read_csv(ROOT / "data" / "artists.csv")
-    ev = pd.read_csv(ROOT / "enrichment" / "goldA_evidence.csv")
-    G = pd.read_excel(ROOT / "corpus.xlsx", sheet_name="Artists_goldA")
-    E = pd.read_excel(ROOT / "enrichment" / "enriched.xlsx", sheet_name="Artists")
+    ev = pd.read_csv(ROOT / "data" / "interim" / "goldA_evidence.csv")
+    G = pd.read_excel(ROOT / "data" / "interim" / "corpus.xlsx", sheet_name="Artists_goldA")
+    E = pd.read_excel(ROOT / "data" / "interim" / "enriched.xlsx", sheet_name="Artists")
     st = pd.read_csv(ROOT / "results" / "gold_b" / "status.csv").set_index("artist_id").status
     wd = pd.concat([G.assign(gold_a=True), E.assign(gold_a=False)]).drop_duplicates(["case", "artist", "gold_a"])
     A = A.merge(wd[["case", "artist", "gold_a", "wikidata_qid"]], left_on=["case", "name", "gold_a"],
@@ -75,8 +75,8 @@ def main():
                             panel=GB.annotator, evidence_urls=GB.evidence_urls))
     ref.to_csv(OUT / "reference_labels.csv", index=False, encoding="utf-8")
 
-    T = pd.read_csv(ROOT / "corpus_tracks.csv")
-    M = pd.read_csv(ROOT / "deezer_tracks_manifest.csv")
+    T = pd.read_csv(ROOT / "data" / "interim" / "corpus_tracks.csv")
+    M = pd.read_csv(ROOT / "data" / "interim" / "deezer_tracks_manifest.csv")
     assert len(T) == len(M) and (T.track.astype(str) == M.title.astype(str)).all()
     tracks = pd.DataFrame(dict(
         track_id=M.track_id, artist_id=M.artist_id, scene=T.case.map(SCENE), artist=T.artist, title=T.track,

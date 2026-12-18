@@ -9,7 +9,7 @@ from enrich import Http, OUT, NAME_OK, log, FAILS  # noqa: E402
 from dz_retry import DZ, nsim, itunes_records  # noqa: E402
 from tracks import cprefix  # noqa: E402
 
-HERE = Path(__file__).parent
+HERE = OUT  # data/interim
 
 
 def main():

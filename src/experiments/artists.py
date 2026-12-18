@@ -7,13 +7,13 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 STATUS = {"confirmed_title": "confirmed", "candidate_unconfirmed": "candidate", "not_found": "not_found"}
 UUID = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}")
 
 
 def itunes_artist_ids():
-    db = sqlite3.connect(ROOT / "enrichment" / "cache.sqlite", timeout=120)
+    db = sqlite3.connect(ROOT / "data" / "interim" / "cache.sqlite", timeout=120)
     out = {}
     for (body,) in db.execute("select body from r where k like '%itunes.apple.com%' and status=200"):
         for t in json.loads(body).get("results", []):
@@ -26,9 +26,9 @@ def fix_deezer_duplicates(out, G):
     """Step 0.1 rule (our decision, 22 Nov 2026): Deezer has duplicate artist pages. If a gold-A artist's matched"""
     import sys
     import unicodedata
-    sys.path.insert(0, str(ROOT))
+    sys.path.insert(0, str(ROOT / "src" / "corpus"))
     from enrich import Http
-    h = Http(ROOT / "enrichment" / "cache.sqlite")
+    h = Http(ROOT / "data" / "interim" / "cache.sqlite")
     n = lambda s: " ".join(re.sub(r"[^\w\s]", " ", unicodedata.normalize("NFKC", str(s)).casefold()).split())
     fans = dict(zip(zip(G.case, G.artist), G.dz_fans))
     fixes = []
@@ -60,12 +60,12 @@ def status_of(s):
 
 
 def main():
-    xl = ROOT / "corpus.xlsx"
+    xl = ROOT / "data" / "interim" / "corpus.xlsx"
     G = pd.read_excel(xl, sheet_name="Artists_goldA")
     X = pd.read_excel(xl, sheet_name="Artists_excluded")
-    E = pd.read_excel(ROOT / "enrichment" / "enriched.xlsx", sheet_name="Artists")
-    M = pd.read_csv(ROOT / "deezer_tracks_manifest.csv")
-    T = pd.read_csv(ROOT / "corpus_tracks.csv")
+    E = pd.read_excel(ROOT / "data" / "interim" / "enriched.xlsx", sheet_name="Artists")
+    M = pd.read_csv(ROOT / "data" / "interim" / "deezer_tracks_manifest.csv")
+    T = pd.read_csv(ROOT / "data" / "interim" / "corpus_tracks.csv")
 
     gid = M.drop_duplicates(["case", "artist"]).set_index(["case", "artist"]).artist_id
     track2art = itunes_artist_ids()

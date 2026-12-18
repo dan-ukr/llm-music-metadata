@@ -1,4 +1,4 @@
-"""E4(c): artist name + retrieved documentary evidence (reviewer point 4). Self-contained apart from code/e4.py helpers."""
+"""E4(c): artist name + retrieved documentary evidence. Self-contained apart from src/experiments/e4.py helpers."""
 import concurrent.futures as cf
 import json
 import os
@@ -14,8 +14,8 @@ from urllib.parse import urlparse
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "code"))
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "src" / "experiments"))
 import e4  # noqa: E402
 
 OUT = ROOT / "results" / "E4c"
@@ -139,7 +139,7 @@ def shingles(t, n=5):
 
 
 def evidence():
-    sys.path.insert(0, str(ROOT / "code"))
+    sys.path.insert(0, str(ROOT / "src" / "experiments"))
     import gold_b
     R = pd.read_csv(OUT / "retrieved.csv").fillna("")
     A = artists().set_index("artist_id")

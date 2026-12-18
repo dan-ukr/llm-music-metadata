@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pandas as pd
 
-HERE = Path(__file__).parent
+HERE = Path(__file__).resolve().parents[2] / "data" / "interim"
 
 
 def main():

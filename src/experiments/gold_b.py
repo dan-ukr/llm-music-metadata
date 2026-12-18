@@ -31,9 +31,9 @@ def polite_open(req, tries=8):
                 continue
             raise
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "results" / "gold_b"
-CACHE = ROOT / "enrichment" / "cache.sqlite"
+CACHE = ROOT / "data" / "interim" / "cache.sqlite"
 PANEL = ["deepseek/deepseek-v4-pro", "qwen/qwen4-max", "x-ai/grok-4.7"]
 RUNS = 3
 OPENROUTER = "https://openrouter.ai/api/v1/chat/completions"
@@ -159,8 +159,8 @@ def passages(text, names, width=700, max_n=3):
 
 
 def build_evidence(cache):
-    ev = pd.read_csv(ROOT / "enrichment" / "goldA_evidence.csv")
-    man = pd.read_csv(ROOT / "enrichment" / "goldA_manual_evidence.csv")
+    ev = pd.read_csv(ROOT / "data" / "interim" / "goldA_evidence.csv")
+    man = pd.read_csv(ROOT / "data" / "raw" / "goldA_manual_evidence.csv")
     A = pd.read_csv(ROOT / "data" / "artists.csv")
     pages = {}
     bundles = {}

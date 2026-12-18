@@ -13,8 +13,8 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "src" / "corpus"))
 from enrich import Http  # noqa: E402
 
 OUT = ROOT / "results" / "S4"
@@ -75,7 +75,7 @@ def ask(h, key, model, name):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    h = Http(ROOT / "enrichment" / "cache.sqlite")
+    h = Http(ROOT / "data" / "interim" / "cache.sqlite")
     key = api_key()
     A = pd.read_csv(ROOT / "data" / "artists.csv")
     A = A[A.gold_a & (A.case == CASE)]
