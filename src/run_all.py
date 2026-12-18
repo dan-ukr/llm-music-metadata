@@ -1,7 +1,8 @@
 """Run the pipeline in order (from the cache if present, otherwise against the live sources).
 
-python src/run_all.py [--corpus] [--from STEP] [--only STEP]
-  --corpus  rebuild the corpus (CORPUS.md, parts 2-6) before the experiment steps
+python src/run_all.py [--corpus] [--analysis] [--from STEP] [--only STEP]
+  --corpus    rebuild the corpus (CORPUS.md, parts 2-6) before the experiment steps
+  --analysis  run the paper analyses (src/analysis) after the experiment steps
 """
 import subprocess
 import sys
@@ -40,11 +41,14 @@ STEPS = [
     ("e4_diversity", ["src/experiments/e4_diversity.py"]),
     ("export_corpus", ["src/experiments/export_corpus.py"]),
 ]
+ANALYSIS_STEPS = [
+    ("analysis", ["src/analysis/run_analysis.py"]),
+]
 
 
 def main():
     args = sys.argv[1:]
-    steps = (CORPUS_STEPS if "--corpus" in args else []) + STEPS
+    steps = (CORPUS_STEPS if "--corpus" in args else []) + STEPS + (ANALYSIS_STEPS if "--analysis" in args else [])
     names = [n for n, _ in steps]
     start = names.index(args[args.index("--from") + 1]) if "--from" in args else 0
     only = args[args.index("--only") + 1] if "--only" in args else None
