@@ -19,7 +19,7 @@ for mode in ["a", "b", "c"]:
     s = scene.loc[f.index]
     exp_w = sum(np.prod(f[s == k].mean().values) * (s == k).sum() for k in s.unique()) / len(f)
     def wexp(b, sb):
-        return sum(np.prod(b[sb == k].mean().values) * (sb == k).sum() for k in sb.unique()) / len(b)
+        return sum(np.prod(b[sb == k].mean().values) * (sb == k).sum() for k in np.unique(sb)) / len(b)
     boot, bootw = [], []
     for _ in range(1000):
         i = rng.integers(0, len(f), len(f)); b = f.iloc[i]; sb = s.iloc[i].values
