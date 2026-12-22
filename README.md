@@ -34,7 +34,7 @@ llm-music-metadata/
 | Path | Content | Paper |
 |---|---|---|
 | `data/corpus/` | **The annotated corpus**: scenes, the 278 candidate artists (187 admitted), the sources that admit them, the reference labels and the track list (see [`data/corpus/README.md`](data/corpus/README.md)) | §2, App. A |
-| `data/corpus/human_check/` | Human check of the reference labels: protocol, the sample of 50 artists and 123 labels (`sample.csv`), and the two annotators' answers | §2, App. A.2 |
+| `data/corpus/human_check/` | Human check of the reference labels: protocol, the sample of 50 artists and 123 labels (`sample.csv`), and the two annotators' answers (`annotations_labels.csv`, `annotations_membership.csv`) | §2, App. A.2 |
 | `data/raw/` (`seed_tracks.csv`, `seed_sources.xlsx`, `goldA_manual_evidence.csv`) | Manual inputs: candidate tracks read from scene sources, and press evidence found by web search | §2, App. A.1 |
 | `src/corpus/` (`enrich.py`, `review.py`, `tracks.py`, `dz_retry.py`, `deezer_manifest.py`, `describe.py`) | Corpus construction: open metadata, two-source admission rule, track lists, identifiers ([`CORPUS.md`](CORPUS.md)) | §2 |
 | `src/experiments/` | One script per step (below); `src/run_all.py` runs them in order | §3–5 |
@@ -75,6 +75,8 @@ python src/run_all.py --analysis --only analysis   # runs everything below; outp
 | `outcome_homogenization.py` | Share of artists all four models fail ÷ share expected if they failed independently, pooled and within scenes, per condition; 95% intervals from 1,000 bootstrap resamples of artists | §3 Analyses, §5, Table 13 |
 | `evidence_names_scene_ci.py` | Accuracy with web evidence when the retrieved passages name the scene vs not (.88 vs .33), overall and per scene, with bootstrap intervals | §5, App. C.3 |
 | `reference_ceiling.py` | Artists with at least one specific reference label, per scene (Kyiv: 8 of 13) | §5 |
+| `robustness.py` | Robustness checks: results without the 6 artists that have only broad reference labels; artists all four models miss from memory that are still missed with evidence (28 of 42); number of specific reference labels as an extra regression control; macro averages across scenes; open metadata by MusicBrainz identity status; why 14 labelled artists are not in the LLM results | §5, App. C.3 (Robustness) |
+| `human_check_agreement.py` | Human check of the reference labels: share judged supported by each annotator, agreement, Cohen's κ and Gwet's AC1, for labels and scene membership. Reads only `data/corpus/human_check/`, so it runs without the unreleased inputs | §2, App. A.2 |
 
 Label overlap between artists of a scene (models vs reference) is computed by `src/experiments/e4_diversity.py` (above).
 Intervals: shares and ratios use 1,000 bootstrap resamples of artists, keeping each artist's four model answers together; odds ratios use standard errors clustered by artist.
