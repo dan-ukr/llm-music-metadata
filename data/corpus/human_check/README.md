@@ -12,4 +12,12 @@ Files:
 | File | Content |
 |---|---|
 | `sample.csv` | the 50 artists and 123 labels, with the cited pages |
-| `annotator_1.csv`, `annotator_2.csv` | answers per label and per artist, with the translation flag (added once the annotation is complete) |
+| `annotations_labels.csv` | one row per label (123): `annotator_a` and `annotator_b` answers (`yes`, `no`, `unsure`) and their notes |
+| `annotations_membership.csv` | one row per artist (50): the sources that admitted the artist, both answers and notes |
+
+Agreement statistics: `python src/analysis/human_check_agreement.py`.
+
+## Results
+
+- **Labels.** Annotators judged 92% and 90% of labels supported; both judged 86.2% supported and 2.4% unsupported (3 labels, all for one Kyiv artist). Raw agreement 89.4%, with most disagreements involving `unsure`. Cohen's κ is low (.37) because nearly all labels are supported (chance agreement 83%); Gwet's AC1 (supported vs not) is .88.
+- **Membership.** Annotators confirmed 100% and 92% of scene memberships. For 2 artists (4%) one annotator found no supporting evidence; for 2 others (4%) only one of the two required sources could be verified.
